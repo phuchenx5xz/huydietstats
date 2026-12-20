@@ -17,7 +17,7 @@ CURRENCY_SPAN = '<span class="currency">$</span>'
 
 GARBLED_DOANE_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     (
-        re.compile(r"(?:(?<![A-Za-z])(?:z|t|p|d\.f\.)|[αμµσπλ])\s+5\s+"),
+        re.compile(r"(?:(?<!\w)(?:z|t|p|d\.f\.)|[αμµσπλ])\s+5\s+"),
         "MathematicalPi garbled '=' leaked as '5'",
     ),
     (

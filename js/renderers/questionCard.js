@@ -49,11 +49,15 @@ export function renderQuestionCardHtml(
     ? `<div class="diagram-box">${sol.diagramSvg}</div>`
     : '';
 
-  const finalAns = sol.finalAnswerLatex
+  const formattedFinal = sol.finalAnswerLatex
+    ? (sol.finalAnswerLatex.includes('$') ? sol.finalAnswerLatex : `$${sol.finalAnswerLatex}$`)
+    : '';
+
+  const finalAns = formattedFinal
     ? `<div class="final-answer-box">
          <div>
            <div class="final-label">Kết quả cuối cùng</div>
-           <div>$${sol.finalAnswerLatex}$</div>
+           <div>${formattedFinal}</div>
          </div>
          <span class="verification-tag">${escapeHtml(formatVerificationLabel(sol.verificationSource))}</span>
        </div>`

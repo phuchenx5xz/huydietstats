@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "ch05-doane-5.57",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.57",
+    "sectionTopic": "Empirical Probability Experiments",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) Make your own empirical estimate of the probability that a car is parked “nose first” (as opposed to “backed in”). Choose a local parking lot, such as a grocery store. Let A be the event that a car is parked nose first. Out of n cars examined, let f be the number of cars parked nose first. Then P(A) = f/n. (b) Do you feel your sample is large enough to have a reliable empirical probability? (c) If you had chosen a different parking lot (such as a church or a police station),</p>\n<p>would you expect the estimate of P(A) to be similar? That is, would P(A | church) = P(A | police</p>\n<p>station)? Explain.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(A) = \\frac{f}{n}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Đếm $f$ xe đỗ đầu vào trong mẫu $n$ xe quan sát được để ước lượng xác suất thực nghiệm (empirical probability) $P(A)=f/n$.</p><p><strong>(b)</strong> Theo luật số lớn (Law of Large Numbers), mẫu nhỏ ($n < 30$) kém tin cậy; $n$ càng lớn ($n \\ge 100$) ước lượng càng ổn định.</p><p><strong>(c)</strong> Không nhất thiết bằng nhau: $P(A \\mid \\text{church}) \\ne P(A \\mid \\text{police station})$ vì xe cảnh sát thường lùi đuôi vào để xuất phát nhanh.</p>",
+      "finalAnswerLatex": "P(A) = \\frac{f}{n};\\quad P(A \\mid \\text{church}) \\ne P(A \\mid \\text{police})",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.58",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.58",
+    "sectionTopic": "Empirical Probability Experiments",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) Make your own empirical estimate of the probability that a page in this book contains a figure. For n pages sampled (chosen using random numbers or some other random method), let f be the number of pages with a figure. Then P(A) = f/n. (b) Do you feel your sample is large enough to have a reliable empirical probability? (c) If you had chosen a different textbook (such as a biology</p>\n<p>book or an art history book), would you expect P(A) to be similar? That is, would P(A | biology)</p>\n<p>= P(A | art history)? Explain.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(A) = \\frac{f}{n}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Chọn ngẫu nhiên $n$ trang, đếm $f$ trang có hình vẽ rồi tính $P(A)=f/n$.</p><p><strong>(b)</strong> Độ tin cậy tăng theo cỡ mẫu $n$ (mẫu quá nhỏ có sai số chọn mẫu cao).</p><p><strong>(c)</strong> Khác nhau đáng kể theo môn học: sách lịch sử mỹ thuật (art history) thường có tỷ lệ trang chứa hình cao hơn nhiều so với sách khác.</p>",
+      "finalAnswerLatex": "P(A) = \\frac{f}{n};\\quad P(A \\mid \\text{biology}) \\ne P(A \\mid \\text{art history})",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.59",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.59",
+    "sectionTopic": "Empirical Probability Experiments",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) Make your own empirical estimate of the probability that a DVD movie from your collection is longer than 2 hours (120 minutes). For the n DVDs in your sample, let f be the number that exceed 2 hours. Then P(A) = f/n. (b) Do you feel your sample is large enough to have a reliable empirical probability? (c) If you had chosen a different DVD collection (say, your best friend’s), would you expect P(A) to be similar? Explain.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(A) = \\frac{f}{n}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Lấy số phim dài trên 120 phút ($f$) chia tổng số DVD ($n$).</p><p><strong>(b)</strong> Bộ sưu tập cá nhân thường nhỏ và không đại diện cho toàn bộ phim phát hành.</p><p><strong>(c)</strong> Bộ sưu tập của bạn bè phản ánh sở thích thể loại khác nhau (phim hành động/sử thi thường dài hơn phim hài) nên xác suất khác nhau.</p>",
+      "finalAnswerLatex": "P(A) = \\frac{f}{n}\\;\\text{(empirical, varies by collection)}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.60",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.60",
+    "sectionTopic": "Empirical Probability Experiments",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>M&Ms are blended in a ratio of 13 percent brown, 14 percent yellow, 13 percent red, 24 percent blue, 20 percent orange, and 16 percent green. Suppose you choose a sample of two M&Ms at random from a large bag. (a) Show the sample space. (b) What is the probability that both are brown? (c) Both blue? (d) Both green? (e) Find the probability of one brown and one green M&M. (f) Actually take 100 samples of two M&Ms (with replacement) and record the frequency of each outcome listed in (b) and (c) above. How close did your empirical results come to your predictions? (g) Which definition of probability applies in this situation? (Data are from www.mmmars.com.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(A \\cap B) = P(A)P(B)",
+        "P(\\text{1 Brown, 1 Green}) = 2 P(Br)P(G)"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Không gian mẫu gồm $6 \\times 6 = 36$ cặp màu có thứ tự $(c_1, c_2)$ từ $\\{Br, Y, R, Bl, O, G\\}$.</p><p><strong>(b)</strong> $P(Br, Br) = 0.13^2 = 0.0169$.</p><p><strong>(c)</strong> $P(Bl, Bl) = 0.24^2 = 0.0576$.</p><p><strong>(d)</strong> $P(G, G) = 0.16^2 = 0.0256$.</p><p><strong>(e)</strong> Có 2 thứ tự $(Br, G)$ hoặc $(G, Br)$: $2(0.13)(0.16) = 0.0416$.</p><p><strong>(f)–(g)</strong> Khi lấy 100 mẫu có hoàn lại, tần suất thực nghiệm sẽ tiến gần xác suất lý thuyết. Tỷ lệ pha trộn của nhà sản xuất là xác suất thực nghiệm/tần suất tương đối (empirical probability).</p>",
+      "finalAnswerLatex": "\\text{(b) } 0.0169;\\;\\text{(c) } 0.0576;\\;\\text{(d) } 0.0256;\\;\\text{(e) } 0.0416",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.61",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.61",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>For male high school athletes, a news article reported that the probability of receiving a college scholarship is .0139 for basketball players, .0324 for swimmers/divers, and .0489 for lacrosse players. Which type of probabilities (classical, empirical, subjective) do you think these are?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(A) = \\frac{f}{n}"
+      ],
+      "stepsHtml": "<p>Các xác suất này được tính từ dữ liệu lịch sử về số vận động viên trung học nhận học bổng đại học trên tổng số vận động viên → <strong>Empirical probability</strong>.</p>",
+      "finalAnswerLatex": "\\text{Empirical probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.62",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.62",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A judge concludes that there is a 20 percent chance that a certain defendant will fail to appear in court if he is released after paying a full cash bail deposit. Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [],
+      "stepsHtml": "<p>Con số 20% là nhận định cá nhân của thẩm phán cho một bị cáo cụ thể, không có công thức tổ hợp hay chuỗi lặp lại giống hệt → <strong>Subjective probability</strong>.</p>",
+      "finalAnswerLatex": "\\text{Subjective probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.63",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.63",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A survey showed that 44 percent of online Internet shoppers experience some kind of technical failure at checkout (e.g., when submitting a credit card) after loading their shopping cart. Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(A) = \\frac{f}{n}"
+      ],
+      "stepsHtml": "<p>Tỷ lệ 44% rút ra từ tần suất phản hồi của một cuộc khảo sát thực tế (survey) → <strong>Empirical probability</strong>.</p>",
+      "finalAnswerLatex": "\\text{Empirical probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.64",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.64",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Bob says he is 50 percent sure he could swim across the Thames River. Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [],
+      "stepsHtml": "<p>Mức độ tự tin 50% của cá nhân Bob dựa trên cảm nhận chủ quan → <strong>Subjective probability</strong>.</p>",
+      "finalAnswerLatex": "\\text{Subjective probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.65",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.65",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>In the first year after its release, 83 percent of emergency room doctors were estimated to have tried Dermabond glue (an alternative to sutures in some situations). Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [],
+      "stepsHtml": "<p><strong>Empirical</strong> (nếu ước lượng từ khảo sát bác sĩ cấp cứu) hoặc <strong>Subjective</strong> (nếu là đánh giá chuyên gia trong năm đầu mới ra mắt).</p>",
+      "finalAnswerLatex": "\\text{Empirical or Subjective probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.66",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.66",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>The U.S. Cesarean section delivery rate in a recent year was estimated at 20.6 percent. Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(A) = \\frac{f}{n}"
+      ],
+      "stepsHtml": "<p>Tỷ lệ sinh mổ 20.6% tính từ số liệu thống kê y tế thực tế của Hoa Kỳ trong một năm → <strong>Empirical probability</strong>.</p>",
+      "finalAnswerLatex": "\\text{Empirical probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.67",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.67",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A recent article states that there is a 2 percent chance that an asteroid 100 meters or more in diameter will strike the earth before 2100. Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [],
+      "stepsHtml": "<p>Sự kiện thiên thạch đâm vào Trái Đất trước năm 2100 không thể lặp lại thí nghiệm; ước lượng 2% dựa trên mô hình & phán đoán chuyên gia → <strong>Subjective probability</strong>.</p>",
+      "finalAnswerLatex": "\\text{Subjective probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.68",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.68",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>If Punxsutawney Phil sees his shadow on February 2, then legend says that winter will last 6 more weeks. In 118 years, Phil has seen his shadow 104 times. (a) What is the probability that Phil will see his shadow on a randomly chosen Groundhog Day? (b) Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(\\text{Shadow}) = \\frac{104}{118}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $P(\\text{Shadow}) = 104 / 118 = 0.8814$ (88.14%).</p><p><strong>(b)</strong> Dựa trên tần suất quan sát lịch sử trong 118 năm → <strong>Empirical probability</strong>.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.8814;\\quad \\text{(b) Empirical}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.69",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.69",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>On Los Angeles freeways during the rush hour, there is an 18 percent probability that a driver is using a hand-held cell phone. Which type of probability (classical, empirical, subjective) do you think this is?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [],
+      "stepsHtml": "<p><strong>Empirical</strong> (nếu đếm từ quan sát giao thông giờ cao điểm) hoặc <strong>Subjective</strong> (nếu là ước đoán chưa có khảo sát đầy đủ).</p>",
+      "finalAnswerLatex": "\\text{Empirical or Subjective probability}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.70",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.70",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Bob owns two stocks. There is an 80 percent probability that stock A will rise in price, while there is a 60 percent chance that stock B will rise in price. There is a 40 percent chance that both stocks will rise in price. Are the stock prices independent?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(A \\cap B) \\stackrel{?}{=} P(A)P(B)"
+      ],
+      "stepsHtml": "<p>Ta có $P(A)P(B) = (0.80)(0.60) = 0.48 \\ne 0.40 = P(A \\cap B)$. Do đó hai cổ phiếu <strong>không độc lập</strong> (not independent).</p>",
+      "finalAnswerLatex": "\\text{No, } P(A)P(B) = 0.48 \\ne 0.40",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.71",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.71",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>To run its network, the Ramjac Corporation wants to install a system with dual independent servers. Employee Bob grumbled, “But that will double the chance of system failure.” Is Bob right? Explain your reasoning with an example.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(\\text{both fail}) = p^2 < p \\quad (0 < p < 1)"
+      ],
+      "stepsHtml": "<p>Bob <strong>sai</strong>. Hệ thống dự phòng kép (dual independent servers) chỉ sập khi <em>cả hai</em> server cùng hỏng. Ví dụ mỗi server có xác suất hỏng $p = 0.05$, thì xác suất hệ thống sập giảm mạnh từ $0.05$ xuống $0.05^2 = 0.0025$ (giảm 20 lần, không phải tăng gấp đôi).</p>",
+      "finalAnswerLatex": "\\text{Bob is wrong: } P(\\text{both fail}) = p^2 \\ll p",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.72",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.72",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A study showed that trained police officers can detect a lie 65 percent of the time, based on controlled studies of videotapes with real-life lies and truths. What are the odds in favor of a lie being detected?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\text{Odds in favor} = \\frac{P(A)}{1 - P(A)}"
+      ],
+      "stepsHtml": "<p>Tỷ lệ cược ủng hộ (odds in favor): $\\frac{0.65}{1 - 0.65} = \\frac{65}{35} = \\frac{13}{7} \\approx 1.8571$ (hay <strong>13 to 7</strong>).</p>",
+      "finalAnswerLatex": "\\text{13 to 7 } (\\approx 1.857 \\text{ to } 1)",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.73",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.73",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>The probability that a 2011 Audi A8 is stolen is .0048. Find the odds against the theft of a 2011 Audi A8. Round your answer to the nearest whole number. (www.nhtsa.gov/theft)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\text{Odds against} = \\frac{1 - P(A)}{P(A)}"
+      ],
+      "stepsHtml": "<p>$\\text{Odds against} = \\frac{1 - 0.0048}{0.0048} = 207.33 \\approx 207$ to $1$.</p>",
+      "finalAnswerLatex": "\\text{207 to 1}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.74",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.74",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>The probability of being struck by lightning is .00016. Find the odds against being struck by lightning. Round your answer to the nearest whole number. (www.lightningsafety.noaa.gov)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\text{Odds against} = \\frac{1 - P(A)}{P(A)}"
+      ],
+      "stepsHtml": "<p>$\\text{Odds against} = \\frac{1 - 0.00016}{0.00016} = 6249.00 \\approx 6249$ to $1$.</p>",
+      "finalAnswerLatex": "\\text{6,249 to 1}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.75",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.75",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Prior to the start of the 2011 NCAA Men’s Basketball playoffs, the reported odds that Butler University would not make it to the final game were 200 to 1. What was the implied probability that Butler would make it to the finals in 2011?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(A) = \\frac{b}{a + b}\\quad \\text{khi odds against là } a\\text{ to }b"
+      ],
+      "stepsHtml": "<p>Với odds against là $200$ to $1$: $P(\\text{Finals}) = \\frac{1}{200 + 1} = \\frac{1}{201} = 0.00498 \\approx 0.005$.</p>",
+      "finalAnswerLatex": "P = \\frac{1}{201} \\approx 0.0050",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.76",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.76",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A certain model of remote-control Stanley garage door opener has nine binary (off/on) switches. The homeowner can set any code sequence. (a) How many separate codes can be programmed? (b) If you try to use your door opener on 1,000 other garages, how many times would you expect to succeed?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "N = 2^9",
+        "E = 1000 \\times \\frac{1}{2^9}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Mỗi công tắc có 2 trạng thái (on/off), nên số mã lập trình được là $2^9 = 512$.</p><p><strong>(b)</strong> Kỳ vọng mở trúng trên 1,000 gara khác: $1000 / 512 = 1.953 \\approx 2$ lần.</p>",
+      "finalAnswerLatex": "\\text{(a) } 512;\\quad \\text{(b) } 1.95",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.77",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.77",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) In a certain state, license plates consist of three letters (A–Z) followed by three digits (0–9). How many different plates can be issued? (b) If the state allows any six-character mix (in any order) of 26 letters and 10 digits, how many unique plates are possible? (c) Why might some combinations of digits and letters be disallowed? *(d) Would the system described in (b) permit a unique license number for every car in the United States? For every car in the world? Explain your assumptions. *(e) If the letters O and I are not used because they look too much like the numerals 0 and 1, how many different plates can be issued?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "26^3 \\cdot 10^3",
+        "36^6",
+        "34^6"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $26^3 \\times 10^3 = 17,576,000$ biển số.</p><p><strong>(b)</strong> $36^6 = 2,176,782,336$ biển số.</p><p><strong>(c)</strong> Tránh nhầm lẫn giữa ký tự (O vs 0, I vs 1) hoặc tránh các từ nhạy cảm/tục tĩu.</p><p><strong>(d)</strong> Hơn 2.17 tỷ biển số dư sức cho mọi ô tô ở Mỹ (và cả thế giới tại thời điểm viết sách).</p><p><strong>(e)</strong> Bỏ O và I còn $34$ ký tự: $34^6 = 1,544,804,416$.</p>",
+      "finalAnswerLatex": "\\text{(a) } 17,576,000;\\;\\text{(b) } 2,176,782,336;\\;\\text{(e) } 1,544,804,416",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.78",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.78",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Bob, Mary, and Jen go to dinner. Each orders a different meal. The waiter forgets who ordered which meal, so he randomly places the meals before the three diners. Let C be the event that a diner gets the correct meal and let N be the event that a diner gets an incorrect meal. Enumerate the sample space and then find the probability that: a. No diner gets the correct meal. b. Exactly one diner gets the correct meal. c. Exactly two diners get the correct meal. d. All three diners get the correct meal.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "|S| = 3! = 6"
+      ],
+      "stepsHtml": "<p>Không gian mẫu $3! = 6$ hoán vị đặt món (ký hiệu theo thứ tự Bob–Mary–Jen): <code>BMJ</code> (3 đúng), <code>BJM</code> (1 đúng), <code>MBJ</code> (1 đúng), <code>JMB</code> (1 đúng), <code>MJB</code> (0 đúng), <code>JBM</code> (0 đúng).</p><p><strong>(a)</strong> 0 đúng: $2/6 = 1/3 \\approx 0.3333$. <strong>(b)</strong> 1 đúng: $3/6 = 0.5000$. <strong>(c)</strong> 2 đúng: $0$ (nếu 2 người đúng thì người thứ 3 chắc chắn đúng). <strong>(d)</strong> 3 đúng: $1/6 \\approx 0.1667$.</p>",
+      "finalAnswerLatex": "\\text{(a) } \\frac{1}{3};\\;\\text{(b) } \\frac{1}{2};\\;\\text{(c) } 0;\\;\\text{(d) } \\frac{1}{6}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.79",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.79",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>An MBA program offers seven concentrations: accounting (A), finance (F), human resources (H), information systems (I), international business (B), marketing (M), and operations management (O). Students in the capstone business policy class are assigned to teams of three. In how many different ways could a team contain exactly one student from each concentration?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "C_3^7 = \\frac{7!}{3!4!}"
+      ],
+      "stepsHtml": "<p>Chọn 3 chuyên ngành khác nhau từ 7 chuyên ngành không phân biệt thứ tự: $C_3^7 = \\binom{7}{3} = 35$ cách.</p>",
+      "finalAnswerLatex": "\\binom{7}{3} = 35",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.80",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.80",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A poker hand (5 cards) is drawn from an ordinary deck of 52 cards. Find the probability of each event, showing your reasoning carefully. a. The first four cards are the four aces. b. Any four cards are the four aces.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(\\text{first 4 Aces}) = \\frac{4}{52}\\frac{3}{51}\\frac{2}{50}\\frac{1}{49}",
+        "P(\\text{any 4 Aces}) = \\frac{\\binom{4}{4}\\binom{48}{1}}{\\binom{52}{5}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> 4 lá đầu tiên đều là Át: $\\frac{4}{52}\\cdot\\frac{3}{51}\\cdot\\frac{2}{50}\\cdot\\frac{1}{49} = \\frac{1}{270,725} \\approx 0.0000037$.</p><p><strong>(b)</strong> 4 lá Át ở bất kỳ vị trí nào trong 5 lá: $\\frac{\\binom{4}{4}\\binom{48}{1}}{\\binom{52}{5}} = \\frac{48}{2,598,960} = \\frac{1}{54,145} \\approx 0.0000185$ (gấp 5 lần câu a).</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.0000037;\\quad \\text{(b) } 0.0000185",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.81",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.81",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Two cards are drawn from an ordinary deck of 52 cards. Find the probability of each event, showing your reasoning carefully. a. Two aces. b. Two red cards. c. Two red aces. d. Two honor cards (A, K, Q, J, 10).</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(A_1 \\cap A_2) = P(A_1)P(A_2 \\mid A_1)"
+      ],
+      "stepsHtml": "<p>Rút 2 lá không hoàn lại từ bộ 52 lá:</p><p><strong>(a)</strong> Hai lá Át: $(4/52)(3/51) = 0.00452$.</p><p><strong>(b)</strong> Hai lá đỏ: $(26/52)(25/51) = 0.245098$.</p><p><strong>(c)</strong> Hai lá Át đỏ: $(2/52)(1/51) = 0.000754$.</p><p><strong>(d)</strong> Hai lá hình/10 (20 lá A,K,Q,J,10): $(20/52)(19/51) = 0.143288$.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.00452;\\;\\text{(b) } 0.2451;\\;\\text{(c) } 0.000754;\\;\\text{(d) } 0.1433",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.82",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.82",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A certain airplane has two independent alternators to provide electrical power. The probability that a given alternator will fail on a one-hour flight is .02. What is the probability that (a) both will fail? (b) Neither will fail? (c) One or the other will fail? Show all steps carefully.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(F_1 \\cap F_2) = p^2",
+        "P(F_1 \\cup F_2) = 1 - (1-p)^2"
+      ],
+      "stepsHtml": "<p>Với $p = 0.02$ và hai máy phát độc lập:</p><p><strong>(a)</strong> Cả hai hỏng: $0.02^2 = 0.0004$.</p><p><strong>(b)</strong> Không máy nào hỏng: $0.98^2 = 0.9604$.</p><p><strong>(c)</strong> Ít nhất một máy hỏng ($F_1 \\cup F_2$): $1 - 0.98^2 = 0.0396$ (nếu hiểu đúng 1 trong 2 máy hỏng: $2(0.02)(0.98) = 0.0392$).</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.0004;\\;\\text{(b) } 0.9604;\\;\\text{(c) } 0.0396",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.83",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.83",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>There is a 30 percent chance that a bidding firm will get contract A and a 40 percent chance they will get contract B. There is a 5 percent chance that they will get both. Are the events independent?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(A \\cap B) \\stackrel{?}{=} P(A)P(B)"
+      ],
+      "stepsHtml": "<p>$P(A)P(B) = (0.30)(0.40) = 0.12 \\ne 0.05 = P(A \\cap B)$ → Hai biến cố <strong>không độc lập</strong>.</p>",
+      "finalAnswerLatex": "\\text{No, } P(A)P(B) = 0.12 \\ne 0.05",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.84",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.84",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A couple has two children. What is the probability that both are boys, given that the first is a boy?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(B_1 \\cap B_2 \\mid B_1) = \\frac{P(B_1 \\cap B_2)}{P(B_1)}"
+      ],
+      "stepsHtml": "<p>Không gian mẫu $\\{BB, BG, GB, GG\\}$. Biết con đầu là trai ($\\{BB, BG\\}$), xác suất cả hai là trai là $1/2 = 0.50$ (vì giới tính hai bé độc lập).</p>",
+      "finalAnswerLatex": "P = \\frac{1}{2} = 0.50",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.85",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.85",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A turboprop aircraft has two attitude gyros, driven from independent electrical sources. On a six-hour flight, assume the probability of failure of each attitude gyroscope is 0.0008. Does this achieve “five-nines” reliability (i.e., a probability of at least 0.99999 that not all gyros will fail)?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(\\text{at least one works}) = 1 - p^2"
+      ],
+      "stepsHtml": "<p>Xác suất ít nhất một con quay hoạt động: $1 - (0.0008)^2 = 1 - 0.00000064 = 0.99999936 \\ge 0.99999$ → <strong>Có</strong>, đạt chuẩn \"five-nines\" reliability.</p>",
+      "finalAnswerLatex": "0.99999936 \\ge 0.99999 \\implies \\text{Yes}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.86",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.86",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Which are likely to be independent events? For those you think are not, suggest reasons why. a. Gender of two babies born consecutively in a hospital. b. Car accident rates and the driver’s gender. c. Phone call arrival rates at a university admissions office and time of day.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [],
+      "stepsHtml": "<p><strong>(a) Độc lập:</strong> Giới tính hai em bé sinh liên tiếp không ảnh hưởng lẫn nhau.</p><p><strong>(b) Không độc lập:</strong> Tỷ lệ tai nạn xe có khác biệt thống kê theo giới tính (do hành vi lái xe, quãng đường lái...).</p><p><strong>(c) Không độc lập:</strong> Lưu lượng cuộc gọi đến phòng tuyển sinh phụ thuộc mạnh vào khung giờ trong ngày (giờ hành chính vs ban đêm).</p>",
+      "finalAnswerLatex": "\\text{(a) Independent; (b), (c) Dependent}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.87",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.87",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>In child-custody cases, about 70 percent of the fathers win the case if they contest it. In the next three custody cases, what is the probability that all three win? What assumption(s) are you making?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(W_1 \\cap W_2 \\cap W_3) = (0.70)^3"
+      ],
+      "stepsHtml": "<p>Giả sử 3 vụ kiện <strong>độc lập</strong> và cùng xác suất thắng $0.70$: $P = 0.70^3 = 0.343$.</p>",
+      "finalAnswerLatex": "0.70^3 = 0.343",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.88",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.88",
+    "sectionTopic": "Problems",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A web server hosting company advertises 99.999 percent guaranteed network uptime. (a) How many independent network servers would be needed if each has 99 percent reliability? (b) If each has 90 percent reliability?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "1 - (1 - r)^n \\ge 0.99999 \\iff n \\ge \\frac{\\ln(0.00001)}{\\ln(1 - r)}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Mỗi server có độ tin cậy $r = 0.99$ (xác suất hỏng $0.01$): $0.01^n \\le 10^{-5} \\implies n \\ge 2.5 \\implies n = 3$ server.</p><p><strong>(b)</strong> Mỗi server $r = 0.90$ (hỏng $0.10$): $0.10^n \\le 10^{-5} \\implies n = 5$ server.</p>",
+      "finalAnswerLatex": "\\text{(a) } n = 3;\\quad \\text{(b) } n = 5",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 186\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"81.5\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"81.5\" x2=\"147.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"59.2\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.99</text><rect x=\"147.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Server 1 OK</text><line x1=\"239.0\" y1=\"47.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"42.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">1.0</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">System OK</text><line x1=\"34.0\" y1=\"81.5\" x2=\"147.0\" y2=\"116.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"93.8\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.01</text><rect x=\"147.0\" y=\"103.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Server 1 Fail</text><line x1=\"239.0\" y1=\"116.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"99.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.99</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">S2 OK</text><line x1=\"239.0\" y1=\"116.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"122.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.01</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">S2 Fail (→ S3)</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-doane-5.89",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.89",
+    "sectionTopic": "Problems",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Fifty-six percent of American adults eat at a table-service restaurant at least once a week. Suppose that four American adults are asked if they ate at table-service restaurants last week. What is the probability that all of them say yes?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(\\text{all 4 say yes}) = (0.56)^4"
+      ],
+      "stepsHtml": "<p>Giả sử 4 người được hỏi độc lập nhau: $P = (0.56)^4 = 0.0983$.</p>",
+      "finalAnswerLatex": "(0.56)^4 = 0.0983",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 186\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"104.5\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"104.5\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"82.2\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.56</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Adult 1: Yes</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.56³ = 0.1756</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">A2..A4: All Yes</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.8244</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">At least 1 No</text><line x1=\"34.0\" y1=\"104.5\" x2=\"147.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"116.8\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.44</text><rect x=\"147.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Adult 1: No</text><line x1=\"239.0\" y1=\"139.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">1.0</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Not all Yes</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-doane-5.90",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.90",
+    "sectionTopic": "Problems",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>The probability is 1 in 4,000,000 that a single auto trip in the United States will result in a fatality. Over a lifetime, an average U.S. driver takes 50,000 trips. (a) What is the probability of a fatal accident over a lifetime? Explain your reasoning carefully. Hint: Assume independent events. (b) Why might the assumption of independence be violated? (c) Why might a driver be tempted not to use a seat belt “just on this trip”?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(\\ge 1\\text{ fatal}) = 1 - \\left(1 - \\frac{1}{4,000,000}\\right)^{50,000}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Giả sử các chuyến đi độc lập: $P(\\ge 1\\text{ tai nạn tử vong}) = 1 - (1 - 2.5\\times 10^{-7})^{50,000} = 0.0124$ (khoảng 1.24%).</p><p><strong>(b)</strong> Tính độc lập bị vi phạm vì rủi ro phụ thuộc thói quen lái xe, tuổi tác, loại xe, cung đường, thời tiết.</p><p><strong>(c)</strong> Xác suất rủi ro trên <em>từng chuyến đơn lẻ</em> cực nhỏ ($0.000025\\%$) khiến tài xế chủ quan bỏ qua rủi ro tích lũy cả đời.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.0124\\; (1.24\\%)",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" role=\"img\" aria-label=\"Venn diagram for Fatal (≥1) and Safe all 50k\"><rect x=\"14\" y=\"12\" width=\"352\" height=\"171\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.55\"/><text x=\"26\" y=\"30\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\" opacity=\"0.75\">S</text><circle cx=\"152\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"228\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill-alt, rgba(148, 163, 184, 0.20))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"122\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Fatal (≥1)</text><text x=\"258\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Safe all 50k</text><text x=\"124\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">0.0124</text><text x=\"190.0\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">0</text><text x=\"256\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">0.9876</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-doane-5.91",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.91",
+    "sectionTopic": "Problems",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>If there are two riders on a city bus, what is the probability that no two have the same birthday? What if there are 10 riders? 20 riders? 50 riders? Hint: Use LearningStats from McGraw-Hill’s Connect.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(\\text{no match}) = \\prod_{i=0}^{k-1}\\frac{365 - i}{365}"
+      ],
+      "stepsHtml": "<p>Bỏ qua năm nhuận (365 ngày):</p><ul><li>$k = 2$: $\\frac{364}{365} = 0.9973$</li><li>$k = 10$: $0.8831$</li><li>$k = 20$: $0.5886$</li><li>$k = 50$: $0.0296$</li></ul>",
+      "finalAnswerLatex": "k=2: 0.9973;\\; k=10: 0.8831;\\; k=20: 0.5886;\\; k=50: 0.0296",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 140\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"70.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"70.0\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"65.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">1.000</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Rider 1 (365/365)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.9973</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Rider 2 diff (364/365)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.0027</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Rider 2 same (1/365)</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-doane-5.92",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.92",
+    "sectionTopic": "Problems",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>How many riders would there have to be on a bus to yield (a) a 50 percent probability that at least two will have the same birthday? (b) A 75 percent probability? Hint: Use the LearningStats demonstration from McGraw-Hill’s Connect.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(\\text{at least one match}) = 1 - \\prod_{i=0}^{n-1}\\frac{365-i}{365}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Tại $n = 22$, $P(\\text{match}) = 0.4757$; tại $n = 23$, $P(\\text{match}) = 0.5073 \\ge 0.50$ → cần <strong>23 hành khách</strong>.</p><p><strong>(b)</strong> Tại $n = 31$, $P(\\text{match}) = 0.7305$; tại $n = 32$, $P(\\text{match}) = 0.7533 \\ge 0.75$ → cần <strong>32 hành khách</strong>.</p>",
+      "finalAnswerLatex": "\\text{(a) } n = 23;\\quad \\text{(b) } n = 32",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" role=\"img\" aria-label=\"Venn diagram for Match ≥ 2 and All distinct\"><rect x=\"14\" y=\"12\" width=\"352\" height=\"171\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.55\"/><text x=\"26\" y=\"30\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\" opacity=\"0.75\">S</text><circle cx=\"152\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"228\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill-alt, rgba(148, 163, 184, 0.20))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"122\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Match ≥ 2</text><text x=\"258\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">All distinct</text><text x=\"124\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">≥ 0.50 (n=23)</text><text x=\"190.0\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">0</text><text x=\"256\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">≤ 0.50</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-doane-5.93",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.93",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Four students divided the task of surveying the types of vehicles in parking lots of four different shopping malls. Each student examined 100 cars in each of four large suburban malls, resulting in the 5 × 4 contingency table shown below. (a) Calculate each probability (i–vi) and explain in words what it means. (b) Do you see evidence that vehicle type is not independent of mall location? Explain. (Data are from an indepen dent project by MBA students Steve Bennett, Alicia</p>\n<table><tr><th>Morais, Steve Olson, and Greg Corda.)</th><th>Malls</th></tr></table>\n<p>i. P(C) ii. P(G) iii. P(V | S)</p>\n<p>iv. P(C | J ) v. P(C and G) vi. P(T and O)</p>\n<p>Number of Vehicles of Each Type in Four Shopping Malls</p>\n<table><tr><th>Somerset</th><th>Oakland</th><th>Great Lakes</th><th>Jamestown</th><th></th><th></th></tr><tr><td>Vehicle Type</td><td>(S)</td><td>(O)</td><td>(G)</td><td>(J)</td><td>Row Total</td></tr><tr><td>Car (C)</td><td>44</td><td>49</td><td>36</td><td>64</td><td>193</td></tr><tr><td>Minivan (M)</td><td>21</td><td>15</td><td>18</td><td>13</td><td>67</td></tr><tr><td>Full-size van (F)</td><td>2</td><td>3</td><td>3</td><td>2</td><td>10</td></tr><tr><td>SUV (V)</td><td>19</td><td>27</td><td>26</td><td>12</td><td>84</td></tr><tr><td>Truck (T)</td><td>14</td><td>6</td><td>17</td><td>9</td><td>46</td></tr><tr><td>Column Total</td><td>100</td><td>100</td><td>100</td><td>100</td><td>400</td></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(A \\mid B) = \\frac{n(A \\cap B)}{n(B)}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Từ bảng $5 \\times 4$ ($N = 400$):</p><ul><li>(i) $P(C) = 193/400 = 0.4825$ (xác suất xe là Car)</li><li>(ii) $P(G) = 100/400 = 0.25$ (xe ở Great Lakes)</li><li>(iii) $P(V \\mid S) = 19/100 = 0.19$ (là SUV biết ở Somerset)</li><li>(iv) $P(C \\mid J) = 64/100 = 0.64$ (là Car biết ở Jamestown)</li><li>(v) $P(C \\cap G) = 36/400 = 0.09$</li><li>(vi) $P(T \\cap O) = 6/400 = 0.015$</li></ul><p><strong>(b)</strong> Có bằng chứng phụ thuộc vì $P(C \\mid J) = 0.64 \\ne 0.4825 = P(C)$.</p>",
+      "finalAnswerLatex": "\\text{i. }0.4825;\\;\\text{ii. }0.25;\\;\\text{iii. }0.19;\\;\\text{iv. }0.64;\\;\\text{v. }0.09;\\;\\text{vi. }0.015",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.94",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.94",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Refer to the contingency table shown below. (a) Calculate each probability (i–vi) and explain in words what it means. (b) Do you see evidence that smoking and race are not independent? Explain. (c) Do the smoking rates shown here correspond to your experience? (d) Why might</p>\n<table><tr><th>public health officials be interested in this type of data?</th><th>Smoking2</th></tr></table>\n<p>i. P(S) ii. P(W) iii. P(S | W )</p>\n<p>iv. P(S | B) v. P(S and W ) vi. P(N and B)</p>\n<p>Smoking by Race for Males Aged 18–24</p>\n<table><tr><th>Smoker</th><th>Nonsmoker</th><th></th><th></th></tr><tr><td>(S)</td><td>(N)</td><td>Row Total</td><td></td></tr><tr><td>White (W)</td><td>290</td><td>560</td><td>850</td></tr><tr><td>Black (B)</td><td>30</td><td>120</td><td>150</td></tr><tr><td>Column Total</td><td>320</td><td>680</td><td>1,000</td></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(S \\mid W) = \\frac{n(S \\cap W)}{n(W)}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Từ bảng ($N = 1000$):</p><ul><li>(i) $P(S) = 320/1000 = 0.320$</li><li>(ii) $P(W) = 850/1000 = 0.850$</li><li>(iii) $P(S \\mid W) = 290/850 = 0.3412$</li><li>(iv) $P(S \\mid B) = 30/150 = 0.2000$</li><li>(v) $P(S \\cap W) = 290/1000 = 0.290$</li><li>(vi) $P(N \\cap B) = 120/1000 = 0.120$</li></ul><p><strong>(b)</strong> Có bằng chứng không độc lập vì $P(S \\mid W) = 0.3412 \\ne 0.2000 = P(S \\mid B)$.</p><p><strong>(c)–(d)</strong> Cơ quan y tế công cộng cần số liệu phân nhóm này để thiết kế chiến dịch truyền thông chống thuốc lá đúng đối tượng có tỷ lệ hút cao.</p>",
+      "finalAnswerLatex": "\\text{i. }0.32;\\;\\text{ii. }0.85;\\;\\text{iii. }0.3412;\\;\\text{iv. }0.20;\\;\\text{v. }0.29;\\;\\text{vi. }0.12",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.95",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.95",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Analysis of forecasters’ interest rate predictions over the period 1982–1990 was intended to see whether the predictions corresponded to what actually happened. The 2 × 2 contingency table below shows the frequencies of actual and predicted interest rate movements. (a) Calculate each probability (i–vi) and explain in words what it means. (b*) Do you think that the forecasters’ predictions were accurate? Explain. (Data are from R. A. Kolb and H. O. Steckler, “How Well Do Analysts Forecast Interest Rates?” Journal of Forecasting 15, no. 15 [1996], pp. 385–394.) Forecasts</p>\n<p>i. P(F-) ii. P(A+) iii. P(A- | F-)</p>\n<p>iv. P(A+ | F+) v. P(A+ and F+) vi. P(A- and F-)</p>\n<p>Interest Rate Forecast Accuracy Actual Change</p>\n<table><tr><th>Decline</th><th>Rise</th><th></th><th></th></tr><tr><td>Forecast Change</td><td>(A-)</td><td>(A+)</td><td>Row Total</td></tr><tr><td>Decline (F-)</td><td>7</td><td>12</td><td>19</td></tr><tr><td>Rise (F+)</td><td>9</td><td>6</td><td>15</td></tr><tr><td>Column Total</td><td>16</td><td>18</td><td>34</td></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(A^- \\mid F^-) = \\frac{n(A^- \\cap F^-)}{n(F^-)}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Từ bảng $2 \\times 2$ ($N = 34$):</p><ul><li>(i) $P(F^-) = 19/34 = 0.5588$</li><li>(ii) $P(A^+) = 18/34 = 0.5294$</li><li>(iii) $P(A^- \\mid F^-) = 7/19 = 0.3684$</li><li>(iv) $P(A^+ \\mid F^+) = 6/15 = 0.4000$</li><li>(v) $P(A^+ \\cap F^+) = 6/34 = 0.1765$</li><li>(vi) $P(A^- \\cap F^-) = 7/34 = 0.2059$</li></ul><p><em>(Lưu ý: Appendix G in nhầm các mục iii–vi từ bài 5.93, nhưng câu b của Appendix G dùng đúng $7/19 = 0.3684$.)</em></p><p><strong>(b)</strong> Dự báo <strong>không chính xác</strong>: tổng tỷ lệ dự báo đúng chỉ là $(7+6)/34 = 0.3824$ (38.2%), thấp hơn cả việc tung đồng xu; và $P(A^- \\mid F^-) = 0.3684 < 0.4706 = P(A^-)$.</p>",
+      "finalAnswerLatex": "\\text{i. }0.5588;\\;\\text{ii. }0.5294;\\;\\text{iii. }0.3684;\\;\\text{iv. }0.4000;\\;\\text{v. }0.1765;\\;\\text{vi. }0.2059",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.96",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.96",
+    "sectionTopic": "Problems",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>High levels of cockpit noise in an aircraft can damage the hearing of pilots who are exposed to this hazard for many hours. Cockpit noise in a jet aircraft is mostly due to airflow at hundreds of miles per hour. This 3 × 3 contingency table shows 61 observations of data collected by an airline pilot using a handheld sound meter in a certain aircraft cockpit. Noise level is defined as “low” (under 88 decibels), “medium” (88 to 91 decibels), or “high” (92 decibels or more). There are three flight phases (climb, cruise, descent). (a) Calculate each probability (i–vi) and explain in words what it means. (b) Do you see evidence that noise level depends on flight phase? Explain. (c) Where else</p>\n<table><tr><th>might ambient noise be an ergonomic issue? (Hint: search the web.)</th><th>Cockpit</th></tr></table>\n<p>i. P(B) ii. P(L) iii. P(H | C )</p>\n<p>iv. P(H | D) v. P(L and B) vi. P(L and C )</p>\n<p>Cockpit Noise Flight Phase</p>\n<table><tr><th>Noise Level</th><th>Climb (B)</th><th>Cruise (C)</th><th>Descent (D)</th><th>Row Total</th></tr><tr><td>Low (L)</td><td>6</td><td>2</td><td>6</td><td>14</td></tr><tr><td>Medium (M)</td><td>18</td><td>3</td><td>8</td><td>29</td></tr><tr><td>High (H)</td><td>1</td><td>3</td><td>14</td><td>18</td></tr><tr><td>Column Total</td><td>25</td><td>8</td><td>28</td><td>61</td></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(H \\mid C) = \\frac{n(H \\cap C)}{n(C)}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Từ bảng ($N = 61$):</p><ul><li>(i) $P(B) = 25/61 = 0.4098$</li><li>(ii) $P(L) = 14/61 = 0.2295$</li><li>(iii) $P(H \\mid C) = 3/8 = 0.3750$</li><li>(iv) $P(H \\mid D) = 14/28 = 0.5000$</li><li>(v) $P(L \\cap B) = 6/61 = 0.0984$</li><li>(vi) $P(L \\cap C) = 2/61 = 0.0328$</li></ul><p><strong>(b)</strong> Phụ thuộc rất rõ vào pha bay: ở pha hạ cánh (Descent), $P(H \\mid D) = 0.50$, cao hơn nhiều so với $P(H) = 18/61 = 0.2951$ và $P(H \\mid B) = 1/25 = 0.04$.</p><p><strong>(c)</strong> Tiếng ồn công thái học cũng quan trọng ở nhà máy sản xuất, công trường, sân bay, phòng cấp cứu.</p>",
+      "finalAnswerLatex": "\\text{i. }0.4098;\\;\\text{ii. }0.2295;\\;\\text{iii. }0.375;\\;\\text{iv. }0.50;\\;\\text{v. }0.0984;\\;\\text{vi. }0.0328",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-doane-5.97",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.97",
+    "sectionTopic": "Bayes' Theorem",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A test for ovarian cancer has a 5 percent rate of false positives and a 0 percent rate of false negatives. On average, 1 in every 2,500 American women over age 35 actually has ovarian cancer. If a woman over 35 tests positive, what is the probability that she actually has cancer? Hint: Make a contingency table for a hypothetical sample of 100,000 women. Explain your reasoning.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(C \\mid +) = \\frac{P(+ \\mid C)P(C)}{P(+ \\mid C)P(C) + P(+ \\mid C')P(C')}"
+      ],
+      "stepsHtml": "<p>Đặt $C$: bị ung thư ($P(C) = 1/2500 = 0.0004$), $+$: xét nghiệm dương tính. Với $P(+ \\mid C) = 1.0$ (0% false negative) và $P(+ \\mid C') = 0.05$ (5% false positive):</p><p>$$P(C \\mid +) = \\frac{1.0 \\times 0.0004}{1.0 \\times 0.0004 + 0.05 \\times 0.9996} = \\frac{0.0004}{0.050380} = 0.00794$$</p><p>Dùng bảng giả định 100,000 phụ nữ: 40 người bệnh (40 dương tính) và 99,960 người khỏe (4,998 dương tính giả) → $40 / 5,038 = 0.00794$ (chưa tới 0.8% vì bệnh rất hiếm).</p>",
+      "finalAnswerLatex": "P(C \\mid +) = 0.00794 \\approx 0.794\\%",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 232\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"116.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.0004</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Cancer (C)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">1.00</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Pos (+)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.00</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Neg (-)</text><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"162.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.9996</text><rect x=\"147.0\" y=\"149.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">No Cancer (C')</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"145.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.05</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Pos (+)</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"185.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"168.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.95</text><rect x=\"312.0\" y=\"172.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Neg (-)</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-doane-5.98",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.98",
+    "sectionTopic": "Bayes' Theorem",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A biometric security device using fingerprints erroneously refuses to admit 1 in 1,000 authorized persons from a facility containing classified information. The device will erroneously admit 1 in 1,000,000 unauthorized persons. Assume that 95 percent of those who seek access are authorized. If the alarm goes off and a person is refused admission, what is the probability that the person was really authorized?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "P(A \\mid R) = \\frac{P(R \\mid A)P(A)}{P(R \\mid A)P(A) + P(R \\mid A')P(A')}"
+      ],
+      "stepsHtml": "<p>Đặt $A$: người hợp lệ ($P(A) = 0.95$), $R$: bị từ chối. Ta có $P(R \\mid A) = 0.001$ và $P(R \\mid A') = 1 - 10^{-6} = 0.999999$:</p><p>$$P(A \\mid R) = \\frac{(0.001)(0.95)}{(0.001)(0.95) + (0.999999)(0.05)} = \\frac{0.00095}{0.05094995} = 0.0186$$</p><p>Khi chuông báo động từ chối, chỉ khoảng <strong>1.86%</strong> khả năng người đó là người hợp lệ bị từ chối nhầm.</p>",
+      "finalAnswerLatex": "P(A \\mid R) = 0.0186\\; (1.86\\%)",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 232\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"116.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.95</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Authorized (A)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.001</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Refused (R)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.999</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Admitted</text><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"162.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.05</text><rect x=\"147.0\" y=\"149.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Unauthorized (A')</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"145.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.999999</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Refused (R)</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"185.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"168.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.000001</text><rect x=\"312.0\" y=\"172.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Admitted</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-doane-5.99",
+    "chapter": 5,
+    "source": "doane",
+    "sourceLabel": "Doane 5.99",
+    "sectionTopic": "Bayes' Theorem",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Dolon Web Security Consultants requires all job applicants to submit to a test for illegal drugs. If the applicant has used illegal drugs, the test has a 90 percent chance of a positive result. If the applicant has not used illegal drugs, the test has an 85 percent chance of a negative result. Actually, 4 percent of the job applicants have used illegal drugs. If an applicant has a positive test, what is the probability that he or she has actually used illegal drugs? Hint: Make a 2 × 2 contingency table of frequencies, assuming 500 job applicants.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "P(D \\mid T) = \\frac{P(T \\mid D)P(D)}{P(T \\mid D)P(D) + P(T \\mid D')P(D')}"
+      ],
+      "stepsHtml": "<p>Đặt $D$: dùng chất cấm ($P(D)=0.04$), $T$: kết quả dương tính. Ta có $P(T \\mid D) = 0.90$ và $P(T \\mid D') = 1 - 0.85 = 0.15$:</p><p>$$P(D \\mid T) = \\frac{(0.90)(0.04)}{(0.90)(0.04) + (0.15)(0.96)} = \\frac{0.036}{0.036 + 0.144} = \\frac{0.036}{0.180} = 0.20$$</p><p>Với bảng 500 ứng viên: 20 người dùng (18 dương tính) và 480 người không dùng (72 dương tính giả) → $18 / 90 = 0.20$.</p>",
+      "finalAnswerLatex": "P(D \\mid T) = 0.20",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 232\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"116.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.04</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Uses Drugs (D)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.90</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Pos (T)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.10</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Neg (T')</text><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"162.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.96</text><rect x=\"147.0\" y=\"149.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">No Drugs (D')</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"145.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.15</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Pos (T)</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"185.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"168.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.85</text><rect x=\"312.0\" y=\"172.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Neg (T')</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-slide-L3-addition-stocks-bonds",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Law of Addition (Investors)",
+    "sectionTopic": "Law of Addition & Venn Diagram (Slide L3)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>According to a recent study, 8% of investors studied invest in stocks while 6% in bonds. Assume that 2% invest in both. If an investor is randomly chosen, what is the probability that the investor:</p><p>(a) has stocks, bonds or both? (b) has either stocks only or bonds only? (c) has neither stocks nor bonds?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(S \\cup B) = P(S) + P(B) - P(S \\cap B)"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $P(S \\cup B) = 0.08 + 0.06 - 0.02 = 0.12$.</p><p><strong>(b)</strong> Chỉ cổ phiếu hoặc chỉ trái phiếu: $P(S \\cup B) - P(S \\cap B) = 0.12 - 0.02 = 0.10$.</p><p><strong>(c)</strong> Không có cả hai: $1 - P(S \\cup B) = 1 - 0.12 = 0.88$.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.12;\\;\\text{(b) } 0.10;\\;\\text{(c) } 0.88",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" role=\"img\" aria-label=\"Venn diagram for Stocks and Bonds\"><rect x=\"14\" y=\"12\" width=\"352\" height=\"171\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.55\"/><text x=\"26\" y=\"30\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\" opacity=\"0.75\">S</text><circle cx=\"152\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"228\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill-alt, rgba(148, 163, 184, 0.20))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"122\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Stocks</text><text x=\"258\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Bonds</text><text x=\"124\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">0.06</text><text x=\"190.0\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">0.02</text><text x=\"256\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">0.04</text><text x=\"352\" y=\"173\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.85\">0.88</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-slide-L3-addition-coffee-drinks",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Law of Addition (Coffee)",
+    "sectionTopic": "Law of Addition & Venn Diagram (Slide L3)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>According to a recent survey, a total of 30 percent of Vietnamese drink coffee every day, 25 percent have soft drinks and 10 percent have both. What percentage of Vietnamese have either coffee or soft drink on a daily basis?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(C \\cup D) = P(C) + P(D) - P(C \\cap D)"
+      ],
+      "stepsHtml": "<p>$P(C \\cup D) = 0.30 + 0.25 - 0.10 = 0.45$ (tức <strong>45%</strong>).</p>",
+      "finalAnswerLatex": "P(C \\cup D) = 0.45\\; (45\\%)",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-slide-L3-cond-unemployment",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Conditional Probability (Youth)",
+    "sectionTopic": "Conditional Probability & Independence (Slide L3)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A recent study publishes that of the Vietnamese population aged 16–22 not attending university, 13.50 percent are unemployed, 42 percent are high school dropouts, and 5.25 percent are unemployed high school dropouts. What is the conditional probability that a member of this population is unemployed given that the person is a high school dropout?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(U \\mid D) = \\frac{P(U \\cap D)}{P(D)}"
+      ],
+      "stepsHtml": "<p>$P(U \\mid D) = \\frac{0.0525}{0.42} = 0.1250$ (12.5%).</p>",
+      "finalAnswerLatex": "P(U \\mid D) = 0.1250\\; (12.5\\%)",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-slide-L3-cond-fpt-viettel",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – FPT vs Viettel Contingency",
+    "sectionTopic": "Conditional Probability & Independence (Slide L3)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>As part of the National Digitalization Strategy, the Vietnamese government is pushing the start of 100 new projects in computer development and telecommunications. Two giants, FPT and Viettel, have signed contracts: 40 projects for FPT (30 computer, 10 telecommunications) and 60 projects for Viettel (20 computer, 40 telecommunications). Given that a randomly chosen project is in telecommunications, what is the probability that it is undertaken by FPT?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(\\text{FPT} \\mid \\text{Telecom}) = \\frac{n(\\text{FPT} \\cap \\text{Telecom})}{n(\\text{Telecom})}"
+      ],
+      "stepsHtml": "<p>Tổng số dự án viễn thông (Telecom) là $10 + 40 = 50$, trong đó FPT thực hiện $10$ dự án:</p><p>$$P(\\text{FPT} \\mid \\text{Telecom}) = \\frac{10}{50} = 0.20$$</p>",
+      "finalAnswerLatex": "P(\\text{FPT} \\mid \\text{Telecom}) = 0.20",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-slide-L3-indep-tv-billboard",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Independence (TV & Billboard)",
+    "sectionTopic": "Conditional Probability & Independence (Slide L3)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>The probability that a consumer will be exposed to an advertisement for a certain product by seeing a commercial on television is 0.04. The probability that the consumer will be exposed to the product by seeing a billboard ad is 0.06. The two events are assumed to be independent. (a) What is the probability that the consumer will be exposed to both advertisements? (b) What is the probability that the consumer will be exposed to at least one of the ads?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(T \\cap B) = P(T)P(B)",
+        "P(T \\cup B) = P(T) + P(B) - P(T \\cap B)"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $P(T \\cap B) = 0.04 \\times 0.06 = 0.0024$.</p><p><strong>(b)</strong> $P(T \\cup B) = 0.04 + 0.06 - 0.0024 = 0.0976$.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.0024;\\quad \\text{(b) } 0.0976",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-slide-L3-tree-black-aces",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Tree Diagram (Black Aces)",
+    "sectionTopic": "Tree Diagram & Total Probability (Slide L3)",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Experiment: draw two cards consecutively (without replacement) from a standard 52-card deck (there are 2 black Aces in the deck). (a) What is the probability that the first card drawn is a black Ace? (b) What is the probability that exactly one black Ace is drawn? (c) What is the probability that two black Aces are drawn?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(\\text{1 Black Ace}) = \\frac{2}{52}\\cdot\\frac{50}{51} + \\frac{50}{52}\\cdot\\frac{2}{51}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $P(B_1) = 2/52 = 0.0385$.</p><p><strong>(b)</strong> Đúng 1 Át đen ($B_1 \\cap B_2'$ hoặc $B_1' \\cap B_2$): $\\frac{2}{52}\\cdot\\frac{50}{51} + \\frac{50}{52}\\cdot\\frac{2}{51} = \\frac{200}{2652} = 0.0754$.</p><p><strong>(c)</strong> Cả 2 Át đen: $\\frac{2}{52}\\cdot\\frac{1}{51} = \\frac{1}{1326} = 0.000754$.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.0385;\\;\\text{(b) } 0.0754;\\;\\text{(c) } 0.000754",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 232\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"116.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">2/52</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1st: Black Ace</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">1/51</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2nd: Black Ace</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">50/51</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2nd: Other</text><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"162.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">50/52</text><rect x=\"147.0\" y=\"149.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1st: Other</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"145.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">2/51</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2nd: Black Ace</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"185.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"168.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">49/51</text><rect x=\"312.0\" y=\"172.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2nd: Other</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-slide-L3-total-prob-stock-market",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Total Probability (Stock Market)",
+    "sectionTopic": "Tree Diagram & Total Probability (Slide L3)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Dr. Canh Tien Nguyen believes that the stock market has a 0.75 probability of going up in the next year if the economy does well and a 0.30 probability of going up if the economy does not do well. He further believes that there is a 0.80 probability that the economy will do well in the coming year. What is the probability that the stock market will go up next year?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(U) = P(U \\mid G)P(G) + P(U \\mid G')P(G')"
+      ],
+      "stepsHtml": "<p>Áp dụng công thức xác suất toàn phần (Law of Total Probability): $P(U) = (0.75)(0.80) + (0.30)(0.20) = 0.60 + 0.06 = 0.66$.</p>",
+      "finalAnswerLatex": "P(U) = 0.66",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-slide-L3-bayes-pregnancy-kit",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Bayes' Theorem (Pregnancy Test)",
+    "sectionTopic": "Bayes' Theorem (Slide L3)",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Suppose that 10 percent of the women who purchase over-the-counter pregnancy testing kits are actually pregnant. If a woman is pregnant, the test yields a positive result 96 percent of the time (4% false negative). If she is not pregnant, it yields a positive result 5 percent of the time (5% false positive). Suppose the test comes up positive. What is the probability that she is actually pregnant? Any comments?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(\\text{Preg} \\mid +) = \\frac{P(+ \\mid \\text{Preg})P(\\text{Preg})}{P(+)}"
+      ],
+      "stepsHtml": "<p>$P(+) = (0.96)(0.10) + (0.05)(0.90) = 0.096 + 0.045 = 0.141$.</p><p>$P(\\text{Preg} \\mid +) = \\frac{0.096}{0.141} = 0.6809$ (68.09%). Dù độ chính xác test cao (96%), vẫn có gần 32% ca dương tính là giả do tỷ lệ nền (base rate) chỉ 10%.</p>",
+      "finalAnswerLatex": "P(\\text{Preg} \\mid +) = 0.6809\\; (68.09\\%)",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 232\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"116.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.10</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Pregnant</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.96</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Pos (+)</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.04</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Neg (-)</text><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"162.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.90</text><rect x=\"147.0\" y=\"149.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Not Preg</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"145.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.05</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Pos (+)</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"185.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"168.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.95</text><rect x=\"312.0\" y=\"172.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Neg (-)</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-slide-L3-bayes-machine-xy",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Bayes' Theorem (Machine X/Y)",
+    "sectionTopic": "Bayes' Theorem (Slide L3)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Half of a set of products are manufactured by machine X while the other half by machine Y. Four percent of all the products are defective. Six percent of the products manufactured by machine X are defective. Compute the probability that a product has been manufactured by machine X given that the product is defective.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(X \\mid D) = \\frac{P(D \\mid X)P(X)}{P(D)}"
+      ],
+      "stepsHtml": "<p>$P(X \\mid D) = \\frac{(0.06)(0.50)}{0.04} = \\frac{0.03}{0.04} = 0.75$.</p>",
+      "finalAnswerLatex": "P(X \\mid D) = 0.75",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch05-slide-L3-bayes-trauma-centers",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Bayes' Theorem (Trauma Centers)",
+    "sectionTopic": "Bayes' Theorem (Slide L3)",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Three trauma centers (A, B and C) have 50, 30 and 20 percent of the cases, respectively. The probability of a case resulting in a malpractice suit in each of the three hospitals is 0.001, 0.005 and 0.008, respectively. If a malpractice suit is filed, what is the probability that it originates in center A?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(A \\mid S) = \\frac{P(S \\mid A)P(A)}{P(S \\mid A)P(A) + P(S \\mid B)P(B) + P(S \\mid C)P(C)}"
+      ],
+      "stepsHtml": "<p>$P(S) = (0.50)(0.001) + (0.30)(0.005) + (0.20)(0.008) = 0.0005 + 0.0015 + 0.0016 = 0.0036$.</p><p>$P(A \\mid S) = \\frac{0.0005}{0.0036} = 0.1389$.</p>",
+      "finalAnswerLatex": "P(A \\mid S) = 0.1389\\; (13.89\\%)",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 186\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"93.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"93.0\" x2=\"147.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"65.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.50</text><rect x=\"147.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Center A</text><line x1=\"239.0\" y1=\"47.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"42.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.001</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Suit</text><line x1=\"34.0\" y1=\"93.0\" x2=\"147.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.30</text><rect x=\"147.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Center B</text><line x1=\"239.0\" y1=\"93.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.005</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Suit</text><line x1=\"34.0\" y1=\"93.0\" x2=\"147.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"111.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.20</text><rect x=\"147.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Center C</text><line x1=\"239.0\" y1=\"139.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.008</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Suit</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-slide-L3-bayes-hpg-steel",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Bayes' Theorem (HPG Steel)",
+    "sectionTopic": "Bayes' Theorem (Slide L3)",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>HPG is one of the top producers of steel in Vietnam considering a new manufacturing plant contingent on whether future demand for steel will be up or down. HPG’s CFO estimates a 60 percent chance that demand for steel will be up. HPG’s chairman is wondering whether to consult Dr. Hoang Phuong Do, a forecasting expert who has been correct 80 percent of the time in predicting directional changes. Compute the posterior probabilities of demand going up given Dr. Do’s forecast (Up or Down). Should HPG consult Dr. Do?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(\\text{Up} \\mid F_{\\text{Up}}) = \\frac{P(F_{\\text{Up}} \\mid \\text{Up})P(\\text{Up})}{P(F_{\\text{Up}})}",
+        "P(\\text{Up} \\mid F_{\\text{Down}}) = \\frac{P(F_{\\text{Down}} \\mid \\text{Up})P(\\text{Up})}{P(F_{\\text{Down}})}"
+      ],
+      "stepsHtml": "<p>Đặt $U$: nhu cầu tăng ($P(U)=0.60, P(D)=0.40$). Độ chính xác chuyên gia là 80%: $P(F_U \\mid U) = P(F_D \\mid D) = 0.80$, sai 20%.</p><p><strong>1. Nếu chuyên gia dự báo Tăng ($F_U$):</strong> $P(F_U) = (0.80)(0.60) + (0.20)(0.40) = 0.56$ → $P(U \\mid F_U) = \\frac{0.48}{0.56} = 0.8571$ (85.71%).</p><p><strong>2. Nếu chuyên gia dự báo Giảm ($F_D$):</strong> $P(F_D) = (0.20)(0.60) + (0.80)(0.40) = 0.44$ → $P(U \\mid F_D) = \\frac{0.12}{0.44} = 0.2727$ (27.27%).</p><p><strong>Kết luận:</strong> <strong>Nên tham vấn</strong> vì thông tin của chuyên gia cập nhật xác suất hậu nghiệm rất mạnh (từ 60% lên 85.7% hoặc giảm còn 27.3%), giúp giảm rủi ro quyết định đầu tư nhà máy.</p>",
+      "finalAnswerLatex": "P(U \\mid F_U) = 0.8571;\\; P(U \\mid F_D) = 0.2727 \\implies \\text{Yes}",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 453 232\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"116.0\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"88.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.60</text><rect x=\"147.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Demand Up</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.80</text><rect x=\"312.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Forecast Up</text><line x1=\"239.0\" y1=\"70.0\" x2=\"312.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.20</text><rect x=\"312.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Forecast Down</text><line x1=\"34.0\" y1=\"116.0\" x2=\"147.0\" y2=\"162.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"134.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.40</text><rect x=\"147.0\" y=\"149.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Demand Down</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"145.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.20</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Forecast Up</text><line x1=\"239.0\" y1=\"162.0\" x2=\"312.0\" y2=\"185.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"168.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">0.80</text><rect x=\"312.0\" y=\"172.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Forecast Down</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-slide-L3-ex-three-cards",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Exercise (3 Cards Different)",
+    "sectionTopic": "Slide L3 End-of-Lecture Exercises",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Experiment: draw three cards (without replacement) consecutively from a 52-card deck.</p><p>(a) Ignoring suits, what is the probability that all three cards drawn are of different ranks?</p><p>(b) How does the probability change if both all Court cards (J, Q, K) and Aces are treated as the same rank while suits remain ignored?</p><p>(c) How does the probability change if the first card is known to be a number less than 5 and not a Court card (i.e., 2, 3, or 4) while suits remain ignored?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "P(\\text{a}) = \\frac{52}{52}\\cdot\\frac{48}{51}\\cdot\\frac{44}{50}",
+        "P(\\text{b}) = \\frac{\\binom{9}{3}4^3 + 16\\binom{9}{2}4^2}{\\binom{52}{3}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Lá 1 tùy ý ($52/52$), lá 2 khác hạng lá 1 ($48/51$), lá 3 khác 2 lá đầu ($44/50$): $P = 0.8282$.</p><p><strong>(b)</strong> Gộp J, Q, K, A thành 1 nhóm (16 lá), còn 9 hạng số từ 2–10 (mỗi hạng 4 lá). Để 3 lá khác hạng: hoặc cả 3 thuộc 9 hạng số ($\\binom{9}{3}4^3 = 5,376$), hoặc 1 lá từ nhóm 16 lá và 2 lá từ 9 hạng số ($16\\binom{9}{2}4^2 = 9,216$). Tổng $= 14,592 / \\binom{52}{3} = 14,592 / 22,100 = 0.6603$ (giảm mạnh so với câu a).</p><p><strong>(c)</strong> Biết lá 1 thuộc hạng có đúng 4 lá (2, 3, hoặc 4), xác suất 2 lá sau khác hạng nhau và khác lá 1 vẫn là $\\frac{48}{51}\\cdot\\frac{44}{50} = 0.8282$ (không đổi vì mọi hạng đều có 4 lá giống nhau).</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.8282;\\;\\text{(b) } 0.6603;\\;\\text{(c) } 0.8282\\;(\\text{unchanged})",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 618 186\" role=\"img\" aria-label=\"Probability tree diagram\"><circle cx=\"28.0\" cy=\"104.5\" r=\"4.5\" fill=\"currentColor\"/><line x1=\"34.0\" y1=\"104.5\" x2=\"147.0\" y2=\"104.5\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"90.5\" y=\"99.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">52/52</text><rect x=\"147.0\" y=\"91.5\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"193.0\" y=\"108.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Card 1 (any)</text><line x1=\"239.0\" y1=\"104.5\" x2=\"312.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"82.2\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">48/51</text><rect x=\"312.0\" y=\"57.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Card 2 diff</text><line x1=\"404.0\" y1=\"70.0\" x2=\"477.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"440.5\" y=\"53.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">44/50</text><rect x=\"477.0\" y=\"34.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"523.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Card 3 diff</text><line x1=\"404.0\" y1=\"70.0\" x2=\"477.0\" y2=\"93.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"440.5\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">6/50</text><rect x=\"477.0\" y=\"80.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"523.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Card 3 match</text><line x1=\"239.0\" y1=\"104.5\" x2=\"312.0\" y2=\"139.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"275.5\" y=\"116.8\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10.5\">3/51</text><rect x=\"312.0\" y=\"126.0\" width=\"92.0\" height=\"26\" rx=\"6\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.18))\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">Card 2 same</text></svg>"
+    }
+  },
+  {
+    "id": "ch05-slide-L3-ex-bai-cao",
+    "chapter": 5,
+    "source": "slide",
+    "sourceLabel": "Slide L3 – Exercise (Bài Cào: Chín Nút & Ba Tây)",
+    "sectionTopic": "Slide L3 End-of-Lecture Exercises",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Dr. Hoang Phuong Do is playing the traditional Vietnamese three-card game (“Bài Cào”) where three cards are consecutively drawn from a 52-card deck (without replacement). (A = 1, 2–10 = face value, J/Q/K = 10; hand score is sum mod 10.)</p><p>(a) Compute the probability of achieving a “9-point” hand (“Chín Nút”).</p><p>(b) Compute the probability of achieving a “three-face-cards” hand (“Ba Tây” / “Ba Tiên”).</p><p>(c) Is it a fair rule that a “three-face-cards” hand outranks a “9-point” hand?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "|\\Omega| = \\binom{52}{3} = 22,100",
+        "P(\\text{Ba Tây}) = \\frac{\\binom{12}{3}}{\\binom{52}{3}}"
+      ],
+      "stepsHtml": "<p>Không gian mẫu bộ 3 lá không phân biệt thứ tự: $\\binom{52}{3} = 22,100$.</p><p><strong>(a) Chín Nút (tổng điểm $\\equiv 9 \\pmod{10}$, không phải Ba Tây):</strong> Duyệt tổ hợp tất cả bộ 3 lá (với A=1, 2–9 giữ nguyên, 10/J/Q/K tính 0 điểm mod 10) được đúng <strong>2,212</strong> bộ bài 9 nút → $P(\\text{Chín Nút}) = \\frac{2212}{22100} = 0.1001$ (10.06%).</p><p><strong>(b) Ba Tây (3 lá đều thuộc 12 lá hình J, Q, K):</strong> $\\binom{12}{3} = 220$ bộ → $P(\\text{Ba Tây}) = \\frac{220}{22100} = 0.0100$ (0.995%).</p><p><strong>(c) Luật chơi có công bằng không?</strong> <strong>Có!</strong> Vì Ba Tây hiếm hơn gấp khoảng 10 lần so với Chín Nút ($0.995\\% \\ll 10.06\\%$), nên quy ước Ba Tây thắng Chín Nút là hoàn toàn hợp lý về mặt xác suất.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.1001;\\;\\text{(b) } 0.0100;\\;\\text{(c) Fair (Ba Tây is 10x rarer)}",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" role=\"img\" aria-label=\"Venn diagram for Chín Nút and Ba Tây\"><rect x=\"14\" y=\"12\" width=\"352\" height=\"171\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.55\"/><text x=\"26\" y=\"30\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\" opacity=\"0.75\">S</text><circle cx=\"152\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"228\" cy=\"102\" r=\"62\" fill=\"var(--accent-fill-alt, rgba(148, 163, 184, 0.20))\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"122\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Chín Nút</text><text x=\"258\" y=\"32\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Ba Tây</text><text x=\"124\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">0.1006</text><text x=\"190.0\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">0</text><text x=\"256\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"600\">0.0100</text><text x=\"352\" y=\"173\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.85\">0.8894</text></svg>"
+    }
+  }
+]
