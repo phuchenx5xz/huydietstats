@@ -1,0 +1,910 @@
+[
+  {
+    "id": "ch08-doane-8.60",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.60",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A random sample of 30 lunch orders at Noodles and Company showed a mean bill of <span class=\"currency\">$</span>10.36 with a standard deviation of <span class=\"currency\">$</span>5.31. Find the 95 percent confidence interval for the mean bill of all lunch</p>\n<table><tr><th>orders.</th><th>NoodlesOrderSize</th></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 29}\\frac{s}{\\sqrt{n}}"
+      ],
+      "stepsHtml": "<p>Với $n=30, df=29, t_{0.025,29} = 2.045$: $10.36 \\pm 2.045(5.31/\\sqrt{30}) = [$ <span class=\"currency\">$</span>8.38, <span class=\"currency\">$</span>12.34 $]$.</p>",
+      "finalAnswerLatex": "[\\$8.38,\\; \\$12.34]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.61",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.61",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A random sample of 21 nickels measured with a very accurate micrometer showed a mean diameter of 0.834343 inch with a standard deviation of 0.001886 inch. (a) Why would nickel diameters vary? (b) Construct a 99 percent confidence interval for the true mean diameter of a nickel. (c) Discuss any assumptions that are needed. (d) What sample size would ensure an error of ±0.0005 inch with 99 percent confidence? (Data are from a project by MBA student Bob Tindall.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.005, 20}\\frac{s}{\\sqrt{n}}",
+        "n = \\left\\lceil\\left(\\frac{z_{0.005}s}{E}\\right)^2\\right\\rceil"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Hao mòn không đều, sai số sản xuất và đo đạc. <strong>(b)</strong> $df=20, t_{0.005,20}=2.845$ → $[0.8332,\\; 0.8355]$ inch. <strong>(c)</strong> Giả định tổng thể xấp xỉ chuẩn. <strong>(d)</strong> $n = \\lceil (2.5758 \\times 0.001886 / 0.0005)^2 \\rceil = 95$.</p>",
+      "finalAnswerLatex": "\\text{(b) } [0.8332, 0.8355];\\quad \\text{(d) } n = 95",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.62",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.62",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A random sample of 10 miniature Tootsie Rolls was taken from a bag. Each piece was weighed on a very accurate scale. The results in grams were</p>\n<table><tr><td>3.087</td><td>3.131</td><td>3.241</td><td>3.241</td><td>3.270</td><td>3.353</td><td>3.400</td><td>3.411</td><td>3.437</td><td>3.477</td></tr></table>\n<p>(a) Construct a 90 percent confidence interval for the true mean weight. (b) What sample size would be necessary to estimate the true weight with an error of ±0.03 gram with 90 percent con-</p>\n<table><tr><th>fidence? (Data are from a project by MBA student Henry Scussel.)</th><th>Tootsie</th></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.05, 9}\\frac{s}{\\sqrt{10}}",
+        "n = \\left\\lceil\\left(\\frac{z_{0.05}s}{E}\\right)^2\\right\\rceil"
+      ],
+      "stepsHtml": "<p>Từ 10 quan sát: $\\bar{x} = 3.3048$ g, $s = 0.1320$ g.</p><p><strong>(a)</strong> $t_{0.05,9} = 1.833$ → 90% CI: $[3.2283,\\; 3.3813]$ g.</p><p><strong>(b)</strong> $n = \\lceil (1.6449 \\times 0.1320 / 0.03)^2 \\rceil = 53$ viên.</p>",
+      "finalAnswerLatex": "\\text{(a) } [3.2283, 3.3813];\\quad \\text{(b) } n = 53",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=9) distribution diagram\"><path d=\"M 123.63 152.00 L 123.63 131.87 L 127.65 128.92 L 131.66 125.68 L 135.68 122.16 L 139.69 118.37 L 143.71 114.32 L 147.72 110.03 L 151.74 105.51 L 155.75 100.82 L 159.77 95.97 L 163.78 91.03 L 167.80 86.03 L 171.82 81.04 L 175.83 76.12 L 179.85 71.32 L 183.86 66.73 L 187.88 62.39 L 191.89 58.38 L 195.91 54.77 L 199.92 51.60 L 203.94 48.92 L 207.95 46.80 L 211.97 45.25 L 215.98 44.31 L 220.00 44.00 L 224.02 44.31 L 228.03 45.25 L 232.05 46.80 L 236.06 48.92 L 240.08 51.60 L 244.09 54.77 L 248.11 58.38 L 252.12 62.39 L 256.14 66.73 L 260.15 71.32 L 264.17 76.12 L 268.18 81.04 L 272.20 86.03 L 276.22 91.03 L 280.23 95.97 L 284.25 100.82 L 288.26 105.51 L 292.28 110.03 L 296.29 114.32 L 300.31 118.37 L 304.32 122.16 L 308.34 125.68 L 312.35 128.92 L 316.37 131.87 L 316.37 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">3.305</text><line x1=\"123.63\" y1=\"131.87\" x2=\"123.63\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"123.63\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-1.833</text><line x1=\"316.37\" y1=\"131.87\" x2=\"316.37\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"316.37\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.833</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=9)</text><text x=\"220.00\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3.228</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3.381</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.63",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.63",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Statistics students were asked to go home and fill a 1-cup measure with raisin bran, tap the cup lightly on the counter three times to settle the contents, if necessary add more raisin bran to bring the contents exactly up to the 1-cup line, spread the contents on a large plate, and count the raisins. For the 13 students who chose Kellogg’s brand, the reported results were</p>\n<table><tr><td>23</td><td>33</td><td>44</td><td>36</td><td>29</td><td>42</td><td>31</td><td>33</td><td>61</td><td>36</td><td>34</td><td>23</td><td>24</td></tr></table>\n<p>Construct a 90 percent confidence interval for the mean number of raisins per cup. Show your</p>\n<table><tr><th>work clearly.</th><th>Raisins</th></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.05, 12}\\frac{s}{\\sqrt{13}}"
+      ],
+      "stepsHtml": "<p>Từ 13 quan sát: $\\bar{x} = 34.538$, $s = 10.309$, $t_{0.05,12} = 1.782$ → 90% CI: $[29.443,\\; 39.634]$ nho khô/cốc.</p>",
+      "finalAnswerLatex": "[29.443,\\; 39.634]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.64",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.64",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A sample of 20 pages was taken without replacement from a Yellow Pages directory that has 1,591 pages. (a) Calculate the FPCF for this sample. (b) Should the population be considered effectively infinite?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\text{FPCF} = \\sqrt{\\frac{N - n}{N - 1}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $\\text{FPCF} = \\sqrt{(1591 - 20)/(1591 - 1)} = 0.9940$.</p><p><strong>(b)</strong> <strong>Có</strong> (effectively infinite) vì $n/N = 20/1591 = 1.26\\% < 5\\%$ (tức $N > 20n$).</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.9940;\\quad \\text{(b) Yes (} n/N < 5\\% \\text{)}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.65",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.65",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Twenty-five blood samples were selected by taking every seventh blood sample from racks holding 187 blood samples from the morning draw at a medical center. (a) Calculate the FPCF for this sample. (b) Should the population be considered effectively infinite?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\text{FPCF} = \\sqrt{\\frac{187 - 25}{187 - 1}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $\\text{FPCF} = \\sqrt{162/186} = 0.9333$.</p><p><strong>(b)</strong> <strong>Không</strong> vì $n/N = 25/187 = 13.4\\% > 5\\%$ ($20n = 500 > 187$).</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.9333;\\quad \\text{(b) No}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.66",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.66",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A sample of 20 pages was taken from a Yellow Pages directory. On each page, the mean area devoted to display ads was measured (a display ad is a large block of multicolored illustrations, maps, and text). The data (in square millimeters) are shown below:</p>\n<table><tr><td>0</td><td>260</td><td>356</td><td>403</td><td>536</td><td>0</td><td>268</td><td>369</td><td>428</td><td>536</td></tr><tr><td>268</td><td>396</td><td>469</td><td>536</td><td>162</td><td>338</td><td>403</td><td>536</td><td>536</td><td>130</td></tr></table>\n<p>(a) Construct a 95 percent confidence interval for the true mean. (b) What sample size would be needed to obtain an error of ±20 square millimeters with 95 percent confidence? (Data are based</p>\n<table><tr><th>on a project by MBA student Daniel R. Dalach.)</th><th>DisplayAds</th></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 19}\\frac{s}{\\sqrt{20}}",
+        "n = \\left\\lceil\\left(\\frac{1.96 s}{20}\\right)^2\\right\\rceil"
+      ],
+      "stepsHtml": "<p>Từ 20 trang: $\\bar{x} = 346.50\\text{ mm}^2$, $s = 170.38\\text{ mm}^2$.</p><p><strong>(a)</strong> $t_{0.025,19} = 2.093$ → 95% CI: $[266.76,\\; 426.24]\\text{ mm}^2$.</p><p><strong>(b)</strong> $n = \\lceil (1.96 \\times 170.38 / 20)^2 \\rceil = 279$ trang.</p>",
+      "finalAnswerLatex": "\\text{(a) } [266.76, 426.24];\\quad \\text{(b) } n = 279",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=19) distribution diagram\"><path d=\"M 109.97 152.00 L 109.97 139.92 L 114.55 137.55 L 119.14 134.86 L 123.72 131.81 L 128.31 128.40 L 132.89 124.63 L 137.48 120.50 L 142.06 116.01 L 146.64 111.20 L 151.23 106.10 L 155.81 100.75 L 160.40 95.20 L 164.98 89.54 L 169.57 83.83 L 174.15 78.16 L 178.74 72.63 L 183.32 67.33 L 187.91 62.36 L 192.49 57.82 L 197.08 53.79 L 201.66 50.38 L 206.25 47.63 L 210.83 45.63 L 215.42 44.41 L 220.00 44.00 L 224.58 44.41 L 229.17 45.63 L 233.75 47.63 L 238.34 50.38 L 242.92 53.79 L 247.51 57.82 L 252.09 62.36 L 256.68 67.33 L 261.26 72.63 L 265.85 78.16 L 270.43 83.83 L 275.02 89.54 L 279.60 95.20 L 284.19 100.75 L 288.77 106.10 L 293.36 111.20 L 297.94 116.01 L 302.52 120.50 L 307.11 124.63 L 311.69 128.40 L 316.28 131.81 L 320.86 134.86 L 325.45 137.55 L 330.03 139.92 L 330.03 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">346.5</text><line x1=\"109.97\" y1=\"139.92\" x2=\"109.97\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"109.97\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-2.093</text><line x1=\"330.03\" y1=\"139.92\" x2=\"330.03\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"330.03\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2.093</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=19)</text><text x=\"220.00\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">266.8</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">426.2</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.67",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.67",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Sixteen owners of 2010 Audi A4 sedans kept track of their average fuel economy for a month. The results are shown below. (a) Construct a 95 percent confidence interval for the mean. (b) What factor(s) limit the conclusions that can be drawn about the true mean? (Data are from www</p>\n<table><tr><th>.fueleconomy.gov.)</th><th>MPG</th><th></th><th></th><th></th><th></th><th></th><th></th></tr><tr><td>20.8</td><td>20.0</td><td>19.4</td><td>19.7</td><td>21.1</td><td>22.6</td><td>18.3</td><td>20.1</td></tr><tr><td>20.5</td><td>19.5</td><td>17.4</td><td>22.4</td><td>18.9</td><td>20.2</td><td>19.6</td><td>19.0</td></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 15}\\frac{s}{\\sqrt{16}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Từ 16 xe: $\\bar{x} = 19.9688$, $s = 1.3509$, $t_{0.025,15} = 2.131$ → 95% CI: $[19.249,\\; 20.689]$ mpg. <strong>(b)</strong> Cỡ mẫu nhỏ và tự báo cáo (self-selected sample).</p>",
+      "finalAnswerLatex": "[19.249,\\; 20.689]\\text{ mpg}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.68",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.68",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Twenty-five blood samples were selected by taking every seventh blood sample from racks holding 187 blood samples from the morning draw at a medical center. The white blood count (WBC) was measured using a Coulter Counter Model S. The mean WBC was 8.636 with a standard deviation of 3.9265. (a) Construct a 90 percent confidence interval for the true mean using the FPCF. (b) What sample size would be needed for an error of ±1.5 with 90 percent confidence? (Data are from a project by MBA student Wendy Blomquist.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.05, 24}\\frac{s}{\\sqrt{25}}\\sqrt{\\frac{187-25}{186}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $\\text{FPCF} = 0.9333$, $t_{0.05,24} = 1.711$ → 90% CI: $[7.382,\\; 9.890]$.</p><p><strong>(b)</strong> $n = \\lceil (1.6449 \\times 3.9265 / 1.5)^2 \\rceil = 19$ mẫu.</p>",
+      "finalAnswerLatex": "\\text{(a) } [7.382, 9.890];\\quad \\text{(b) } n = 19",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=24) distribution diagram\"><path d=\"M 130.06 152.00 L 130.06 127.01 L 133.80 123.84 L 137.55 120.43 L 141.30 116.78 L 145.05 112.91 L 148.79 108.84 L 152.54 104.59 L 156.29 100.18 L 160.04 95.65 L 163.79 91.03 L 167.53 86.36 L 171.28 81.70 L 175.03 77.09 L 178.78 72.59 L 182.52 68.23 L 186.27 64.09 L 190.02 60.21 L 193.77 56.64 L 197.51 53.44 L 201.26 50.65 L 205.01 48.30 L 208.76 46.44 L 212.50 45.09 L 216.25 44.27 L 220.00 44.00 L 223.75 44.27 L 227.50 45.09 L 231.24 46.44 L 234.99 48.30 L 238.74 50.65 L 242.49 53.44 L 246.23 56.64 L 249.98 60.21 L 253.73 64.09 L 257.48 68.23 L 261.22 72.59 L 264.97 77.09 L 268.72 81.70 L 272.47 86.36 L 276.21 91.03 L 279.96 95.65 L 283.71 100.18 L 287.46 104.59 L 291.21 108.84 L 294.95 112.91 L 298.70 116.78 L 302.45 120.43 L 306.20 123.84 L 309.94 127.01 L 309.94 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">8.64</text><line x1=\"130.06\" y1=\"127.01\" x2=\"130.06\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"130.06\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-1.711</text><line x1=\"309.94\" y1=\"127.01\" x2=\"309.94\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"309.94\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.711</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=24)</text><text x=\"220.00\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">7.38</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">9.89</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.69",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.69",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Twenty-one warranty repairs were selected from a population of 126 by selecting every sixth item. The population consisted of “loose, not attached” minivan electrical wires (one of several electrical failure categories the dealership mechanic can select). The mean repair cost was <span class=\"currency\">$</span>45.664 with a standard deviation of <span class=\"currency\">$</span>27.793. (a) Construct a 95 percent confidence interval for the true mean repair cost. (b) What sample size would be needed to obtain an error of ±<span class=\"currency\">$</span>5 with 95 percent confidence? *(c) Construct a 95 percent confidence interval for the true standard deviation. (Data are from a project by MBA student Tim Polulak.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 20}\\frac{s}{\\sqrt{21}}\\cdot\\text{FPCF}",
+        "\\sqrt{\\frac{(n-1)s^2}{\\chi^2_U}} \\le \\sigma \\le \\sqrt{\\frac{(n-1)s^2}{\\chi^2_L}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Không FPCF: $[33.013,\\; 58.315]$; có FPCF ($0.9165$): $[34.069,\\; 57.259]$.</p><p><strong>(b)</strong> $n = \\lceil (1.96 \\times 27.793 / 5)^2 \\rceil = 119$.</p><p><strong>(c)</strong> 95% CI cho $\\sigma$ ($df=20$): $[21.26,\\; 40.14]$.</p>",
+      "finalAnswerLatex": "\\text{(a) } [34.07, 57.26];\\;\\text{(b) } 119;\\;\\text{(c) } [21.26, 40.14]",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"χ²(df=20) distribution diagram\"><path d=\"M 107.24 152.00 L 107.24 114.07 L 111.04 119.42 L 114.84 124.16 L 118.65 128.32 L 122.45 131.94 L 126.25 135.08 L 130.06 137.77 L 133.86 140.08 L 137.66 142.04 L 141.47 143.70 L 145.27 145.10 L 149.07 146.28 L 152.88 147.27 L 156.68 148.10 L 160.48 148.79 L 164.29 149.36 L 168.09 149.83 L 171.89 150.22 L 175.69 150.55 L 179.50 150.81 L 183.30 151.03 L 187.10 151.21 L 190.91 151.36 L 194.71 151.48 L 198.51 151.58 L 202.32 151.66 L 206.12 151.72 L 209.92 151.78 L 213.73 151.82 L 217.53 151.85 L 221.33 151.88 L 225.14 151.90 L 228.94 151.92 L 232.74 151.94 L 236.55 151.95 L 240.35 151.96 L 244.15 151.97 L 247.96 151.97 L 251.76 151.98 L 255.56 151.98 L 259.37 151.99 L 263.17 151.99 L 266.97 151.99 L 270.78 151.99 L 274.58 151.99 L 278.38 152.00 L 282.19 152.00 L 285.99 152.00 L 289.79 152.00 L 289.79 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 152.00 L 39.83 141.74 L 43.67 120.28 L 47.50 96.87 L 51.33 76.28 L 55.17 60.60 L 59.00 50.32 L 62.83 45.08 L 66.67 44.11 L 70.50 46.51 L 74.33 51.39 L 78.17 57.95 L 82.00 65.53 L 85.83 73.60 L 89.67 81.75 L 93.50 89.70 L 97.33 97.24 L 101.17 104.24 L 105.00 110.64 L 108.83 116.39 L 112.67 121.52 L 116.50 126.04 L 120.33 129.99 L 124.17 133.41 L 128.00 136.37 L 131.83 138.89 L 135.67 141.05 L 139.50 142.88 L 143.33 144.42 L 147.17 145.72 L 151.00 146.81 L 154.83 147.72 L 158.67 148.47 L 162.50 149.10 L 166.33 149.62 L 170.17 150.05 L 174.00 150.41 L 177.83 150.70 L 181.67 150.94 L 185.50 151.14 L 189.33 151.30 L 193.17 151.43 L 197.00 151.54 L 200.83 151.63 L 204.67 151.70 L 208.50 151.76 L 212.33 151.80 L 216.17 151.84 L 220.00 151.87 L 223.83 151.90 L 227.67 151.92 L 231.50 151.93 L 235.33 151.95 L 239.17 151.96 L 243.00 151.97 L 246.83 151.97 L 250.67 151.98 L 254.50 151.98 L 258.33 151.99 L 262.17 151.99 L 266.00 151.99 L 269.83 151.99 L 273.67 151.99 L 277.50 152.00 L 281.33 152.00 L 285.17 152.00 L 289.00 152.00 L 292.83 152.00 L 296.67 152.00 L 300.50 152.00 L 304.33 152.00 L 308.17 152.00 L 312.00 152.00 L 315.83 152.00 L 319.67 152.00 L 323.50 152.00 L 327.33 152.00 L 331.17 152.00 L 335.00 152.00 L 338.83 152.00 L 342.67 152.00 L 346.50 152.00 L 350.33 152.00 L 354.17 152.00 L 358.00 152.00 L 361.83 152.00 L 365.67 152.00 L 369.50 152.00 L 373.33 152.00 L 377.17 152.00 L 381.00 152.00 L 384.83 152.00 L 388.67 152.00 L 392.50 152.00 L 396.33 152.00 L 400.17 152.00 L 404.00 152.00\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"65.71\" y1=\"44.00\" x2=\"65.71\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"65.71\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">20</text><line x1=\"107.24\" y1=\"114.07\" x2=\"107.24\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"107.24\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">9.591</text><line x1=\"289.79\" y1=\"152.00\" x2=\"289.79\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"289.79\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">34.17</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">χ²(df=20)</text><text x=\"198.51\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">9.59</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">34.17</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.70",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.70",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Dave the jogger runs the same route every day (about 2.2 miles). On 18 consecutive days, he recorded the number of steps using a pedometer. The results were</p>\n<table><tr><td>3,450</td><td>3,363</td><td>3,228</td><td>3,360</td><td>3,304</td><td>3,407</td><td>3,324</td><td>3,365</td><td>3,290</td></tr><tr><td>3,289</td><td>3,346</td><td>3,252</td><td>3,237</td><td>3,210</td><td>3,140</td><td>3,220</td><td>3,103</td><td>3,129</td></tr></table>\n<p>(a) Construct a 95 percent confidence interval for the true mean number of steps Dave takes on his run. (b) What sample size would be needed to obtain an error of ±20 steps with 95 percent confidence? (c) Using Excel, plot a line chart of the data. What do the data suggest about the pattern</p>\n<table><tr><th>over time?</th><th>DaveSteps</th></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 17}\\frac{s}{\\sqrt{18}}"
+      ],
+      "stepsHtml": "<p>Từ 18 ngày: $\\bar{x} = 3278.72$, $s = 97.05$, $t_{0.025,17} = 2.110$.</p><p><strong>(a)</strong> 95% CI: $[3230.46,\\; 3326.99]$ bước. <strong>(b)</strong> $n = \\lceil (1.96 \\times 97.05/20)^2 \\rceil = 91$ ngày. <strong>(c)</strong> Chuỗi thời gian có xu hướng giảm dần theo ngày (bước chân dài hơn khi khỏe lên → không độc lập/dừng).</p>",
+      "finalAnswerLatex": "\\text{(a) } [3230.46, 3326.99];\\quad \\text{(b) } n = 91",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=17) distribution diagram\"><path d=\"M 109.08 152.00 L 109.08 140.34 L 113.71 138.01 L 118.33 135.36 L 122.95 132.35 L 127.57 128.98 L 132.19 125.23 L 136.81 121.12 L 141.43 116.65 L 146.06 111.84 L 150.68 106.73 L 155.30 101.36 L 159.92 95.79 L 164.54 90.09 L 169.16 84.33 L 173.78 78.61 L 178.41 73.02 L 183.03 67.66 L 187.65 62.63 L 192.27 58.03 L 196.89 53.94 L 201.51 50.47 L 206.14 47.69 L 210.76 45.66 L 215.38 44.42 L 220.00 44.00 L 224.62 44.42 L 229.24 45.66 L 233.86 47.69 L 238.49 50.47 L 243.11 53.94 L 247.73 58.03 L 252.35 62.63 L 256.97 67.66 L 261.59 73.02 L 266.22 78.61 L 270.84 84.33 L 275.46 90.09 L 280.08 95.79 L 284.70 101.36 L 289.32 106.73 L 293.94 111.84 L 298.57 116.65 L 303.19 121.12 L 307.81 125.23 L 312.43 128.98 L 317.05 132.35 L 321.67 135.36 L 326.29 138.01 L 330.92 140.34 L 330.92 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">3279</text><line x1=\"109.08\" y1=\"140.34\" x2=\"109.08\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"109.08\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-2.11</text><line x1=\"330.92\" y1=\"140.34\" x2=\"330.92\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"330.92\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2.11</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=17)</text><text x=\"220.00\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3230</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3327</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.71",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.71",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A pediatrician’s records showed the mean height of a random sample of 25 girls at age 12 months to be 29.530 inches with a standard deviation of 1.0953 inches. (a) Construct a 95 percent confidence interval for the true mean height. (b) What sample size would be needed for 95 percent confidence and an error of ±.20 inch? (Data are from a project by statistics students Lori Bossardet, Shannon Wegner, and Stephanie Rader.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 24}\\frac{s}{\\sqrt{25}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $t_{0.025,24} = 2.064$ → 95% CI: $[29.078,\\; 29.982]$ inch. <strong>(b)</strong> $n = \\lceil (1.96 \\times 1.0953 / 0.20)^2 \\rceil = 116$.</p>",
+      "finalAnswerLatex": "\\text{(a) } [29.078, 29.982];\\quad \\text{(b) } n = 116",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.72",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.72",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A random sample of 10 exam scores showed a standard deviation of 7.2 points. Find the 95 percent confidence interval for the population standard deviation. Use Appendix E to obtain the values of χ^2 _L and χ^2 _U .</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\sqrt{\\frac{(n-1)s^2}{\\chi^2_{U}}} \\le \\sigma \\le \\sqrt{\\frac{(n-1)s^2}{\\chi^2_{L}}}"
+      ],
+      "stepsHtml": "<p>Với $n=10, df=9, s=7.2$: $\\chi^2_L = 2.700$, $\\chi^2_U = 19.023$ → 95% CI cho $\\sigma$: $[4.95,\\; 13.14]$ điểm.</p>",
+      "finalAnswerLatex": "[4.95,\\; 13.14]",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"χ²(df=9) distribution diagram\"><path d=\"M 72.03 152.00 L 72.03 57.73 L 76.56 51.18 L 81.10 46.86 L 85.64 44.55 L 90.17 44.02 L 94.71 45.01 L 99.25 47.25 L 103.78 50.50 L 108.32 54.52 L 112.86 59.12 L 117.40 64.12 L 121.93 69.37 L 126.47 74.73 L 131.01 80.11 L 135.54 85.42 L 140.08 90.59 L 144.62 95.58 L 149.15 100.34 L 153.69 104.85 L 158.23 109.10 L 162.76 113.07 L 167.30 116.77 L 171.84 120.18 L 176.37 123.34 L 180.91 126.23 L 185.45 128.88 L 189.98 131.29 L 194.52 133.48 L 199.06 135.47 L 203.59 137.27 L 208.13 138.89 L 212.67 140.35 L 217.20 141.66 L 221.74 142.83 L 226.28 143.89 L 230.81 144.82 L 235.35 145.66 L 239.89 146.41 L 244.43 147.07 L 248.96 147.66 L 253.50 148.18 L 258.04 148.64 L 262.57 149.05 L 267.11 149.41 L 271.65 149.73 L 276.18 150.01 L 280.72 150.26 L 285.26 150.47 L 289.79 150.66 L 289.79 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 152.00 L 39.83 148.43 L 43.67 139.64 L 47.50 127.92 L 51.33 114.92 L 55.17 101.81 L 59.00 89.40 L 62.83 78.19 L 66.67 68.50 L 70.50 60.46 L 74.33 54.11 L 78.17 49.41 L 82.00 46.25 L 85.83 44.49 L 89.67 44.00 L 93.50 44.61 L 97.33 46.17 L 101.17 48.51 L 105.00 51.51 L 108.83 55.02 L 112.67 58.92 L 116.50 63.11 L 120.33 67.50 L 124.17 72.00 L 128.00 76.55 L 131.83 81.09 L 135.67 85.56 L 139.50 89.94 L 143.33 94.19 L 147.17 98.29 L 151.00 102.21 L 154.83 105.95 L 158.67 109.50 L 162.50 112.85 L 166.33 116.00 L 170.17 118.96 L 174.00 121.72 L 177.83 124.30 L 181.67 126.69 L 185.50 128.91 L 189.33 130.96 L 193.17 132.85 L 197.00 134.59 L 200.83 136.20 L 204.67 137.67 L 208.50 139.01 L 212.33 140.25 L 216.17 141.37 L 220.00 142.40 L 223.83 143.33 L 227.67 144.18 L 231.50 144.96 L 235.33 145.66 L 239.17 146.29 L 243.00 146.87 L 246.83 147.39 L 250.67 147.86 L 254.50 148.28 L 258.33 148.67 L 262.17 149.01 L 266.00 149.32 L 269.83 149.60 L 273.67 149.86 L 277.50 150.08 L 281.33 150.29 L 285.17 150.47 L 289.00 150.63 L 292.83 150.78 L 296.67 150.91 L 300.50 151.03 L 304.33 151.13 L 308.17 151.23 L 312.00 151.31 L 315.83 151.39 L 319.67 151.46 L 323.50 151.52 L 327.33 151.57 L 331.17 151.62 L 335.00 151.66 L 338.83 151.70 L 342.67 151.73 L 346.50 151.76 L 350.33 151.79 L 354.17 151.81 L 358.00 151.83 L 361.83 151.85 L 365.67 151.87 L 369.50 151.88 L 373.33 151.90 L 377.17 151.91 L 381.00 151.92 L 384.83 151.93 L 388.67 151.94 L 392.50 151.94 L 396.33 151.95 L 400.17 151.96 L 404.00 151.96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"89.37\" y1=\"44.00\" x2=\"89.37\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"89.37\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">9</text><line x1=\"72.03\" y1=\"57.73\" x2=\"72.03\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"72.03\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2.7</text><line x1=\"289.79\" y1=\"150.66\" x2=\"289.79\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"289.79\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">19.023</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">χ²(df=9)</text><text x=\"180.91\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2.70</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">19.02</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.73",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.73",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A random sample of 30 lunch orders at Noodles and Company showed a standard deviation of <span class=\"currency\">$</span>5.31. Find the 90 percent confidence interval for the population standard deviation. Use Excel to obtain χ^2 _L =CHISQ.INV(α/2,d.f.) and χ^2 _U =CHISQ.INV.RT(α/2,d.f.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\sqrt{\\frac{29(5.31)^2}{\\chi^2_U}} \\le \\sigma \\le \\sqrt{\\frac{29(5.31)^2}{\\chi^2_L}}"
+      ],
+      "stepsHtml": "<p>Với $n=30, df=29, s=5.31$: $\\chi^2_L = 17.71$, $\\chi^2_U = 42.56$ → 90% CI cho $\\sigma$: $[$ <span class=\"currency\">$</span>4.38, <span class=\"currency\">$</span>6.80 $]$.</p>",
+      "finalAnswerLatex": "[\\$4.38,\\; \\$6.80]",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"χ²(df=29) distribution diagram\"><path d=\"M 141.61 152.00 L 141.61 149.77 L 144.69 150.17 L 147.78 150.51 L 150.87 150.78 L 153.95 151.01 L 157.04 151.20 L 160.13 151.35 L 163.22 151.47 L 166.30 151.57 L 169.39 151.65 L 172.48 151.72 L 175.57 151.77 L 178.65 151.82 L 181.74 151.85 L 184.83 151.88 L 187.91 151.90 L 191.00 151.92 L 194.09 151.94 L 197.18 151.95 L 200.26 151.96 L 203.35 151.97 L 206.44 151.97 L 209.52 151.98 L 212.61 151.98 L 215.70 151.99 L 218.79 151.99 L 221.87 151.99 L 224.96 151.99 L 228.05 151.99 L 231.14 152.00 L 234.22 152.00 L 237.31 152.00 L 240.40 152.00 L 243.48 152.00 L 246.57 152.00 L 249.66 152.00 L 252.75 152.00 L 255.83 152.00 L 258.92 152.00 L 262.01 152.00 L 265.10 152.00 L 268.18 152.00 L 271.27 152.00 L 274.36 152.00 L 277.44 152.00 L 280.53 152.00 L 283.62 152.00 L 286.71 152.00 L 289.79 152.00 L 289.79 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 152.00 L 39.83 137.06 L 43.67 108.66 L 47.50 81.28 L 51.33 60.83 L 55.17 48.71 L 59.00 44.14 L 62.83 45.54 L 66.67 51.17 L 70.50 59.47 L 74.33 69.16 L 78.17 79.32 L 82.00 89.28 L 85.83 98.62 L 89.67 107.11 L 93.50 114.63 L 97.33 121.17 L 101.17 126.76 L 105.00 131.48 L 108.83 135.42 L 112.67 138.68 L 116.50 141.35 L 120.33 143.53 L 124.17 145.28 L 128.00 146.70 L 131.83 147.83 L 135.67 148.73 L 139.50 149.44 L 143.33 150.00 L 147.17 150.45 L 151.00 150.80 L 154.83 151.07 L 158.67 151.28 L 162.50 151.44 L 166.33 151.57 L 170.17 151.67 L 174.00 151.75 L 177.83 151.81 L 181.67 151.85 L 185.50 151.89 L 189.33 151.91 L 193.17 151.93 L 197.00 151.95 L 200.83 151.96 L 204.67 151.97 L 208.50 151.98 L 212.33 151.98 L 216.17 151.99 L 220.00 151.99 L 223.83 151.99 L 227.67 151.99 L 231.50 152.00 L 235.33 152.00 L 239.17 152.00 L 243.00 152.00 L 246.83 152.00 L 250.67 152.00 L 254.50 152.00 L 258.33 152.00 L 262.17 152.00 L 266.00 152.00 L 269.83 152.00 L 273.67 152.00 L 277.50 152.00 L 281.33 152.00 L 285.17 152.00 L 289.00 152.00 L 292.83 152.00 L 296.67 152.00 L 300.50 152.00 L 304.33 152.00 L 308.17 152.00 L 312.00 152.00 L 315.83 152.00 L 319.67 152.00 L 323.50 152.00 L 327.33 152.00 L 331.17 152.00 L 335.00 152.00 L 338.83 152.00 L 342.67 152.00 L 346.50 152.00 L 350.33 152.00 L 354.17 152.00 L 358.00 152.00 L 361.83 152.00 L 365.67 152.00 L 369.50 152.00 L 373.33 152.00 L 377.17 152.00 L 381.00 152.00 L 384.83 152.00 L 388.67 152.00 L 392.50 152.00 L 396.33 152.00 L 400.17 152.00 L 404.00 152.00\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"59.85\" y1=\"44.00\" x2=\"59.85\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"59.85\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">29</text><line x1=\"141.61\" y1=\"149.77\" x2=\"141.61\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"141.61\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">17.708</text><line x1=\"289.79\" y1=\"152.00\" x2=\"289.79\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"289.79\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">42.557</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">χ²(df=29)</text><text x=\"215.70\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">17.7</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">42.6</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.74",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.74",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>During the Rose Bowl, the length (in seconds) of 12 randomly chosen commercial breaks during timeouts (following touchdown, turnover, field goal, or punt) were</p>\n<table><tr><td>65</td><td>75</td><td>85</td><td>95</td><td>80</td><td>100</td><td>90</td><td>80</td><td>85</td><td>85</td><td>60</td><td>65</td></tr></table>\n<p>Assuming a normal population, construct a 90 percent confidence interval for the mean length of</p>\n<table><tr><th>a commercial break during the Rose Bowl.</th><th>TimeOuts</th></tr></table>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.05, 11}\\frac{s}{\\sqrt{12}}"
+      ],
+      "stepsHtml": "<p>Từ 12 lượt nghỉ: $\\bar{x} = 80.42$s, $s = 12.33$s, $t_{0.05,11} = 1.796$ → 90% CI: $[74.02,\\; 86.81]$ giây.</p>",
+      "finalAnswerLatex": "[74.02,\\; 86.81]\\text{ sec}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.75",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.75",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A sample of 40 CDs from a student’s collection showed a mean length of 52.74 minutes with a standard deviation of 13.21 minutes. (a) Construct a 95 percent confidence interval for the mean. (b) Why might the normality assumption be an issue here? (c) What sample size would be needed to estimate µ with 95 percent confidence and an error of ±3 minutes? (Data are from a project by statistics students Michael Evatz, Nancy Petack, and Jennifer Skladanowski.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 39}\\frac{s}{\\sqrt{40}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $t_{0.025,39} = 2.023$ → 95% CI: $[48.515,\\; 56.965]$ phút. <strong>(b)</strong> Có thể tồn tại ngoại lai (CD đôi/box set hoặc single rất ngắn). <strong>(c)</strong> $n = \\lceil (1.96 \\times 13.21/3)^2 \\rceil = 75$.</p>",
+      "finalAnswerLatex": "\\text{(a) } [48.515, 56.965];\\quad \\text{(c) } n = 75",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.76",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.76",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>The Environmental Protection Agency (EPA) requires that cities monitor over 80 contaminants in their drinking water. Samples from the Lake Huron Water Treatment Plant gave the results shown here. Only the range is reported, not the mean. For each substance, estimate the standard deviation σ by using one of the methods shown in Table 8.11 in Section 8.8.</p>\n<table><tr><th>MCLG Range</th><th>Allowable</th><th></th><th></th></tr><tr><td>Substance</td><td>Detected</td><td>MCLG</td><td>Origin of Substance</td></tr><tr><td>Chromium</td><td>0.47 to 0.69</td><td>100</td><td>Discharge from steel</td></tr></table>\n<p>and pulp mills, natural erosion</p>\n<table><tr><th>Barium</th><th>0.004 to 0.019</th><th>2</th><th>Discharge from drilling wastes,</th></tr></table>\n<p>metal refineries, natural erosion</p>\n<table><tr><th>Fluoride</th><th>1.07 to 1.17</th><th>4.0</th><th>Natural erosion, water additive,</th></tr></table>\n<p>discharge from fertilizer and aluminum factories MCLG = Maximum contaminant level goal</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\hat{\\sigma}_{\\text{normal}} \\approx \\frac{\\text{Range}}{6},\\quad \\hat{\\sigma}_{\\text{uniform}} \\approx \\frac{\\text{Range}}{\\sqrt{12}}"
+      ],
+      "stepsHtml": "<p>Dùng quy tắc ước lượng $\\hat{\\sigma} \\approx R/6$ (chuẩn) hoặc $R/\\sqrt{12}$ (đều): Chromium ($R=0.22$): $0.0367$ (hoặc $0.0635$); Barium ($R=0.015$): $0.00250$ (hoặc $0.00433$); Fluoride ($R=0.10$): $0.0167$ (hoặc $0.0289$).</p>",
+      "finalAnswerLatex": "\\text{Using }R/6:\\; \\text{Cr } 0.0367,\\; \\text{Ba } 0.0025,\\; \\text{F } 0.0167",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.77",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.77",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>In a sample of 100 Planter’s Mixed Nuts, 19 were found to be almonds. (a) Construct a 90 percent confidence interval for the true proportion of almonds. (b) May normality be assumed? Explain. (c) What sample size would be needed for 90 percent confidence and an error of ±0.03? (d) Why would a quality control manager at Planter’s need to understand sampling?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "p \\pm z_{0.05}\\sqrt{\\frac{p(1-p)}{n}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $p = 0.19$ → 90% CI: $[0.125,\\; 0.255]$. <strong>(b)</strong> Có, $np=19 \\ge 10$ và $n(1-p)=81 \\ge 10$. <strong>(c)</strong> $n = \\lceil 1.6449^2(0.19)(0.81)/0.03^2 \\rceil = 463$. <strong>(d)</strong> Kiểm soát tỷ lệ hạt đắt tiền (hạnh nhân) để cân bằng chi phí và cam kết chất lượng.</p>",
+      "finalAnswerLatex": "\\text{(a) } [0.125, 0.255];\\;\\text{(b) Yes};\\;\\text{(c) } n = 463",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.78",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.78",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A study showed that fourteen of 180 publicly traded business services companies failed a test for compliance with Sarbanes-Oxley requirements for financial records and fraud protection. Assuming that these are a random sample of all publicly traded companies, construct a 95 percent confidence interval for the overall noncompliance proportion.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "p \\pm 1.96\\sqrt{\\frac{p(1-p)}{n}}"
+      ],
+      "stepsHtml": "<p>$p = 14/180 = 0.0778$, $np=14 \\ge 10$ → 95% CI: $[0.0387,\\; 0.1169]$.</p>",
+      "finalAnswerLatex": "[0.0387,\\; 0.1169]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.79",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.79",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>How “decaffeinated” is decaffeinated coffee? If a researcher wants to estimate the mean caffeine content of a cup of Starbucks’ decaffeinated espresso with 98 percent confidence and an error of ±0.1 mg, what is the required number of cups that must be tested? Assume a standard deviation of 0.5 mg, based on a small preliminary sample of 12 cups.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "n = \\left\\lceil\\left(\\frac{z_{0.01} s}{E}\\right)^2\\right\\rceil"
+      ],
+      "stepsHtml": "<p>Với 98% CI ($z_{0.01} = 2.3263$), $s = 0.5$, $E = 0.1$: $n = \\lceil (2.3263 \\times 0.5 / 0.1)^2 \\rceil = 136$ tách cà phê.</p>",
+      "finalAnswerLatex": "n = 136",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z (98%) distribution diagram\"><path d=\"M 97.72 152.00 L 97.72 144.78 L 102.81 143.00 L 107.91 140.88 L 113.00 138.39 L 118.10 135.50 L 123.19 132.18 L 128.29 128.42 L 133.38 124.20 L 138.48 119.55 L 143.57 114.46 L 148.67 108.98 L 153.76 103.17 L 158.86 97.08 L 163.95 90.82 L 169.05 84.48 L 174.14 78.17 L 179.24 72.04 L 184.33 66.20 L 189.43 60.80 L 194.52 55.96 L 199.62 51.82 L 204.71 48.47 L 209.81 46.01 L 214.90 44.51 L 220.00 44.00 L 225.10 44.51 L 230.19 46.01 L 235.29 48.47 L 240.38 51.82 L 245.48 55.96 L 250.57 60.80 L 255.67 66.20 L 260.76 72.04 L 265.86 78.17 L 270.95 84.48 L 276.05 90.82 L 281.14 97.08 L 286.24 103.17 L 291.33 108.98 L 296.43 114.46 L 301.52 119.55 L 306.62 124.20 L 311.71 128.42 L 316.81 132.18 L 321.90 135.50 L 327.00 138.39 L 332.09 140.88 L 337.19 143.00 L 342.28 144.78 L 342.28 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"97.72\" y1=\"144.78\" x2=\"97.72\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"97.72\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-2.326</text><line x1=\"342.28\" y1=\"144.78\" x2=\"342.28\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"342.28\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2.326</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z (98%)</text><text x=\"220.00\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">-2.33</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">+2.33</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.80",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.80",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Noodles & Company wants to estimate the percent of customers who order dessert, with 95 percent confidence and an error of ±10%. What is the required sample size?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "n = \\left\\lceil\\frac{z_{0.025}^2 (0.25)}{E^2}\\right\\rceil"
+      ],
+      "stepsHtml": "<p>Chưa biết $\\pi$, dùng ước lượng thận trọng $\\pi = 0.5$: $n = \\lceil 1.96^2 (0.25) / 0.10^2 \\rceil = 97$ khách.</p>",
+      "finalAnswerLatex": "n = 97",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.81",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.81",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Junior Achievement and Deloitte commissioned a “teen ethics poll” of 787 students aged 13–18, finding that 29 percent felt inadequately prepared to make ethical judgments. (a) Assuming that this was a random sample, find the 95 percent confidence interval for the true proportion of U.S. teens who feel inadequately prepared to make ethical judgments. (b) Is the sample size large enough to assume normality? (See http://ja.org/.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "0.29 \\pm 1.96\\sqrt{\\frac{0.29(0.71)}{787}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> 95% CI: $[0.258,\\; 0.322]$. <strong>(b)</strong> Có, $np \\approx 228 \\ge 10$ và $n(1-p) \\approx 559 \\ge 10$.</p>",
+      "finalAnswerLatex": "\\text{(a) } [0.258, 0.322];\\quad \\text{(b) Yes}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.82",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.82",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A random sample of 30 cans of Del Vino crushed tomatoes revealed a mean weight of 798.3 grams (excluding the juice). The can-filling process for Del Vino crushed tomatoes has a known standard deviation of 3.1 grams. Construct the 95 percent confidence interval for the mean weight of cans, assuming that the weight of cans is a normally distributed random variable.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm z_{0.025}\\frac{\\sigma}{\\sqrt{n}}"
+      ],
+      "stepsHtml": "<p>Đã biết $\\sigma = 3.1$: $798.3 \\pm 1.96(3.1/\\sqrt{30}) = [797.19,\\; 799.41]$ g.</p>",
+      "finalAnswerLatex": "[797.19,\\; 799.41]\\text{ g}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.83",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.83",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A poll of 125 college students who watch The Big Bang Theory showed that 83 of them usually watch on a mobile device (e.g., laptop). (a) Assuming that this was a random sample, construct a 90 percent confidence interval for the proportion of all college students who usually watch this show on a mobile device. (b) Would a finite population correction be required? Explain.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "p \\pm 1.645\\sqrt{\\frac{p(1-p)}{125}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $p = 83/125 = 0.6640$ → 90% CI: $[0.595,\\; 0.733]$. <strong>(b)</strong> Không cần FPCF vì tổng thể sinh viên rất lớn ($n/N \\ll 5\\%$).</p>",
+      "finalAnswerLatex": "\\text{(a) } [0.595, 0.733];\\quad \\text{(b) No}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.84",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.84",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A survey of 4,581 U.S. households that owned a mobile phone found that 58 percent are satisfied with the coverage of their cellular phone provider. Assuming that this was a random sample, construct a 90 percent confidence interval for the true proportion of satisfied U.S. mobile phone owners.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "0.58 \\pm 1.645\\sqrt{\\frac{0.58(0.42)}{4581}}"
+      ],
+      "stepsHtml": "<p>90% CI: $[0.5680,\\; 0.5920]$.</p>",
+      "finalAnswerLatex": "[0.5680,\\; 0.5920]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.85",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.85",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A “teen ethics poll” was commissioned by Junior Achievement and Deloitte. The survey by Harris Interactive surveyed 787 students aged 13–18. (a) Assuming that this was a random sample of all students in this age group, find the margin of error of the poll. (b) Would the margin of error be greater or smaller for the subgroup consisting only of male students? Explain. (See http://ja.org/.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "E = 1.96\\sqrt{\\frac{0.25}{787}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Sai số biên (margin of error, 95% CI): $\\pm 0.035$ ($\\pm 3.5\\%$). <strong>(b)</strong> <strong>Lớn hơn (greater)</strong> vì nhóm nam có cỡ mẫu nhỏ hơn ($n$ giảm thì $E$ tăng).</p>",
+      "finalAnswerLatex": "\\text{(a) } \\pm 0.035;\\quad \\text{(b) Greater}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.86",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.86",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Biting an unpopped kernel of popcorn hurts! As an experiment, a self-confessed connoisseur of cheap popcorn carefully counted 773 kernels and put them in a popper. After popping, the unpopped kernels were counted. There were 86. (a) Construct a 90 percent confidence interval for the proportion of all kernels that would not pop. (b) Check the normality assumption for p.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "p \\pm 1.645\\sqrt{\\frac{p(1-p)}{773}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $p = 86/773 = 0.1113$ → 90% CI: $[0.0927,\\; 0.1299]$. <strong>(b)</strong> Đạt chuẩn chuẩn hóa vì $np=86 \\ge 10$ và $n(1-p)=687 \\ge 10$.</p>",
+      "finalAnswerLatex": "\\text{(a) } [0.0927, 0.1299];\\quad \\text{(b) Normality OK}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.87",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.87",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A sample of 213 newspaper tire ads from several Sunday papers showed that 98 contained a lowprice guarantee (offer to “meet or beat any price”). (a) Assuming that this was a random sample, construct a 95 percent confidence interval for the proportion of all Sunday newspaper tire ads that contain a low-price guarantee. (b) Is the criterion for normality of p met?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "p \\pm 1.96\\sqrt{\\frac{p(1-p)}{213}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $p = 98/213 = 0.4601$ → 95% CI: $[0.393,\\; 0.527]$. <strong>(b)</strong> Có, $np=98 \\ge 10$ và $n(1-p)=115 \\ge 10$.</p>",
+      "finalAnswerLatex": "\\text{(a) } [0.393, 0.527];\\quad \\text{(b) Yes}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.88",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.88",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A physician’s billing office conducted a random check of patient records and found that 36 of 50 patients had changed insurance plans within the past year. Construct a 90 percent confidence interval for the true proportion.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "0.72 \\pm 1.645\\sqrt{\\frac{0.72(0.28)}{50}}"
+      ],
+      "stepsHtml": "<p>$p = 36/50 = 0.72$ → 90% CI: $[0.6156,\\; 0.8244]$.</p>",
+      "finalAnswerLatex": "[0.6156,\\; 0.8244]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.89",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.89",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Of 250 college students taking a statistics class, 4 reported an allergy to peanuts. (a) Is the criterion for normality of p met? (b) Assuming that this was a random sample, use MINITAB to construct a 95 per cent confidence interval for the proportion of all college statistics students with a peanut allergy.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "np = 4 < 10 \\implies \\text{Exact Clopper–Pearson Binomial CI}"
+      ],
+      "stepsHtml": "<p><strong>(a) Không</strong>, vì $np = 4 < 10$ nên không được dùng xấp xỉ chuẩn $z$.</p><p><strong>(b)</strong> Dùng khoảng tin cậy nhị thức chính xác (Exact Clopper–Pearson, như MINITAB): $[0.0044,\\; 0.0405]$.</p>",
+      "finalAnswerLatex": "\\text{(a) No (}np=4<10\\text{)};\\quad \\text{(b) } [0.0044, 0.0405]",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"χ² distribution diagram\"><path d=\"M 47.50 152.00 L 47.50 142.29 L 48.31 141.06 L 49.13 139.78 L 49.94 138.46 L 50.76 137.10 L 51.57 135.70 L 52.39 134.27 L 53.20 132.80 L 54.02 131.31 L 54.83 129.80 L 55.65 128.26 L 56.46 126.70 L 57.28 125.13 L 58.09 123.54 L 58.90 121.94 L 59.72 120.33 L 60.53 118.71 L 61.35 117.09 L 62.16 115.46 L 62.98 113.83 L 63.79 112.20 L 64.61 110.57 L 65.42 108.95 L 66.24 107.33 L 67.05 105.72 L 67.86 104.11 L 68.68 102.52 L 69.49 100.93 L 70.31 99.36 L 71.12 97.80 L 71.94 96.25 L 72.75 94.72 L 73.57 93.20 L 74.38 91.70 L 75.20 90.22 L 76.01 88.75 L 76.83 87.31 L 77.64 85.88 L 78.45 84.48 L 79.27 83.09 L 80.08 81.73 L 80.90 80.39 L 81.71 79.07 L 82.53 77.77 L 83.34 76.50 L 84.16 75.25 L 84.97 74.02 L 85.79 72.82 L 86.60 71.64 L 86.60 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 152.00 L 39.83 150.73 L 43.67 147.31 L 47.50 142.29 L 51.33 136.12 L 55.17 129.17 L 59.00 121.75 L 62.83 114.12 L 66.67 106.48 L 70.50 98.99 L 74.33 91.79 L 78.17 84.97 L 82.00 78.61 L 85.83 72.75 L 89.67 67.44 L 93.50 62.69 L 97.33 58.51 L 101.17 54.90 L 105.00 51.84 L 108.83 49.33 L 112.67 47.33 L 116.50 45.83 L 120.33 44.79 L 124.17 44.19 L 128.00 44.00 L 131.83 44.18 L 135.67 44.71 L 139.50 45.55 L 143.33 46.67 L 147.17 48.05 L 151.00 49.65 L 154.83 51.45 L 158.67 53.42 L 162.50 55.55 L 166.33 57.80 L 170.17 60.16 L 174.00 62.61 L 177.83 65.12 L 181.67 67.69 L 185.50 70.29 L 189.33 72.92 L 193.17 75.56 L 197.00 78.20 L 200.83 80.83 L 204.67 83.44 L 208.50 86.02 L 212.33 88.57 L 216.17 91.07 L 220.00 93.54 L 223.83 95.95 L 227.67 98.30 L 231.50 100.60 L 235.33 102.84 L 239.17 105.01 L 243.00 107.12 L 246.83 109.16 L 250.67 111.14 L 254.50 113.06 L 258.33 114.90 L 262.17 116.68 L 266.00 118.39 L 269.83 120.04 L 273.67 121.62 L 277.50 123.14 L 281.33 124.60 L 285.17 126.00 L 289.00 127.34 L 292.83 128.62 L 296.67 129.84 L 300.50 131.01 L 304.33 132.12 L 308.17 133.18 L 312.00 134.20 L 315.83 135.16 L 319.67 136.08 L 323.50 136.96 L 327.33 137.79 L 331.17 138.58 L 335.00 139.33 L 338.83 140.04 L 342.67 140.72 L 346.50 141.36 L 350.33 141.96 L 354.17 142.54 L 358.00 143.09 L 361.83 143.60 L 365.67 144.09 L 369.50 144.55 L 373.33 144.99 L 377.17 145.40 L 381.00 145.79 L 384.83 146.16 L 388.67 146.51 L 392.50 146.84 L 396.33 147.15 L 400.17 147.44 L 404.00 147.72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"128.00\" y1=\"44.00\" x2=\"128.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"128.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0.016</text><line x1=\"47.50\" y1=\"142.29\" x2=\"47.50\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"47.50\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">0.5</text><line x1=\"86.60\" y1=\"71.64\" x2=\"86.60\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"86.60\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2.2</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">χ²</text><text x=\"67.05\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0.0044</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0.0405</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.90",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.90",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) A poll of 2,277 likely voters was conducted on the president’s performance. Approximately what margin of error would the approval rating estimate have? (b) The poll showed that 44 percent approved the president’s performance. Construct a 90 percent confidence interval for the true proportion. (c) Would you say that the percentage of all voters who approve of the president’s performance could be 50 percent?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "E_{95\\%} = 1.96\\sqrt{\\frac{0.25}{2277}}",
+        "0.44 \\pm 1.645\\sqrt{\\frac{0.44(0.56)}{2277}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> Sai số biên 95% CI: $\\pm 0.0205$ ($\\approx \\pm 2.05\\%$). <strong>(b)</strong> 90% CI: $[0.4229,\\; 0.4571]$. <strong>(c) Không</strong>, vì $0.50$ nằm hoàn toàn ngoài khoảng $[0.4229,\\; 0.4571]$.</p>",
+      "finalAnswerLatex": "\\text{(a) }\\pm 2.05\\%;\\;\\text{(b) } [0.4229, 0.4571];\\;\\text{(c) No}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.91",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.91",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>To determine the proportion of taxpayers who prefer filing tax returns electronically, a survey of 600 taxpayers was conducted. Calculate the margin of error used to estimate this proportion. What assumptions are required to find the margin of error?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "E = 1.96\\sqrt{\\frac{0.25}{600}}"
+      ],
+      "stepsHtml": "<p>Với 95% CI và cách tính thận trọng ($\\pi=0.5$): $E = 0.0400 \\approx \\pm 0.04$ ($\\pm 4\\%$). Giả định: mẫu ngẫu nhiên đơn giản, tổng thể lớn.</p>",
+      "finalAnswerLatex": "E \\approx \\pm 0.04\\; (\\pm 4\\%)",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.92",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.92",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>A sample of 40 CDs from a student’s collection showed a mean length of 52.74 minutes with a standard deviation of 13.21 minutes. Construct a 95 percent confidence interval for the population standard deviation. (Data are from a project by statistics students Michael Evatz, Nancy Petack, and Jennifer Skladanowski.)</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\sqrt{\\frac{39(13.21)^2}{\\chi^2_U}} \\le \\sigma \\le \\sqrt{\\frac{39(13.21)^2}{\\chi^2_L}}"
+      ],
+      "stepsHtml": "<p>Với $n=40, df=39, s=13.21$: $\\chi^2_L = 23.65$, $\\chi^2_U = 58.12$ → 95% CI cho $\\sigma$: $[10.82,\\; 16.96]$ phút.</p>",
+      "finalAnswerLatex": "[10.82,\\; 16.96]\\text{ min}",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"χ²(df=39) distribution diagram\"><path d=\"M 139.29 152.00 L 139.29 151.80 L 142.43 151.85 L 145.56 151.89 L 148.70 151.92 L 151.83 151.94 L 154.97 151.96 L 158.10 151.97 L 161.24 151.98 L 164.38 151.98 L 167.51 151.99 L 170.65 151.99 L 173.78 151.99 L 176.92 151.99 L 180.05 152.00 L 183.19 152.00 L 186.32 152.00 L 189.46 152.00 L 192.59 152.00 L 195.73 152.00 L 198.87 152.00 L 202.00 152.00 L 205.14 152.00 L 208.27 152.00 L 211.41 152.00 L 214.54 152.00 L 217.68 152.00 L 220.81 152.00 L 223.95 152.00 L 227.08 152.00 L 230.22 152.00 L 233.35 152.00 L 236.49 152.00 L 239.63 152.00 L 242.76 152.00 L 245.90 152.00 L 249.03 152.00 L 252.17 152.00 L 255.30 152.00 L 258.44 152.00 L 261.57 152.00 L 264.71 152.00 L 267.84 152.00 L 270.98 152.00 L 274.12 152.00 L 277.25 152.00 L 280.39 152.00 L 283.52 152.00 L 286.66 152.00 L 289.79 152.00 L 289.79 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 152.00 L 39.83 127.22 L 43.67 88.09 L 47.50 59.29 L 51.33 45.74 L 55.17 44.96 L 59.00 52.62 L 62.83 64.79 L 66.67 78.56 L 70.50 92.07 L 74.33 104.30 L 78.17 114.79 L 82.00 123.45 L 85.83 130.40 L 89.67 135.85 L 93.50 140.04 L 97.33 143.23 L 101.17 145.62 L 105.00 147.39 L 108.83 148.69 L 112.67 149.63 L 116.50 150.32 L 120.33 150.81 L 124.17 151.16 L 128.00 151.41 L 131.83 151.59 L 135.67 151.71 L 139.50 151.80 L 143.33 151.86 L 147.17 151.90 L 151.00 151.93 L 154.83 151.95 L 158.67 151.97 L 162.50 151.98 L 166.33 151.99 L 170.17 151.99 L 174.00 151.99 L 177.83 152.00 L 181.67 152.00 L 185.50 152.00 L 189.33 152.00 L 193.17 152.00 L 197.00 152.00 L 200.83 152.00 L 204.67 152.00 L 208.50 152.00 L 212.33 152.00 L 216.17 152.00 L 220.00 152.00 L 223.83 152.00 L 227.67 152.00 L 231.50 152.00 L 235.33 152.00 L 239.17 152.00 L 243.00 152.00 L 246.83 152.00 L 250.67 152.00 L 254.50 152.00 L 258.33 152.00 L 262.17 152.00 L 266.00 152.00 L 269.83 152.00 L 273.67 152.00 L 277.50 152.00 L 281.33 152.00 L 285.17 152.00 L 289.00 152.00 L 292.83 152.00 L 296.67 152.00 L 300.50 152.00 L 304.33 152.00 L 308.17 152.00 L 312.00 152.00 L 315.83 152.00 L 319.67 152.00 L 323.50 152.00 L 327.33 152.00 L 331.17 152.00 L 335.00 152.00 L 338.83 152.00 L 342.67 152.00 L 346.50 152.00 L 350.33 152.00 L 354.17 152.00 L 358.00 152.00 L 361.83 152.00 L 365.67 152.00 L 369.50 152.00 L 373.33 152.00 L 377.17 152.00 L 381.00 152.00 L 384.83 152.00 L 388.67 152.00 L 392.50 152.00 L 396.33 152.00 L 400.17 152.00 L 404.00 152.00\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"53.47\" y1=\"44.00\" x2=\"53.47\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"53.47\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">39</text><line x1=\"139.29\" y1=\"151.80\" x2=\"139.29\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"139.29\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">23.654</text><line x1=\"289.79\" y1=\"152.00\" x2=\"289.79\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"289.79\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">58.12</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">χ²(df=39)</text><text x=\"214.54\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">23.7</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">58.1</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-doane-8.93",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.93",
+    "sectionTopic": "Sampling Distributions and Estimation",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Vail Resorts would like to send a survey to their guests asking about their satisfaction with the new 2009 website design. They would like to have a margin of error of ±5 percent on responses with 95 percent confidence. (a) Using the conservative approach, what sample size is needed to ensure this level of confidence and margin of error? (b) If Vail Resorts wanted the margin of error to be only ±2.5 percent, what would happen to the required sample size?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "appendix_g_and_python",
+      "formulasLatex": [
+        "n = \\left\\lceil\\frac{1.96^2 (0.25)}{E^2}\\right\\rceil"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $E=0.05$: $n = 385$. <strong>(b)</strong> Giảm $E$ một nửa còn $0.025$ làm cỡ mẫu tăng <strong>gấp 4 lần</strong> lên $n = 1537$.</p>",
+      "finalAnswerLatex": "\\text{(a) } 385;\\quad \\text{(b) } 1537\\; (4\\times)",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.94",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.94",
+    "sectionTopic": "Mini-projects",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>This is an exercise using Excel. (a) Use =RANDBETWEEN(0,99) to create 20 samples of size n = 4 by choosing two-digit random numbers between 00 and 99. (b) For each sample, calculate the mean. (c) Make a histogram of the 80 individual X-values using bins 10 units wide (i.e., 0, 10, 20, . . . , 100). Describe the shape of the histogram. (d) Make a histogram of your 20 sample means using bins 10 units wide. (e) Discuss the histogram shape. Does the Central Limit Theorem seem to be working? (f) Find the mean of your 20 sample means. Was it what you would expect? Explain. (g) Find the standard deviation of your 20 sample means. Was it what you would expect?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\mu_{\\bar{X}} = \\mu = 49.5,\\quad \\sigma_{\\bar{X}} = \\frac{\\sigma}{\\sqrt{4}} \\approx 14.43"
+      ],
+      "stepsHtml": "<p>Tổng thể $U(0, 99)$ phẳng (uniform) có $\\mu = 49.5, \\sigma \\approx 28.87$. Theo Định lý Giới hạn Trung tâm (CLT), phân phối của 20 trung bình mẫu ($n=4$) sẽ có dạng hình chuông đối xứng hơn nhiều, trung bình gần $49.5$ và độ lệch chuẩn giảm một nửa xuống $\\approx 14.43$.</p>",
+      "finalAnswerLatex": "\\mu_{\\bar{X}} \\approx 49.5,\\; \\sigma_{\\bar{X}} \\approx 14.43\\text{ (bell-shaped via CLT)}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.95",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.95",
+    "sectionTopic": "Mini-projects",
+    "isHard": false,
+    "requiresExternalData": true,
+    "questionHtml": "<p>For 10 tanks of gas for your car, calculate the miles per gallon. (a) Construct a 95 percent confidence interval for the true mean mpg for your car. (b) How many tanks of gas would you need to obtain an error of ±0.2 mpg with 95 percent confidence? Use the value of s from your sample.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.025, 9}\\frac{s}{\\sqrt{10}}",
+        "n = \\left\\lceil\\left(\\frac{1.96 s}{0.2}\\right)^2\\right\\rceil"
+      ],
+      "stepsHtml": "<p>Bài tập thực hành thu thập dữ liệu cá nhân: tính $\\bar{x}, s$ từ 10 bình xăng, dùng $t_{0.025,9} = 2.262$ để lập 95% CI và thay $s$ vào công thức $n = \\lceil (1.96 s / 0.2)^2 \\rceil$.</p>",
+      "finalAnswerLatex": "\\bar{x} \\pm 2.262\\frac{s}{\\sqrt{10}};\\quad n = \\lceil (9.8 s)^2 \\rceil",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.96",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.96",
+    "sectionTopic": "Mini-projects",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) Look at 50 vehicles in a parking lot near you. Count the number that are SUVs (state your definition of SUV). Use any sampling method you like (e.g., the first 50 you see). (b) Construct a 95 percent confidence interval for the true population proportion of SUVs. (c) What sample size would be needed to ensure an error of ±0.025 with 98 percent confidence? (d) Would the proportion be the same if this experiment were repeated in a university parking lot?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "p \\pm 1.96\\sqrt{\\frac{p(1-p)}{50}}",
+        "n = \\left\\lceil\\frac{2.3263^2(0.25)}{0.025^2}\\right\\rceil"
+      ],
+      "stepsHtml": "<p><strong>(a)–(b)</strong> Đếm tỷ lệ mẫu $p = x/50$ rồi lập 95% CI $p \\pm 1.96\\sqrt{p(1-p)/50}$.</p><p><strong>(c)</strong> Với 98% CI ($z=2.3263$), $E=0.025$ (thận trọng $\\pi=0.5$): $n = 2165$ xe. <strong>(d)</strong> Sẽ khác ở bãi xe đại học vì sinh viên thường đi xe sedan/hatchback nhỏ gọn nhiều hơn SUV.</p>",
+      "finalAnswerLatex": "\\text{(c) } n = 2165;\\quad \\text{(d) Different (fewer SUVs at university)}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-doane-8.97",
+    "chapter": 8,
+    "source": "doane",
+    "sourceLabel": "Doane 8.97",
+    "sectionTopic": "Mini-projects",
+    "isHard": false,
+    "requiresExternalData": true,
+    "questionHtml": "<p>(a) From the New York Stock Exchange website, take a random sample of 30 companies that are on the IPO (Initial Public Offering) Showcase list for last year. (b) Calculate a 90 percent confidence interval for the average closing stock price on the day of the IPO.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "python_scipy",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.05, 29}\\frac{s}{\\sqrt{30}}"
+      ],
+      "stepsHtml": "<p>Bài tập thực hành lấy mẫu 30 cổ phiếu IPO từ NYSE: tính $\\bar{x}, s$ và áp dụng $t_{0.05,29} = 1.699$ để xây dựng 90% CI.</p>",
+      "finalAnswerLatex": "\\bar{x} \\pm 1.699\\frac{s}{\\sqrt{30}}",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-slide-L5-clt-sample-mean",
+    "chapter": 8,
+    "source": "slide",
+    "sourceLabel": "Slide L5 – CLT (Sample Mean)",
+    "sectionTopic": "Central Limit Theorem & Sampling Distributions (Slide L5)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) A random sample of size $n=36$ is selected from a population with $\\mu=8, \\sigma^2=9$. Find $P(7.75 \\le \\bar{X} \\le 8.25)$. (b) Worker weights have $\\mu=167$ lbs, $\\sigma=27$ lbs. For $n=36$, find $P(163 \\le \\bar{X} \\le 170)$. (c) Exam scores follow $N(70, 225)$; for $n=25$, find the range containing the middle 95% of sample means.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "\\bar{X} \\sim N\\left(\\mu,\\; \\frac{\\sigma^2}{n}\\right)"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $\\sigma_{\\bar{X}} = 3/6 = 0.5$: $P(-0.5 \\le Z \\le 0.5) = 0.3829$.</p><p><strong>(b)</strong> $\\sigma_{\\bar{X}} = 27/6 = 4.5$: $P(-0.889 \\le Z \\le 0.667) = 0.5605$.</p><p><strong>(c)</strong> $\\sigma_{\\bar{X}} = 15/5 = 3$: $70 \\pm 1.96(3) = [64.12,\\; 75.88]$.</p>",
+      "finalAnswerLatex": "\\text{(a) } 0.3829;\\;\\text{(b) } 0.5605;\\;\\text{(c) } [64.12, 75.88]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-slide-L5-sampling-prop",
+    "chapter": 8,
+    "source": "slide",
+    "sourceLabel": "Slide L5 – Sampling Distribution of p",
+    "sectionTopic": "Central Limit Theorem & Sampling Distributions (Slide L5)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>If the true proportion of undergraduate students planning postgraduate studies is $\\pi = 0.40$, what is the probability that a random sample of $n = 200$ yields a sample proportion $p$ between $0.40$ and $0.45$?</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "\\sigma_p = \\sqrt{\\frac{\\pi(1-\\pi)}{n}}"
+      ],
+      "stepsHtml": "<p>Kiểm tra chuẩn hóa: $n\\pi = 80 \\ge 10, n(1-\\pi) = 120 \\ge 10$. $\\sigma_p = \\sqrt{0.24/200} = 0.0346$ → $P(0 \\le Z \\le 1.443) = 0.4255$.</p>",
+      "finalAnswerLatex": "P(0.40 \\le p \\le 0.45) = 0.4255",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-slide-L5-ci-mean-known-sigma-coke",
+    "chapter": 8,
+    "source": "slide",
+    "sourceLabel": "Slide L5 – CI for μ (Known σ, Coca-Cola)",
+    "sectionTopic": "Confidence Intervals (Slide L5)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>The liquid volume in a half-litre Coca-Cola bottle is normally distributed with known $\\sigma = 1.20$ ml. A sample of $n = 10$ bottles gives $\\bar{x} = 503.5$ ml. Construct the 90%, 95%, and 99% confidence intervals for $\\mu$.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm z_{\\alpha/2}\\frac{\\sigma}{\\sqrt{n}}"
+      ],
+      "stepsHtml": "<p>$SE = 1.20/\\sqrt{10} = 0.3795$:</p><ul><li>90% ($z=1.645$): $[502.88,\\; 504.12]$</li><li>95% ($z=1.960$): $[502.76,\\; 504.24]$</li><li>99% ($z=2.576$): $[502.52,\\; 504.48]$</li></ul>",
+      "finalAnswerLatex": "90\\%:[502.88,504.12];\\;95\\%:[502.76,504.24];\\;99\\%:[502.52,504.48]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-slide-L5-ci-mean-unknown-sigma-gmat",
+    "chapter": 8,
+    "source": "slide",
+    "sourceLabel": "Slide L5 – CI for μ (Unknown σ, GMAT)",
+    "sectionTopic": "Confidence Intervals (Slide L5)",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>Consider a random sample of GMAT scores submitted by 20 MBA applicants:</p><table><tr><td>530</td><td>450</td><td>600</td><td>570</td><td>360</td><td>550</td><td>640</td><td>490</td><td>460</td><td>550</td></tr><tr><td>480</td><td>440</td><td>530</td><td>470</td><td>560</td><td>500</td><td>430</td><td>640</td><td>420</td><td>530</td></tr></table><p>Assuming a normal population, construct a 90% confidence interval for the mean GMAT score.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "\\bar{x} \\pm t_{0.05, 19}\\frac{s}{\\sqrt{20}}"
+      ],
+      "stepsHtml": "<p>Từ 20 điểm: $\\bar{x} = 510.00$, $s = 73.77$, $t_{0.05, 19} = 1.729$ → 90% CI: $[481.48,\\; 538.52]$.</p>",
+      "finalAnswerLatex": "[481.48,\\; 538.52]",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=19) distribution diagram\"><path d=\"M 129.10 152.00 L 129.10 127.78 L 132.88 124.64 L 136.67 121.25 L 140.46 117.62 L 144.25 113.76 L 148.04 109.68 L 151.82 105.42 L 155.61 100.99 L 159.40 96.43 L 163.19 91.77 L 166.97 87.06 L 170.76 82.35 L 174.55 77.68 L 178.34 73.11 L 182.12 68.69 L 185.91 64.48 L 189.70 60.53 L 193.49 56.90 L 197.27 53.63 L 201.06 50.79 L 204.85 48.39 L 208.64 46.49 L 212.42 45.12 L 216.21 44.28 L 220.00 44.00 L 223.79 44.28 L 227.58 45.12 L 231.36 46.49 L 235.15 48.39 L 238.94 50.79 L 242.73 53.63 L 246.51 56.90 L 250.30 60.53 L 254.09 64.48 L 257.88 68.69 L 261.66 73.11 L 265.45 77.68 L 269.24 82.35 L 273.03 87.06 L 276.81 91.77 L 280.60 96.43 L 284.39 100.99 L 288.18 105.42 L 291.96 109.68 L 295.75 113.76 L 299.54 117.62 L 303.33 121.25 L 307.12 124.64 L 310.90 127.78 L 310.90 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">510</text><line x1=\"129.10\" y1=\"127.78\" x2=\"129.10\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"129.10\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-1.729</text><line x1=\"310.90\" y1=\"127.78\" x2=\"310.90\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"310.90\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.729</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=19)</text><text x=\"220.00\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">481.5</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">538.5</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-slide-L5-ci-prop-cash-online",
+    "chapter": 8,
+    "source": "slide",
+    "sourceLabel": "Slide L5 – CI for π (Cash & Online Orders)",
+    "sectionTopic": "Confidence Intervals (Slide L5)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) A random sample of 75 retail purchases shows 25 paid in cash. Construct a 95% CI for the proportion paid in cash. (b) A random sample of 200 restaurants reveals 30 offer an online ordering link. Construct a 90% CI for the true proportion.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "p \\pm z_{\\alpha/2}\\sqrt{\\frac{p(1-p)}{n}}"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $p = 25/75 = 0.3333$ → 95% CI: $[0.2266,\\; 0.4400]$.</p><p><strong>(b)</strong> $p = 30/200 = 0.15$ → 90% CI: $[0.1085,\\; 0.1915]$.</p>",
+      "finalAnswerLatex": "\\text{(a) } [0.2266, 0.4400];\\quad \\text{(b) } [0.1085, 0.1915]",
+      "diagramSvg": null
+    }
+  },
+  {
+    "id": "ch08-slide-L5-ci-variance-pizza",
+    "chapter": 8,
+    "source": "slide",
+    "sourceLabel": "Slide L5 – CI for Variance σ² (Pizza Delivery)",
+    "sectionTopic": "Confidence Intervals (Slide L5)",
+    "isHard": true,
+    "requiresExternalData": false,
+    "questionHtml": "<p>On a Saturday night, charges for $n = 40$ pizza delivery orders show $\\bar{x} = 24.75$ and sample variance $s^2 = 12.50$ (symmetric, no outliers). Construct the 95% confidence interval for the population variance $\\sigma^2$.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "\\frac{(n-1)s^2}{\\chi^2_{\\alpha/2,\\; n-1}} \\le \\sigma^2 \\le \\frac{(n-1)s^2}{\\chi^2_{1-\\alpha/2,\\; n-1}}"
+      ],
+      "stepsHtml": "<p>Với $df = 39$: $\\chi^2_L = 23.654$, $\\chi^2_U = 58.120$, $(n-1)s^2 = 39(12.50) = 487.5$ → 95% CI cho $\\sigma^2$: $[8.39,\\; 20.61]$.</p>",
+      "finalAnswerLatex": "[8.39,\\; 20.61]",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"χ²(df=39) distribution diagram\"><path d=\"M 139.29 152.00 L 139.29 151.80 L 142.43 151.85 L 145.56 151.89 L 148.70 151.92 L 151.83 151.94 L 154.97 151.96 L 158.10 151.97 L 161.24 151.98 L 164.38 151.98 L 167.51 151.99 L 170.65 151.99 L 173.78 151.99 L 176.92 151.99 L 180.05 152.00 L 183.19 152.00 L 186.32 152.00 L 189.46 152.00 L 192.59 152.00 L 195.73 152.00 L 198.87 152.00 L 202.00 152.00 L 205.14 152.00 L 208.27 152.00 L 211.41 152.00 L 214.54 152.00 L 217.68 152.00 L 220.81 152.00 L 223.95 152.00 L 227.08 152.00 L 230.22 152.00 L 233.35 152.00 L 236.49 152.00 L 239.63 152.00 L 242.76 152.00 L 245.90 152.00 L 249.03 152.00 L 252.17 152.00 L 255.30 152.00 L 258.44 152.00 L 261.57 152.00 L 264.71 152.00 L 267.84 152.00 L 270.98 152.00 L 274.12 152.00 L 277.25 152.00 L 280.39 152.00 L 283.52 152.00 L 286.66 152.00 L 289.79 152.00 L 289.79 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 152.00 L 39.83 127.22 L 43.67 88.09 L 47.50 59.29 L 51.33 45.74 L 55.17 44.96 L 59.00 52.62 L 62.83 64.79 L 66.67 78.56 L 70.50 92.07 L 74.33 104.30 L 78.17 114.79 L 82.00 123.45 L 85.83 130.40 L 89.67 135.85 L 93.50 140.04 L 97.33 143.23 L 101.17 145.62 L 105.00 147.39 L 108.83 148.69 L 112.67 149.63 L 116.50 150.32 L 120.33 150.81 L 124.17 151.16 L 128.00 151.41 L 131.83 151.59 L 135.67 151.71 L 139.50 151.80 L 143.33 151.86 L 147.17 151.90 L 151.00 151.93 L 154.83 151.95 L 158.67 151.97 L 162.50 151.98 L 166.33 151.99 L 170.17 151.99 L 174.00 151.99 L 177.83 152.00 L 181.67 152.00 L 185.50 152.00 L 189.33 152.00 L 193.17 152.00 L 197.00 152.00 L 200.83 152.00 L 204.67 152.00 L 208.50 152.00 L 212.33 152.00 L 216.17 152.00 L 220.00 152.00 L 223.83 152.00 L 227.67 152.00 L 231.50 152.00 L 235.33 152.00 L 239.17 152.00 L 243.00 152.00 L 246.83 152.00 L 250.67 152.00 L 254.50 152.00 L 258.33 152.00 L 262.17 152.00 L 266.00 152.00 L 269.83 152.00 L 273.67 152.00 L 277.50 152.00 L 281.33 152.00 L 285.17 152.00 L 289.00 152.00 L 292.83 152.00 L 296.67 152.00 L 300.50 152.00 L 304.33 152.00 L 308.17 152.00 L 312.00 152.00 L 315.83 152.00 L 319.67 152.00 L 323.50 152.00 L 327.33 152.00 L 331.17 152.00 L 335.00 152.00 L 338.83 152.00 L 342.67 152.00 L 346.50 152.00 L 350.33 152.00 L 354.17 152.00 L 358.00 152.00 L 361.83 152.00 L 365.67 152.00 L 369.50 152.00 L 373.33 152.00 L 377.17 152.00 L 381.00 152.00 L 384.83 152.00 L 388.67 152.00 L 392.50 152.00 L 396.33 152.00 L 400.17 152.00 L 404.00 152.00\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"53.47\" y1=\"44.00\" x2=\"53.47\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"53.47\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">39</text><line x1=\"139.29\" y1=\"151.80\" x2=\"139.29\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"139.29\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">23.654</text><line x1=\"289.79\" y1=\"152.00\" x2=\"289.79\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"289.79\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">58.12</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">χ²(df=39)</text><text x=\"214.54\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">23.7</text><text x=\"220.00\" y=\"40\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">58.1</text></svg>"
+    }
+  },
+  {
+    "id": "ch08-slide-L5-sample-size-onions-atm",
+    "chapter": 8,
+    "source": "slide",
+    "sourceLabel": "Slide L5 – Sample Size (Onions & ATM)",
+    "sectionTopic": "Sample Size Determination (Slide L5)",
+    "isHard": false,
+    "requiresExternalData": false,
+    "questionHtml": "<p>(a) A produce manager wants to estimate mean onion weight with 95% confidence ($s = 3.60$ oz from pilot sample). Find required $n$ for $E = \\pm 1.0$ oz and for $E = \\pm 0.5$ oz.</p><p>(b) A credit union wants to estimate the proportion of ATM withdrawals over <span class=\"currency\">$</span>50 within $\\pm 2\\%$ at 95% confidence: find $n$ assuming conservatively $\\pi = 0.50$, and compare if last year’s pilot was $\\pi = 0.27$.</p>",
+    "figure": null,
+    "solution": {
+      "verificationSource": "slide_and_python",
+      "formulasLatex": [
+        "n = \\left\\lceil\\left(\\frac{z_{\\alpha/2}s}{E}\\right)^2\\right\\rceil",
+        "n = \\left\\lceil\\frac{z_{\\alpha/2}^2 \\pi(1-\\pi)}{E^2}\\right\\rceil"
+      ],
+      "stepsHtml": "<p><strong>(a)</strong> $E=1.0 \\implies n = 50$; giảm $E$ còn $0.5$ thì $n = 200$ (tăng gấp 4).</p><p><strong>(b)</strong> Với $\\pi=0.50$: $n = 2,401$; với $\\pi=0.27$: $n = 1,893$ (tiết kiệm được 508 mẫu).</p>",
+      "finalAnswerLatex": "\\text{(a) } 50,\\; 200;\\quad \\text{(b) } 2,401\\text{ vs }1,893",
+      "diagramSvg": null
+    }
+  }
+]
