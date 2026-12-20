@@ -6,7 +6,77 @@ function escapeHtml(str) {
     .replaceAll('"', '&quot;');
 }
 
-function renderZGrid(rows, columns, caption) {
+function buildNormalPreviewSvg(mode) {
+  // Compact mathematically accurate standard normal bell curve (z in [-3.4, 3.4])
+  const w = 320;
+  const h = 112;
+  const x0 = 24;
+  const x1 = 296;
+  const yBase = 84;
+  const peak = 58;
+  const zMin = -3.4;
+  const zMax = 3.4;
+  const toX = (z) => x0 + ((z - zMin) / (zMax - zMin)) * (x1 - x0);
+  const toY = (z) => yBase - peak * Math.exp(-0.5 * z * z);
+
+  const curvePts = [];
+  for (let i = 0; i <= 100; i += 1) {
+    const z = zMin + (i / 100) * (zMax - zMin);
+    curvePts.push(`${toX(z).toFixed(1)},${toY(z).toFixed(1)}`);
+  }
+
+  const shadePath = (a, b) => {
+    const pts = [`M ${toX(a).toFixed(1)} ${yBase}`];
+    for (let i = 0; i <= 50; i += 1) {
+      const z = a + (i / 50) * (b - a);
+      pts.push(`L ${toX(z).toFixed(1)} ${toY(z).toFixed(1)}`);
+    }
+    pts.push(`L ${toX(b).toFixed(1)} ${yBase} Z`);
+    return pts.join(' ');
+  };
+
+  const xZero = toX(0).toFixed(1);
+
+  if (mode === 'z-neg') {
+    const xCrit = toX(-1.96).toFixed(1);
+    return `
+      <div class="z-guide-box">
+        <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Example: P(Z <= -1.96) = 0.0250">
+          <path d="${shadePath(zMin, -1.96)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.22))" />
+          <polyline points="${curvePts.join(' ')}" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <line x1="${x0}" y1="${yBase}" x2="${x1}" y2="${yBase}" stroke="currentColor" stroke-width="1.1" />
+          <line x1="${xZero}" y1="${yBase}" x2="${xZero}" y2="${toY(0).toFixed(1)}" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.6" />
+          <line x1="${xCrit}" y1="${yBase}" x2="${xCrit}" y2="${toY(-1.96).toFixed(1)}" stroke="currentColor" stroke-width="1.3" />
+          <text x="${xZero}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" fill="currentColor">0</text>
+          <text x="${xCrit}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">-1.96</text>
+          <text x="${toX(-2.65).toFixed(1)}" y="${yBase - 14}" text-anchor="middle" font-size="10" font-weight="600" fill="currentColor">.0250</text>
+          <text x="${w / 2}" y="15" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">Example: P(z ≤ -1.96) = .0250</text>
+        </svg>
+      </div>
+    `;
+  }
+
+  const xCrit = toX(1.96).toFixed(1);
+  return `
+    <div class="z-guide-box">
+      <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Example: P(0 <= z <= 1.96) = 0.4750 and P(z <= 1.96) = 0.9750">
+        <path d="${shadePath(zMin, 0)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.14))" opacity="0.55" />
+        <path d="${shadePath(0, 1.96)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.28))" />
+        <polyline points="${curvePts.join(' ')}" fill="none" stroke="currentColor" stroke-width="1.6" />
+        <line x1="${x0}" y1="${yBase}" x2="${x1}" y2="${yBase}" stroke="currentColor" stroke-width="1.1" />
+        <line x1="${xZero}" y1="${yBase}" x2="${xZero}" y2="${toY(0).toFixed(1)}" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.7" />
+        <line x1="${xCrit}" y1="${yBase}" x2="${xCrit}" y2="${toY(1.96).toFixed(1)}" stroke="currentColor" stroke-width="1.3" />
+        <text x="${xZero}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" fill="currentColor">0</text>
+        <text x="${xCrit}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">1.96</text>
+        <text x="${toX(-0.9).toFixed(1)}" y="${yBase - 18}" text-anchor="middle" font-size="10" fill="currentColor">.5000</text>
+        <text x="${toX(0.9).toFixed(1)}" y="${yBase - 18}" text-anchor="middle" font-size="10" font-weight="600" fill="currentColor">.4750</text>
+        <text x="${w / 2}" y="15" text-anchor="middle" font-size="10.8" font-weight="600" fill="currentColor">Example: P(0 ≤ z ≤ 1.96) = .4750  |  P(z ≤ 1.96) = .9750</text>
+      </svg>
+    </div>
+  `;
+}
+
+function renderZGrid(rows, columns, caption, mode) {
   const headerCells = columns.map((c) => `<th>${escapeHtml(c)}</th>`).join('');
   const bodyRows = rows
     .map(
@@ -16,7 +86,10 @@ function renderZGrid(rows, columns, caption) {
     .join('');
 
   return `
-    <p class="table-caption">${caption}</p>
+    <div class="z-header-row">
+      ${buildNormalPreviewSvg(mode)}
+      <p class="table-caption">${caption}</p>
+    </div>
     <div class="stat-table-scroll">
       <table class="stat-lookup-table">
         <thead>
@@ -75,7 +148,8 @@ export function renderStatTablesModalHtml(tablesData, activeTab = 'z-pos') {
     contentHtml = renderZGrid(
       tablesData.zTable.negative,
       tablesData.zTable.columns,
-      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho các giá trị <strong>z ≤ 0</strong> (ví dụ: z = -1.96 → hàng -1.9, cột .06 = 0.0250).'
+      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho <strong>z ≤ 0</strong> (ví dụ: <strong>P(z ≤ -1.96) = .0250</strong> → hàng -1.9, cột .06).',
+      'z-neg'
     );
   } else if (activeTab === 't') {
     contentHtml = renderTGrid(tablesData.tTable);
@@ -83,7 +157,8 @@ export function renderStatTablesModalHtml(tablesData, activeTab = 'z-pos') {
     contentHtml = renderZGrid(
       tablesData.zTable.positive,
       tablesData.zTable.columns,
-      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho các giá trị <strong>z ≥ 0</strong> (ví dụ: z = 1.96 → hàng 1.9, cột .06 = 0.9750).'
+      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho <strong>z ≥ 0</strong> (ví dụ: <strong>P(z ≤ 1.96) = .9750</strong> ⇒ <strong>P(0 ≤ z ≤ 1.96) = .9750 − .5000 = .4750</strong>).',
+      'z-pos'
     );
   }
 
