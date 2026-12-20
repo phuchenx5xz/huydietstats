@@ -37,19 +37,38 @@ function buildNormalPreviewSvg(mode) {
 
   const xZero = toX(0).toFixed(1);
 
+  if (mode === 'z-half') {
+    const xCrit = toX(1.96).toFixed(1);
+    return `
+      <div class="z-guide-box">
+        <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Example: P(0 <= z <= 1.96) = .4750">
+          <path d="${shadePath(0, 1.96)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.28))" />
+          <polyline points="${curvePts.join(' ')}" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <line x1="${x0}" y1="${yBase}" x2="${x1}" y2="${yBase}" stroke="currentColor" stroke-width="1.1" />
+          <line x1="${xZero}" y1="${yBase}" x2="${xZero}" y2="${toY(0).toFixed(1)}" stroke="currentColor" stroke-width="1.2" />
+          <line x1="${xCrit}" y1="${yBase}" x2="${xCrit}" y2="${toY(1.96).toFixed(1)}" stroke="currentColor" stroke-width="1.3" />
+          <text x="${xZero}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" fill="currentColor">0</text>
+          <text x="${xCrit}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">1.96</text>
+          <text x="${toX(0.92).toFixed(1)}" y="${yBase - 18}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">.4750</text>
+          <text x="${w / 2}" y="15" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">Example: P(0 ≤ z ≤ 1.96) = .4750</text>
+        </svg>
+      </div>
+    `;
+  }
+
   if (mode === 'z-neg') {
     const xCrit = toX(-1.96).toFixed(1);
     return `
       <div class="z-guide-box">
-        <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Example: P(Z <= -1.96) = 0.0250">
-          <path d="${shadePath(zMin, -1.96)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.22))" />
+        <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Example: P(z <= -1.96) = .0250">
+          <path d="${shadePath(zMin, -1.96)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.28))" />
           <polyline points="${curvePts.join(' ')}" fill="none" stroke="currentColor" stroke-width="1.6" />
           <line x1="${x0}" y1="${yBase}" x2="${x1}" y2="${yBase}" stroke="currentColor" stroke-width="1.1" />
           <line x1="${xZero}" y1="${yBase}" x2="${xZero}" y2="${toY(0).toFixed(1)}" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.6" />
           <line x1="${xCrit}" y1="${yBase}" x2="${xCrit}" y2="${toY(-1.96).toFixed(1)}" stroke="currentColor" stroke-width="1.3" />
           <text x="${xZero}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" fill="currentColor">0</text>
           <text x="${xCrit}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">-1.96</text>
-          <text x="${toX(-2.65).toFixed(1)}" y="${yBase - 14}" text-anchor="middle" font-size="10" font-weight="600" fill="currentColor">.0250</text>
+          <text x="${toX(-2.65).toFixed(1)}" y="${yBase - 14}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">.0250</text>
           <text x="${w / 2}" y="15" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">Example: P(z ≤ -1.96) = .0250</text>
         </svg>
       </div>
@@ -59,18 +78,16 @@ function buildNormalPreviewSvg(mode) {
   const xCrit = toX(1.96).toFixed(1);
   return `
     <div class="z-guide-box">
-      <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Example: P(0 <= z <= 1.96) = 0.4750 and P(z <= 1.96) = 0.9750">
-        <path d="${shadePath(zMin, 0)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.14))" opacity="0.55" />
-        <path d="${shadePath(0, 1.96)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.28))" />
+      <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Example: P(z <= 1.96) = .9750">
+        <path d="${shadePath(zMin, 1.96)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.26))" />
         <polyline points="${curvePts.join(' ')}" fill="none" stroke="currentColor" stroke-width="1.6" />
         <line x1="${x0}" y1="${yBase}" x2="${x1}" y2="${yBase}" stroke="currentColor" stroke-width="1.1" />
-        <line x1="${xZero}" y1="${yBase}" x2="${xZero}" y2="${toY(0).toFixed(1)}" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.7" />
+        <line x1="${xZero}" y1="${yBase}" x2="${xZero}" y2="${toY(0).toFixed(1)}" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.6" />
         <line x1="${xCrit}" y1="${yBase}" x2="${xCrit}" y2="${toY(1.96).toFixed(1)}" stroke="currentColor" stroke-width="1.3" />
         <text x="${xZero}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" fill="currentColor">0</text>
         <text x="${xCrit}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">1.96</text>
-        <text x="${toX(-0.9).toFixed(1)}" y="${yBase - 18}" text-anchor="middle" font-size="10" fill="currentColor">.5000</text>
-        <text x="${toX(0.9).toFixed(1)}" y="${yBase - 18}" text-anchor="middle" font-size="10" font-weight="600" fill="currentColor">.4750</text>
-        <text x="${w / 2}" y="15" text-anchor="middle" font-size="10.8" font-weight="600" fill="currentColor">Example: P(0 ≤ z ≤ 1.96) = .4750  |  P(z ≤ 1.96) = .9750</text>
+        <text x="${toX(0).toFixed(1)}" y="${yBase - 22}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">.9750</text>
+        <text x="${w / 2}" y="15" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">Example: P(z ≤ 1.96) = .9750</text>
       </svg>
     </div>
   `;
@@ -133,7 +150,7 @@ function renderTGrid(tTable) {
   `;
 }
 
-export function renderStatTablesModalHtml(tablesData, activeTab = 'z-pos') {
+export function renderStatTablesModalHtml(tablesData, activeTab = 'z-half') {
   if (!tablesData) return '';
 
   const quickBar = (tablesData.zTable?.quickCritical || [])
@@ -144,22 +161,29 @@ export function renderStatTablesModalHtml(tablesData, activeTab = 'z-pos') {
     .join('');
 
   let contentHtml = '';
-  if (activeTab === 'z-neg') {
+  if (activeTab === 'z-half') {
+    contentHtml = renderZGrid(
+      tablesData.zTable.half,
+      tablesData.zTable.columns,
+      'Diện tích từ 0 đến z: <strong>P(0 ≤ Z ≤ z)</strong> (ví dụ: z = 1.96 → hàng 1.9, cột .06 = <strong>.4750</strong>).',
+      'z-half'
+    );
+  } else if (activeTab === 'z-neg') {
     contentHtml = renderZGrid(
       tablesData.zTable.negative,
       tablesData.zTable.columns,
-      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho <strong>z ≤ 0</strong> (ví dụ: <strong>P(z ≤ -1.96) = .0250</strong> → hàng -1.9, cột .06).',
+      'Diện tích đuôi trái <strong>P(Z ≤ z)</strong> với <strong>z ≤ 0</strong> (ví dụ: z = -1.96 → hàng -1.9, cột .06 = <strong>.0250</strong>).',
       'z-neg'
     );
-  } else if (activeTab === 't') {
-    contentHtml = renderTGrid(tablesData.tTable);
-  } else {
+  } else if (activeTab === 'z-pos') {
     contentHtml = renderZGrid(
       tablesData.zTable.positive,
       tablesData.zTable.columns,
-      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho <strong>z ≥ 0</strong> (ví dụ: <strong>P(z ≤ 1.96) = .9750</strong> ⇒ <strong>P(0 ≤ z ≤ 1.96) = .9750 − .5000 = .4750</strong>).',
+      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> với <strong>z ≥ 0</strong> (ví dụ: z = 1.96 → hàng 1.9, cột .06 = <strong>.9750</strong>).',
       'z-pos'
     );
+  } else {
+    contentHtml = renderTGrid(tablesData.tTable);
   }
 
   return `
@@ -176,11 +200,14 @@ export function renderStatTablesModalHtml(tablesData, activeTab = 'z-pos') {
         </div>
 
         <div class="mode-tabs modal-tabs" role="tablist">
-          <button type="button" class="tab-btn ${activeTab === 'z-pos' ? 'active' : ''}" data-action="set-table-tab" data-tab="z-pos">
-            Bảng Z (z ≥ 0)
+          <button type="button" class="tab-btn ${activeTab === 'z-half' ? 'active' : ''}" data-action="set-table-tab" data-tab="z-half">
+            Bảng Z (0 ≤ z ≤ Z)
           </button>
           <button type="button" class="tab-btn ${activeTab === 'z-neg' ? 'active' : ''}" data-action="set-table-tab" data-tab="z-neg">
             Bảng Z (z ≤ 0)
+          </button>
+          <button type="button" class="tab-btn ${activeTab === 'z-pos' ? 'active' : ''}" data-action="set-table-tab" data-tab="z-pos">
+            Bảng Z (z ≥ 0)
           </button>
           <button type="button" class="tab-btn ${activeTab === 't' ? 'active' : ''}" data-action="set-table-tab" data-tab="t">
             Bảng t (Student's t)

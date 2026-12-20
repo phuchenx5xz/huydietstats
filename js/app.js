@@ -9,7 +9,7 @@ const store = createStore({ theme: loadTheme() });
 let chaptersCache = [];
 let tablesCache = null;
 let tablesModalOpen = false;
-let activeTableTab = 'z-pos';
+let activeTableTab = 'z-half';
 
 function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
