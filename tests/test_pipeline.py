@@ -166,6 +166,81 @@ class PipelineTests(unittest.TestCase):
             any("MathematicalPi" in e for e in validate_question(garbled_z_item))
         )
 
+    def test_currency_edge_cases_adjacent_math_html_and_unit_headers(self):
+        # Currency adjacent to parenthesized math or separated only by HTML tags
+        self.assertEqual(
+            wrap_currency_dollars("Cost is $500 ($x = 1$)."),
+            'Cost is <span class="currency">$</span>500 ($x = 1$).',
+        )
+        self.assertEqual(
+            wrap_currency_dollars("<p>$500</p><p>$x = 1$</p>"),
+            '<p><span class="currency">$</span>500</p><p>$x = 1$</p>',
+        )
+        self.assertEqual(
+            wrap_currency_dollars("Revenue ($ thousands) vs Cost ($ millions)."),
+            'Revenue (<span class="currency">$</span> thousands) vs Cost (<span class="currency">$</span> millions).',
+        )
+        # Valid math inequalities and pure numeric math spans remain untouched
+        self.assertEqual(
+            wrap_currency_dollars("Given $0 < x < 5$ and $0.5$, cost is $20."),
+            'Given $0 < x < 5$ and $0.5$, cost is <span class="currency">$</span>20.',
+        )
+
+        base_item = {
+            "id": "ch07-doane-7.109",
+            "chapter": 7,
+            "source": "doane",
+            "sourceLabel": "Doane 7.109",
+            "sectionTopic": "Triangular Distribution",
+            "isHard": False,
+            "requiresExternalData": False,
+            "questionHtml": "",
+            "figure": None,
+            "solution": {
+                "verificationSource": "appendix_g_and_python",
+                "formulasLatex": ["E(X) = (a + b + c)/3"],
+                "stepsHtml": "Áp dụng công thức với $0 < x < 1$.",
+                "finalAnswerLatex": "1100",
+                "diagramSvg": None,
+            },
+        }
+        for bad_html in [
+            "Revenue ($ thousands) vs Cost ($ millions).",
+            "Bonus is $500 ($x = 1$) in ($ thousands).",
+            "<p>$500</p><p>$900</p>",
+            "Cost is $500 ($x = 1$) or $900.",
+        ]:
+            item = json.loads(json.dumps(base_item))
+            item["questionHtml"] = bad_html
+            errs = validate_question(item)
+            self.assertTrue(
+                any("currency" in e or "unbalanced" in e for e in errs),
+                msg=f"Expected currency/math validation error for {bad_html!r}, got {errs}",
+            )
+
+        clean_item = json.loads(json.dumps(base_item))
+        clean_item["questionHtml"] = wrap_currency_dollars(
+            "Bonus is $500 ($x = 1$) in ($ thousands) when $0 < x < 5$."
+        )
+        self.assertEqual(validate_question(clean_item), [])
+
+    def test_svg_probability_tree_reused_child_references_do_not_overlap(self):
+        shared_stage2 = [
+            {"label": "H", "prob": "0.5"},
+            {"label": "T", "prob": "0.5"},
+        ]
+        branches = [
+            {"label": "Coin 1: H", "prob": "0.5", "children": shared_stage2},
+            {"label": "Coin 1: T", "prob": "0.5", "children": shared_stage2},
+        ]
+        svg = svg_probability_tree(branches)
+        root = ET.fromstring(svg)
+        rects = [el for el in root.iter() if el.tag.endswith("rect")]
+        # 2 stage-1 nodes + 4 stage-2 leaf nodes = 6 distinct rects
+        self.assertEqual(len(rects), 6)
+        coords = [(el.attrib["x"], el.attrib["y"]) for el in rects]
+        self.assertEqual(len(set(coords)), 6, msg=f"Overlapping node rects: {coords}")
+
     def test_validate_chapter_file_and_cli_all_mode(self):
         clean_svg = svg_venn_two_sets("A", "B", "0.2", "0.1", "0.3", "0.4")
         sample = [

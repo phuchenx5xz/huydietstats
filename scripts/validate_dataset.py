@@ -32,11 +32,41 @@ GARBLED_DOANE_PATTERNS: list[tuple[re.Pattern[str], str]] = [
 
 WHITE_HEX_RE = re.compile(r"#fff(?:fff)?(?![0-9a-fA-F])", re.IGNORECASE)
 PROSE_WORD_IN_CURRENCY_RE = re.compile(r"(?<!\\)\b[A-Za-z]{2,}\b")
-RAW_CURRENCY_START_RE = re.compile(r"^(?:\d[\d,]*(?:\.\d+)?|\.\d+)")
+RAW_CURRENCY_UNIT_RE = re.compile(
+    r"^\s*(?:thousands?|millions?|billions?)\b",
+    re.IGNORECASE,
+)
+RAW_CURRENCY_START_RE = re.compile(
+    r"^(?:\d[\d,]*(?:\.\d+)?|\.\d+|\s*(?:thousands?|millions?|billions?)\b)",
+    re.IGNORECASE,
+)
+PURE_NUMERIC_MATH_RE = re.compile(r"^(?:\d[\d,]*(?:\.\d+)?|\.\d+)(?:\\%|%)?$")
+MATH_OPERATOR_RE = re.compile(r"[=+\-<>\\^_/*|]")
+HTML_TAG_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9-]*(?:\s[^>]*)?>")
+
+
+def _has_balanced_parens(inner: str) -> bool:
+    if re.fullmatch(r"[\[\(][^()\[\]]+[\]\)]", inner.strip()):
+        return True
+    depth = 0
+    i = 0
+    n = len(inner)
+    while i < n:
+        if inner[i] == "\\" and i + 1 < n:
+            i += 2
+            continue
+        if inner[i] == "(":
+            depth += 1
+        elif inner[i] == ")":
+            depth -= 1
+            if depth < 0:
+                return False
+        i += 1
+    return depth == 0
 
 
 def _check_html_math_and_currency(field_name: str, html: str) -> list[str]:
-    """Verify balanced '$' math delimiters and reject raw prose currency '$<digits>'."""
+    """Verify balanced '$' math delimiters and reject raw prose currency '$'."""
     errors: list[str] = []
     stripped = html.replace(CURRENCY_SPAN, "CUR_USD")
 
@@ -73,10 +103,16 @@ def _check_html_math_and_currency(field_name: str, html: str) -> list[str]:
 
     dollar_positions = [pos for pos, ch in enumerate(single_scan) if ch == "$"]
     if len(dollar_positions) % 2 != 0:
-        has_raw_curr = bool(re.search(r"\$(?:\d|\.\d)", single_scan))
+        has_raw_curr = bool(
+            re.search(
+                r"\$(?:\d|\.\d|\s*(?:thousands?|millions?|billions?)\b)",
+                single_scan,
+                re.IGNORECASE,
+            )
+        )
         if has_raw_curr:
             errors.append(
-                f"{field_name}: unbalanced '$' with raw currency '$<digits>' "
+                f"{field_name}: unbalanced '$' with raw currency '$' "
                 f"(wrap currency '$' in {CURRENCY_SPAN})"
             )
         else:
@@ -88,19 +124,43 @@ def _check_html_math_and_currency(field_name: str, html: str) -> list[str]:
         open_pos = dollar_positions[pair_idx]
         close_pos = dollar_positions[pair_idx + 1]
         inner = single_scan[open_pos + 1 : close_pos]
-        after_close = single_scan[close_pos + 1 : close_pos + 2]
+        tail_after_close = single_scan[close_pos + 1 :]
+        after_close = tail_after_close[:1]
 
-        # A closing '$' immediately followed by a digit (e.g. "$500 to $900") is two raw currency amounts.
-        if after_close.isdigit():
+        # A closing '$' immediately followed by a digit or currency unit word is raw currency.
+        if after_close.isdigit() or RAW_CURRENCY_UNIT_RE.match(tail_after_close):
             errors.append(
                 f"{field_name}: raw currency '$' pair detected near "
-                f"'{single_scan[open_pos:min(len(single_scan), close_pos + 6)]}' "
+                f"'{single_scan[open_pos:min(len(single_scan), close_pos + 12)]}' "
                 f"(wrap currency '$' in {CURRENCY_SPAN})"
             )
             break
 
+        if RAW_CURRENCY_UNIT_RE.match(inner):
+            errors.append(
+                f"{field_name}: raw unit currency '$' turning prose into broken math near '${inner}$' "
+                f"(wrap currency '$' in {CURRENCY_SPAN})"
+            )
+            break
+
+        if HTML_TAG_RE.search(inner):
+            errors.append(
+                f"{field_name}: raw currency '$' or broken math crossing HTML tags near '${inner}$' "
+                f"(wrap currency '$' in {CURRENCY_SPAN})"
+            )
+            break
+
+        if not _has_balanced_parens(inner):
+            errors.append(
+                f"{field_name}: unbalanced parentheses inside '$' span near '${inner}$' "
+                f"(wrap raw currency '$' in {CURRENCY_SPAN})"
+            )
+            break
+
         if RAW_CURRENCY_START_RE.match(inner) and (
-            (inner and inner[-1].isspace()) or PROSE_WORD_IN_CURRENCY_RE.search(inner)
+            (inner and inner[-1].isspace())
+            or PROSE_WORD_IN_CURRENCY_RE.search(inner)
+            or (not PURE_NUMERIC_MATH_RE.fullmatch(inner) and not MATH_OPERATOR_RE.search(inner))
         ):
             errors.append(
                 f"{field_name}: raw currency '$' turning prose into broken math near '${inner}$' "

@@ -78,10 +78,17 @@ LIGATURE_MAP: dict[str, str] = {
 
 CURRENCY_SPAN = '<span class="currency">$</span>'
 _PROSE_WORD_RE = re.compile(r"(?<!\\)\b[A-Za-z]{2,}\b")
+_CURRENCY_UNIT_RE = re.compile(
+    r"^\s*(?:thousands?|millions?|billions?)\b",
+    re.IGNORECASE,
+)
 _CURRENCY_AFTER_DOLLAR_RE = re.compile(
     r"^(?:\d|\.\d|\s*(?:thousands?|millions?|billions?)\b)",
     re.IGNORECASE,
 )
+_PURE_NUMERIC_MATH_RE = re.compile(r"^(?:\d[\d,]*(?:\.\d+)?|\.\d+)(?:\\%|%)?$")
+_MATH_OPERATOR_RE = re.compile(r"[=+\-<>\\^_/*|]")
+_HTML_TAG_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9-]*(?:\s[^>]*)?>")
 
 
 def decode_span(font: str, text: str) -> str:
@@ -126,6 +133,27 @@ def _find_closing_single_dollar(text: str, start_idx: int) -> int:
     return -1
 
 
+def _has_balanced_parens(inner: str) -> bool:
+    """Return True if parentheses in `inner` are balanced (allowing half-open intervals)."""
+    if re.fullmatch(r"[\[\(][^()\[\]]+[\]\)]", inner.strip()):
+        return True
+    depth = 0
+    i = 0
+    n = len(inner)
+    while i < n:
+        if inner[i] == "\\" and i + 1 < n:
+            i += 2
+            continue
+        if inner[i] == "(":
+            depth += 1
+        elif inner[i] == ")":
+            depth -= 1
+            if depth < 0:
+                return False
+        i += 1
+    return depth == 0
+
+
 def _is_valid_inline_math(text: str, open_idx: int, close_idx: int) -> bool:
     """Return True when text[open_idx:close_idx+1] is a genuine '$...$' math span."""
     inner = text[open_idx + 1 : close_idx]
@@ -134,9 +162,18 @@ def _is_valid_inline_math(text: str, open_idx: int, close_idx: int) -> bool:
     # Closing math '$' is never immediately glued to a following digit (e.g. "...$1,200").
     if close_idx + 1 < len(text) and text[close_idx + 1].isdigit():
         return False
-    # If inner starts like currency ("$500 to ..."), reject if it contains prose words.
+    # Reject spans crossing HTML tags or containing unbalanced '(' / ')'.
+    if _HTML_TAG_RE.search(inner) or not _has_balanced_parens(inner):
+        return False
+    # Unit currency headers like "$ thousands" / "$thousands" are never inline math.
+    if _CURRENCY_UNIT_RE.match(inner):
+        return False
+    # If inner starts with digits/decimal, require either a pure number ("$0.5$")
+    # or an actual math operator without prose words.
     if _CURRENCY_AFTER_DOLLAR_RE.match(inner):
         if _PROSE_WORD_RE.search(inner):
+            return False
+        if not _PURE_NUMERIC_MATH_RE.fullmatch(inner) and not _MATH_OPERATOR_RE.search(inner):
             return False
     return True
 

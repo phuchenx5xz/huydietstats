@@ -224,34 +224,31 @@ def svg_probability_tree(branches: list[dict[str, Any]]) -> str:
     ]
 
     leaf_cursor = 0
-    y_map: dict[int, float] = {}
 
-    def assign_y(nodes: list[dict[str, Any]]) -> list[float]:
+    def assign_y(nodes: list[dict[str, Any]]) -> list[tuple[dict[str, Any], float, list[Any]]]:
         nonlocal leaf_cursor
-        ys: list[float] = []
+        laid_out: list[tuple[dict[str, Any], float, list[Any]]] = []
         for node in nodes:
             children = node.get("children") or []
             if children:
-                c_ys = assign_y(children)
-                ny = 0.5 * (c_ys[0] + c_ys[-1])
+                child_layouts = assign_y(children)
+                ny = 0.5 * (child_layouts[0][1] + child_layouts[-1][1])
             else:
+                child_layouts = []
                 ny = pad_y + (leaf_cursor + 0.5) * row_h
                 leaf_cursor += 1
-            y_map[id(node)] = ny
-            ys.append(ny)
-        return ys
+            laid_out.append((node, ny, child_layouts))
+        return laid_out
 
     def draw_children(
-        nodes: list[dict[str, Any]],
+        layout_nodes: list[tuple[dict[str, Any], float, list[Any]]],
         level: int,
         parent_x: float,
         parent_y: float,
     ) -> None:
         node_x = root_x + level * col_w
         box_half_w = 46.0
-        for node in nodes:
-            ny = y_map[id(node)]
-            children = node.get("children") or []
+        for node, ny, child_layouts in layout_nodes:
             edge_x1 = parent_x + (6.0 if level == 1 else box_half_w)
             edge_x2 = node_x - box_half_w
             parts.append(
@@ -279,20 +276,20 @@ def svg_probability_tree(branches: list[dict[str, Any]]) -> str:
             )
 
             joint_str = str(node.get("joint", "")).strip()
-            if joint_str and not children:
+            if joint_str and not child_layouts:
                 parts.append(
                     f'<text x="{node_x + box_half_w + 10.0:.1f}" y="{ny + 4.0:.1f}" '
                     f'text-anchor="start" fill="currentColor" font-size="10.5" opacity="0.9">'
                     f'{escape(joint_str)}</text>'
                 )
 
-            if children:
-                draw_children(children, level + 1, node_x, ny)
+            if child_layouts:
+                draw_children(child_layouts, level + 1, node_x, ny)
 
-    top_ys = assign_y(branches)
-    root_y = 0.5 * (top_ys[0] + top_ys[-1])
+    top_layouts = assign_y(branches)
+    root_y = 0.5 * (top_layouts[0][1] + top_layouts[-1][1])
     parts.append(f'<circle cx="{root_x:.1f}" cy="{root_y:.1f}" r="4.5" fill="currentColor"/>')
-    draw_children(branches, 1, root_x, root_y)
+    draw_children(top_layouts, 1, root_x, root_y)
 
     parts.append("</svg>")
     return _verify_svg("".join(parts))
