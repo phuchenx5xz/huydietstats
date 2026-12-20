@@ -6,8 +6,7 @@ function escapeHtml(str) {
     .replaceAll('"', '&quot;');
 }
 
-function buildNormalPreviewSvg(mode) {
-  // Compact mathematically accurate standard normal bell curve (z in [-3.4, 3.4])
+function buildCurveSvg(mode) {
   const w = 320;
   const h = 112;
   const x0 = 24;
@@ -75,6 +74,25 @@ function buildNormalPreviewSvg(mode) {
     `;
   }
 
+  if (mode === 't') {
+    const xCrit = toX(1.75).toFixed(1);
+    return `
+      <div class="z-guide-box">
+        <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" class="z-guide-svg" role="img" aria-label="Student t upper tail area alpha">
+          <path d="${shadePath(1.75, zMax)}" fill="var(--accent-fill, rgba(37, 99, 235, 0.28))" />
+          <polyline points="${curvePts.join(' ')}" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <line x1="${x0}" y1="${yBase}" x2="${x1}" y2="${yBase}" stroke="currentColor" stroke-width="1.1" />
+          <line x1="${xZero}" y1="${yBase}" x2="${xZero}" y2="${toY(0).toFixed(1)}" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.6" />
+          <line x1="${xCrit}" y1="${yBase}" x2="${xCrit}" y2="${toY(1.75).toFixed(1)}" stroke="currentColor" stroke-width="1.3" />
+          <text x="${xZero}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" fill="currentColor">0</text>
+          <text x="${xCrit}" y="${yBase + 15}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">t</text>
+          <text x="${toX(2.45).toFixed(1)}" y="${yBase - 14}" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">α (1-tail)</text>
+          <text x="${w / 2}" y="15" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">Appendix D: Student's t Critical Values</text>
+        </svg>
+      </div>
+    `;
+  }
+
   const xCrit = toX(1.96).toFixed(1);
   return `
     <div class="z-guide-box">
@@ -93,6 +111,73 @@ function buildNormalPreviewSvg(mode) {
   `;
 }
 
+function renderBinomialGrid(binomData, selectedN = '10') {
+  const nKey = binomData.tables[selectedN] ? selectedN : binomData.ns[0];
+  const rows = binomData.tables[nKey] || [];
+  const nOptions = binomData.ns
+    .map((n) => `<option value="${escapeHtml(n)}" ${n === nKey ? 'selected' : ''}>n = ${escapeHtml(n)}</option>`)
+    .join('');
+
+  return `
+    <div class="filter-row" style="margin-bottom: 8px;">
+      <div class="control-group">
+        <label for="binom-n-select">Chọn số phép thử (n):</label>
+        <select id="binom-n-select" data-table-control="binom-n">${nOptions}</select>
+      </div>
+      <span class="table-caption" style="margin: 0;">Appendix A — Xác suất nhị thức <strong>P(X = x)</strong> (Ví dụ: n = 10, π = .30, x = 3 → <strong>.2668</strong>).</span>
+    </div>
+    <div class="stat-table-scroll">
+      <table class="stat-lookup-table">
+        <thead>
+          <tr><th>x \\ π</th>${binomData.pis.map((p) => `<th>${escapeHtml(p)}</th>`).join('')}</tr>
+        </thead>
+        <tbody>
+          ${rows
+            .map(
+              (r) =>
+                `<tr><th>${escapeHtml(r.x)}</th>${r.vals.map((v) => `<td>${escapeHtml(v)}</td>`).join('')}</tr>`
+            )
+            .join('')}
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+
+function renderPoissonGrid(poissonData, selectedGroupIdx = 0) {
+  const groups = poissonData.groups || [];
+  const idx = selectedGroupIdx >= 0 && selectedGroupIdx < groups.length ? selectedGroupIdx : 0;
+  const grp = groups[idx];
+  const options = groups
+    .map((g, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>λ từ ${escapeHtml(g.label)}</option>`)
+    .join('');
+
+  return `
+    <div class="filter-row" style="margin-bottom: 8px;">
+      <div class="control-group">
+        <label for="poisson-grp-select">Chọn khoảng λ:</label>
+        <select id="poisson-grp-select" data-table-control="poisson-group">${options}</select>
+      </div>
+      <span class="table-caption" style="margin: 0;">Appendix B — Xác suất Poisson <strong>P(X = x | λ)</strong> (Example: <strong>P(X = 3 | λ = 2.3) = .2033</strong>).</span>
+    </div>
+    <div class="stat-table-scroll">
+      <table class="stat-lookup-table">
+        <thead>
+          <tr><th>x \\ λ</th>${grp.lambdas.map((l) => `<th>${escapeHtml(l)}</th>`).join('')}</tr>
+        </thead>
+        <tbody>
+          ${grp.rows
+            .map(
+              (r) =>
+                `<tr><th>${escapeHtml(r.x)}</th>${r.vals.map((v) => `<td>${escapeHtml(v)}</td>`).join('')}</tr>`
+            )
+            .join('')}
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+
 function renderZGrid(rows, columns, caption, mode) {
   const headerCells = columns.map((c) => `<th>${escapeHtml(c)}</th>`).join('');
   const bodyRows = rows
@@ -104,7 +189,7 @@ function renderZGrid(rows, columns, caption, mode) {
 
   return `
     <div class="z-header-row">
-      ${buildNormalPreviewSvg(mode)}
+      ${buildCurveSvg(mode)}
       <p class="table-caption">${caption}</p>
     </div>
     <div class="stat-table-scroll">
@@ -127,21 +212,24 @@ function renderTGrid(tTable) {
     .join('');
 
   return `
-    <p class="table-caption">Giá trị tới hạn <strong>t<sub>α, df</sub></strong> (diện tích đuôi phải = α). Dùng cột tương ứng với mức tin cậy (2 đuôi) hoặc mức ý nghĩa 1 đuôi.</p>
+    <div class="z-header-row">
+      ${buildCurveSvg('t')}
+      <p class="table-caption">Appendix D — Giá trị tới hạn <strong>t<sub>α, df</sub></strong> cho từng bậc tự do <strong>d.f.</strong> (1 đến 50, 55–100, 120 và ∞) đúng chuẩn giáo trình Doane.</p>
+    </div>
     <div class="stat-table-scroll">
       <table class="stat-lookup-table">
         <thead>
           <tr>
-            <th>Độ tin cậy (CI)</th>
+            <th>Confidence Level</th>
             ${tTable.confLevels.map((c) => `<th>${escapeHtml(c)}</th>`).join('')}
           </tr>
           <tr>
-            <th>1 đuôi (α)</th>
-            ${tTable.oneTailAlphas.map((a) => `<th>${escapeHtml(a)}</th>`).join('')}
+            <th>Two-Tailed (α)</th>
+            ${tTable.twoTailAlphas.map((a) => `<th>${escapeHtml(a)}</th>`).join('')}
           </tr>
           <tr>
-            <th>df \\ 2 đuôi (α)</th>
-            ${tTable.twoTailAlphas.map((a) => `<th>${escapeHtml(a)}</th>`).join('')}
+            <th>d.f. \\ One-Tailed (α)</th>
+            ${tTable.oneTailAlphas.map((a) => `<th>${escapeHtml(a)}</th>`).join('')}
           </tr>
         </thead>
         <tbody>${bodyRows}</tbody>
@@ -150,7 +238,11 @@ function renderTGrid(tTable) {
   `;
 }
 
-export function renderStatTablesModalHtml(tablesData, activeTab = 'z-half') {
+export function renderStatTablesModalHtml(
+  tablesData,
+  activeTab = 'z-half',
+  { binomN = '10', poissonGroup = 2 } = {}
+) {
   if (!tablesData) return '';
 
   const quickBar = (tablesData.zTable?.quickCritical || [])
@@ -161,25 +253,29 @@ export function renderStatTablesModalHtml(tablesData, activeTab = 'z-half') {
     .join('');
 
   let contentHtml = '';
-  if (activeTab === 'z-half') {
+  if (activeTab === 'binom') {
+    contentHtml = renderBinomialGrid(tablesData.binomial, binomN);
+  } else if (activeTab === 'poisson') {
+    contentHtml = renderPoissonGrid(tablesData.poisson, poissonGroup);
+  } else if (activeTab === 'z-half') {
     contentHtml = renderZGrid(
       tablesData.zTable.half,
       tablesData.zTable.columns,
-      'Diện tích từ 0 đến z: <strong>P(0 ≤ Z ≤ z)</strong> (ví dụ: z = 1.96 → hàng 1.9, cột .06 = <strong>.4750</strong>).',
+      'Appendix C-1 — Diện tích từ 0 đến z: <strong>P(0 ≤ Z ≤ z)</strong> (z từ 0.00 đến 3.79).',
       'z-half'
     );
   } else if (activeTab === 'z-neg') {
     contentHtml = renderZGrid(
       tablesData.zTable.negative,
       tablesData.zTable.columns,
-      'Diện tích đuôi trái <strong>P(Z ≤ z)</strong> với <strong>z ≤ 0</strong> (ví dụ: z = -1.96 → hàng -1.9, cột .06 = <strong>.0250</strong>).',
+      'Appendix C-2 (trái) — Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho <strong>z ≤ 0</strong> (z từ -3.79 đến 0.00).',
       'z-neg'
     );
   } else if (activeTab === 'z-pos') {
     contentHtml = renderZGrid(
       tablesData.zTable.positive,
       tablesData.zTable.columns,
-      'Diện tích tích lũy <strong>P(Z ≤ z)</strong> với <strong>z ≥ 0</strong> (ví dụ: z = 1.96 → hàng 1.9, cột .06 = <strong>.9750</strong>).',
+      'Appendix C-2 (phải) — Diện tích tích lũy <strong>P(Z ≤ z)</strong> cho <strong>z ≥ 0</strong> (z từ 0.00 đến 3.79).',
       'z-pos'
     );
   } else {
@@ -187,11 +283,11 @@ export function renderStatTablesModalHtml(tablesData, activeTab = 'z-half') {
   }
 
   return `
-    <div class="modal-backdrop" data-action="close-tables" role="dialog" aria-modal="true" aria-label="Bảng tra Z và t">
+    <div class="modal-backdrop" data-action="close-tables" role="dialog" aria-modal="true" aria-label="Bảng tra thống kê Appendix A–D">
       <div class="modal-dialog" data-modal-dialog="true">
         <div class="modal-header">
           <div>
-            <h2 class="modal-title">Bảng tra Thống kê (Z &amp; t)</h2>
+            <h2 class="modal-title">Bảng tra Thống kê — Doane Appendix A–D</h2>
             <div class="quick-crit-bar">${quickBar}</div>
           </div>
           <button type="button" class="btn btn-outline" data-action="close-tables" aria-label="Đóng bảng tra">
@@ -200,17 +296,23 @@ export function renderStatTablesModalHtml(tablesData, activeTab = 'z-half') {
         </div>
 
         <div class="mode-tabs modal-tabs" role="tablist">
+          <button type="button" class="tab-btn ${activeTab === 'binom' ? 'active' : ''}" data-action="set-table-tab" data-tab="binom">
+            A: Binomial
+          </button>
+          <button type="button" class="tab-btn ${activeTab === 'poisson' ? 'active' : ''}" data-action="set-table-tab" data-tab="poisson">
+            B: Poisson
+          </button>
           <button type="button" class="tab-btn ${activeTab === 'z-half' ? 'active' : ''}" data-action="set-table-tab" data-tab="z-half">
-            Bảng Z (0 ≤ z ≤ Z)
+            C-1: Z (0 ≤ z ≤ Z)
           </button>
           <button type="button" class="tab-btn ${activeTab === 'z-neg' ? 'active' : ''}" data-action="set-table-tab" data-tab="z-neg">
-            Bảng Z (z ≤ 0)
+            C-2: Z (z ≤ 0)
           </button>
           <button type="button" class="tab-btn ${activeTab === 'z-pos' ? 'active' : ''}" data-action="set-table-tab" data-tab="z-pos">
-            Bảng Z (z ≥ 0)
+            C-2: Z (z ≥ 0)
           </button>
           <button type="button" class="tab-btn ${activeTab === 't' ? 'active' : ''}" data-action="set-table-tab" data-tab="t">
-            Bảng t (Student's t)
+            D: Student's t
           </button>
         </div>
 

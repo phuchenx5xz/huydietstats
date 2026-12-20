@@ -10,6 +10,8 @@ let chaptersCache = [];
 let tablesCache = null;
 let tablesModalOpen = false;
 let activeTableTab = 'z-half';
+let selectedBinomN = '10';
+let selectedPoissonGroup = 2;
 
 function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
@@ -135,7 +137,10 @@ function renderTablesModal() {
     root.innerHTML = '';
     return;
   }
-  root.innerHTML = renderStatTablesModalHtml(tablesCache, activeTableTab);
+  root.innerHTML = renderStatTablesModalHtml(tablesCache, activeTableTab, {
+    binomN: selectedBinomN,
+    poissonGroup: selectedPoissonGroup,
+  });
 }
 
 async function openTablesModal() {
@@ -173,6 +178,17 @@ function bindEvents() {
     const closeBtn = e.target.closest('[data-action="close-tables"]');
     if (closeBtn && (e.target === closeBtn || closeBtn.tagName === 'BUTTON')) {
       tablesModalOpen = false;
+      renderTablesModal();
+    }
+  });
+
+  tablesRoot?.addEventListener('change', (e) => {
+    const ctrl = e.target?.dataset?.tableControl;
+    if (ctrl === 'binom-n') {
+      selectedBinomN = e.target.value;
+      renderTablesModal();
+    } else if (ctrl === 'poisson-group') {
+      selectedPoissonGroup = Number(e.target.value);
       renderTablesModal();
     }
   });
