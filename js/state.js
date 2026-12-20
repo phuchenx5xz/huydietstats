@@ -3,9 +3,9 @@ const THEME_KEY = 'stat_practice_theme';
 export function loadTheme(storage = globalThis.localStorage) {
   try {
     const saved = storage?.getItem(THEME_KEY);
-    return saved === 'light' || saved === 'dark' ? saved : 'dark';
+    return saved === 'light' || saved === 'dark' ? saved : 'light';
   } catch {
-    return 'dark';
+    return 'light';
   }
 }
 
@@ -21,7 +21,7 @@ export function saveTheme(theme, storage = globalThis.localStorage) {
 
 export function createStore(initialState = {}) {
   let state = {
-    theme: 'dark',
+    theme: 'light',
     subjectId: 'statistics-for-business',
     mode: 'chapter', // 'chapter' | 'random'
     selectedChapter: 5,
