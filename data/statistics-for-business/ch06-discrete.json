@@ -40,27 +40,6 @@
     }
   },
   {
-    "id": "ch06-doane-6.64",
-    "chapter": 6,
-    "source": "doane",
-    "sourceLabel": "Doane 6.64",
-    "sectionTopic": "Discrete Probability Distributions",
-    "isHard": false,
-    "requiresExternalData": false,
-    "questionHtml": "<p>Use Excel to generate 1,000 random integers in the range 1 through 5. (a) What are the expected mean and standard deviation? (b) What are your sample mean and standard deviation? (c) Is your sample consistent with the uniform model? Discuss. (d) Show the Excel formula you used.</p>",
-    "figure": null,
-    "solution": {
-      "verificationSource": "python_scipy",
-      "formulasLatex": [
-        "\\mu = \\frac{a+b}{2}",
-        "\\sigma = \\sqrt{\\frac{(b-a+1)^2 - 1}{12}}"
-      ],
-      "stepsHtml": "<p><strong>(a)</strong> Phân phối đều rời rạc $U(1, 5)$: $\\mu = (1+5)/2 = 3.0$, $\\sigma = \\sqrt{(5^2-1)/12} = \\sqrt{2} = 1.4142$.</p><p><strong>(b)–(d)</strong> Dùng Excel <code>=RANDBETWEEN(1,5)</code> kéo 1,000 ô rồi tính <code>=AVERAGE(...)</code> và <code>=STDEV.S(...)</code>; kết quả mẫu sẽ rất sát $\\mu=3$ và $\\sigma\\approx 1.414$.</p>",
-      "finalAnswerLatex": "\\mu = 3.0,\\; \\sigma = 1.4142",
-      "diagramSvg": null
-    }
-  },
-  {
     "id": "ch06-doane-6.65",
     "chapter": 6,
     "source": "doane",
@@ -181,26 +160,6 @@
     }
   },
   {
-    "id": "ch06-doane-6.71",
-    "chapter": 6,
-    "source": "doane",
-    "sourceLabel": "Doane 6.71",
-    "sectionTopic": "Discrete Probability Distributions",
-    "isHard": false,
-    "requiresExternalData": false,
-    "questionHtml": "<p>Write the Excel binomial formula for each probability. a. Three successes in 20 trials with a 30 percent chance of success. b. Seven successes in 50 trials with a 10 percent chance of success. c. Six or fewer successes in 80 trials with a 5 percent chance of success. d. At least 30 successes in 120 trials with a 20 percent chance of success.</p>",
-    "figure": null,
-    "solution": {
-      "verificationSource": "appendix_g_and_python",
-      "formulasLatex": [
-        "\\texttt{=BINOM.DIST(x, n, }\\pi\\texttt{, cumulative)}"
-      ],
-      "stepsHtml": "<p><strong>(a)</strong> <code>=BINOM.DIST(3,20,0.3,0)</code></p><p><strong>(b)</strong> <code>=BINOM.DIST(7,50,0.1,0)</code></p><p><strong>(c)</strong> <code>=BINOM.DIST(6,80,0.05,1)</code></p><p><strong>(d)</strong> <code>=1-BINOM.DIST(29,120,0.2,1)</code></p>",
-      "finalAnswerLatex": "\\text{See Excel }\\texttt{BINOM.DIST}\\text{ formulas above}",
-      "diagramSvg": null
-    }
-  },
-  {
     "id": "ch06-doane-6.72",
     "chapter": 6,
     "source": "doane",
@@ -278,26 +237,6 @@
       ],
       "stepsHtml": "<p><strong>(a)</strong> $P(X \\ge 10) = 1 - P(X \\le 9) = 0.97334$.</p><p><strong>(b)</strong> $P(X &lt; 8) = P(X \\le 7) = 0.00148$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.97334;\\quad \\text{(b) } 0.00148",
-      "diagramSvg": null
-    }
-  },
-  {
-    "id": "ch06-doane-6.76",
-    "chapter": 6,
-    "source": "doane",
-    "sourceLabel": "Doane 6.76",
-    "sectionTopic": "Discrete Probability Distributions",
-    "isHard": false,
-    "requiresExternalData": false,
-    "questionHtml": "<p>Write the Excel formula for each Poisson probability, using a mean arrival rate of 10 arrivals per hour. a. Seven arrivals. b. Three arrivals. c. Fewer than five arrivals. d. At least 11 arrivals.</p>",
-    "figure": null,
-    "solution": {
-      "verificationSource": "python_scipy",
-      "formulasLatex": [
-        "\\texttt{=POISSON.DIST(x, 10, cumulative)}"
-      ],
-      "stepsHtml": "<p>Với $\\lambda = 10$:</p><p><strong>(a)</strong> <code>=POISSON.DIST(7,10,0)</code>; <strong>(b)</strong> <code>=POISSON.DIST(3,10,0)</code>; <strong>(c)</strong> <code>=POISSON.DIST(4,10,1)</code>; <strong>(d)</strong> <code>=1-POISSON.DIST(10,10,1)</code>.</p>",
-      "finalAnswerLatex": "\\text{See Excel }\\texttt{POISSON.DIST}\\text{ formulas above}",
       "diagramSvg": null
     }
   },

@@ -1,11 +1,15 @@
 import { createStore, loadTheme, saveTheme } from './state.js';
-import { loadSubjects, loadSubjectMeta, loadAvailableChapters } from './dataLoader.js';
+import { buildDataUrl, loadSubjects, loadSubjectMeta, loadAvailableChapters } from './dataLoader.js';
 import { filterEligibleQuestions, drawRandomQuestions } from './utils/randomizer.js';
 import { renderControlsHtml } from './renderers/filters.js';
 import { renderQuestionCardHtml } from './renderers/questionCard.js';
+import { renderStatTablesModalHtml } from './renderers/statTables.js';
 
 const store = createStore({ theme: loadTheme() });
 let chaptersCache = [];
+let tablesCache = null;
+let tablesModalOpen = false;
+let activeTableTab = 'z-pos';
 
 function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
@@ -124,12 +128,60 @@ function renderApp() {
   typesetMath(questionsRoot);
 }
 
+function renderTablesModal() {
+  const root = document.getElementById('tables-modal-root');
+  if (!root) return;
+  if (!tablesModalOpen || !tablesCache) {
+    root.innerHTML = '';
+    return;
+  }
+  root.innerHTML = renderStatTablesModalHtml(tablesCache, activeTableTab);
+}
+
+async function openTablesModal() {
+  if (!tablesCache) {
+    const res = await fetch(buildDataUrl('./data/tables.json'));
+    if (res.ok) {
+      tablesCache = await res.json();
+    }
+  }
+  tablesModalOpen = true;
+  renderTablesModal();
+}
+
 function bindEvents() {
   const themeBtn = document.getElementById('theme-toggle');
   themeBtn?.addEventListener('click', () => {
     const cur = store.getState().theme;
     const next = saveTheme(cur === 'dark' ? 'light' : 'dark');
     store.setState({ theme: next });
+  });
+
+  const tablesBtn = document.getElementById('tables-toggle');
+  tablesBtn?.addEventListener('click', () => {
+    openTablesModal();
+  });
+
+  const tablesRoot = document.getElementById('tables-modal-root');
+  tablesRoot?.addEventListener('click', (e) => {
+    const tabBtn = e.target.closest('[data-action="set-table-tab"]');
+    if (tabBtn) {
+      activeTableTab = tabBtn.dataset.tab || 'z-pos';
+      renderTablesModal();
+      return;
+    }
+    const closeBtn = e.target.closest('[data-action="close-tables"]');
+    if (closeBtn && (e.target === closeBtn || closeBtn.tagName === 'BUTTON')) {
+      tablesModalOpen = false;
+      renderTablesModal();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && tablesModalOpen) {
+      tablesModalOpen = false;
+      renderTablesModal();
+    }
   });
 
   const controlsRoot = document.getElementById('controls-root');
