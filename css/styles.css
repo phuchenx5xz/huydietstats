@@ -519,7 +519,41 @@ select:hover,
   background: var(--surface-alt);
 }
 
+.floating-tables-btn {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 900;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.floating-tables-btn:hover {
+  transform: translateY(-2px);
+}
+
+.floating-tables-btn:active {
+  transform: translateY(0);
+}
+
 @media (max-width: 600px) {
+  .floating-tables-btn {
+    right: 14px;
+    bottom: 14px;
+    padding: 10px 14px;
+    font-size: 0.85rem;
+  }
   .topbar {
     flex-direction: column;
   }
