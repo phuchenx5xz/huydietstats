@@ -40,7 +40,7 @@ RAW_CURRENCY_START_RE = re.compile(
     r"^(?:\d[\d,]*(?:\.\d+)?|\.\d+|\s*(?:thousands?|millions?|billions?)\b)",
     re.IGNORECASE,
 )
-PURE_NUMERIC_MATH_RE = re.compile(r"^(?:\d[\d,]*(?:\.\d+)?|\.\d+)(?:\\%|%)?$")
+PURE_NUMERIC_MATH_RE = re.compile(r"^(?:\d[\d,]*(?:\.\d+)?|\.\d+)(?:[A-Za-z]|\\%|%)?$")
 MATH_OPERATOR_RE = re.compile(r"[=+\-<>\\^_/*|]")
 HTML_TAG_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9-]*(?:\s[^>]*)?>")
 
@@ -128,7 +128,11 @@ def _check_html_math_and_currency(field_name: str, html: str) -> list[str]:
         after_close = tail_after_close[:1]
 
         # A closing '$' immediately followed by a digit or currency unit word is raw currency.
-        if after_close.isdigit() or RAW_CURRENCY_UNIT_RE.match(tail_after_close):
+        if after_close.isdigit() or (
+            RAW_CURRENCY_UNIT_RE.match(tail_after_close)
+            and close_pos > 0
+            and single_scan[close_pos - 1] == "("
+        ):
             errors.append(
                 f"{field_name}: raw currency '$' pair detected near "
                 f"'{single_scan[open_pos:min(len(single_scan), close_pos + 12)]}' "
