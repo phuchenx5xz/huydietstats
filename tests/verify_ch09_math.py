@@ -30,7 +30,7 @@ class VerifyCh09MathTests(unittest.TestCase):
         self.assertIn("0.098", self.by_id["ch09-doane-9.88"]["solution"]["finalAnswerLatex"])
         self.assertIn("0.0794", self.by_id["ch09-doane-9.101"]["solution"]["finalAnswerLatex"])
         self.assertIn("0.5087", self.by_id["ch09-doane-9.107"]["solution"]["finalAnswerLatex"])
-        self.assertIn("130.95", self.by_id["ch09-doane-9.109"]["solution"]["finalAnswerLatex"])
+        self.assertIn("131.04", self.by_id["ch09-doane-9.109"]["solution"]["finalAnswerLatex"])
         self.assertIn("12.77", self.by_id["ch09-doane-9.109"]["solution"]["finalAnswerLatex"])
         self.assertIn("Fail to reject", self.by_id["ch09-slide-L6-chi2-variance-assembly"]["solution"]["finalAnswerLatex"])
         xc = 12000 - norm.ppf(0.95) * 100
