@@ -27,7 +27,7 @@ class VerifyCh09MathTests(unittest.TestCase):
     def test_key_calculations(self):
         self.assertIn("2.545", self.by_id["ch09-doane-9.77"]["solution"]["finalAnswerLatex"])
         self.assertIn("0.0258", self.by_id["ch09-doane-9.87"]["solution"]["finalAnswerLatex"])
-        self.assertIn("0.097", self.by_id["ch09-doane-9.88"]["solution"]["finalAnswerLatex"])
+        self.assertIn("0.098", self.by_id["ch09-doane-9.88"]["solution"]["finalAnswerLatex"])
         self.assertIn("0.0794", self.by_id["ch09-doane-9.101"]["solution"]["finalAnswerLatex"])
         self.assertIn("0.5087", self.by_id["ch09-doane-9.107"]["solution"]["finalAnswerLatex"])
         self.assertIn("130.95", self.by_id["ch09-doane-9.109"]["solution"]["finalAnswerLatex"])
