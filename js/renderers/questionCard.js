@@ -8,11 +8,17 @@ function escapeHtml(str) {
     .replaceAll('"', '&quot;');
 }
 
-function formatVerificationLabel(src) {
-  if (src === 'appendix_g_and_python') return 'Đáp án Sách (Appendix G) + Python kiểm chứng';
-  if (src === 'slide_and_python') return 'Slide Giảng viên + Python kiểm chứng';
-  if (src === 'python_scipy') return 'Lời giải AI + Python/SciPy kiểm chứng';
-  return 'Đã kiểm chứng';
+function formatQuestionBadgeLabel(question) {
+  const raw = String(question.sourceLabel || '').trim();
+  if (!raw) return `Chapter ${question.chapter}`;
+  if (raw.startsWith('Doane ')) {
+    return `Bài ${raw.slice('Doane '.length)}`;
+  }
+  const dashIdx = raw.indexOf('–');
+  if (raw.startsWith('Slide ') && dashIdx !== -1) {
+    return raw.slice(dashIdx + 1).trim();
+  }
+  return raw;
 }
 
 export function renderQuestionCardHtml(
@@ -20,8 +26,7 @@ export function renderQuestionCardHtml(
   { mode = 'chapter', index = 1, total = 1, isRevealed = false } = {}
 ) {
   const isRandomHidden = mode === 'random' && !isRevealed;
-  const sourceBadgeClass = question.source === 'slide' ? 'badge badge-slide' : 'badge';
-  const sourceTypeText = question.source === 'slide' ? 'Slide Giảng viên' : 'Sách Doane';
+  const itemLabel = formatQuestionBadgeLabel(question);
 
   const headerBadges = isRandomHidden
     ? `<span class="badge">Câu ${index} / ${total}</span>
@@ -29,37 +34,33 @@ export function renderQuestionCardHtml(
        <span class="badge badge-muted">Đã ẩn chương để tự nhận diện dạng bài</span>`
     : `${mode === 'random' ? `<span class="badge">Câu ${index} / ${total}</span>` : ''}
        <span class="badge">Chapter ${escapeHtml(question.chapter)}</span>
-       <span class="${sourceBadgeClass}">${escapeHtml(question.sourceLabel || sourceTypeText)}</span>
+       <span class="badge">${escapeHtml(itemLabel)}</span>
        ${question.sectionTopic ? `<span class="badge badge-muted">${escapeHtml(question.sectionTopic)}</span>` : ''}
        ${question.isHard ? '<span class="badge badge-hard">* Khó</span>' : ''}`;
 
   const figureHtml = question.figure
-    ? `<img class="question-figure" src="${escapeHtml(buildDataUrl(question.figure))}" alt="Hình minh họa cho ${escapeHtml(question.sourceLabel || question.id)}" loading="lazy" />`
+    ? `<img class="question-figure" src="${escapeHtml(buildDataUrl(question.figure))}" alt="Hình minh họa cho ${escapeHtml(itemLabel)}" loading="lazy" />`
     : '';
 
   const sol = question.solution || {};
-  const formulas = Array.isArray(sol.formulasLatex) && sol.formulasLatex.length > 0
-    ? `<div class="formulas-box">
-         <div class="formulas-label">Công thức sử dụng</div>
-         ${sol.formulasLatex.map((f) => `<div>$$${f}$$</div>`).join('')}
-       </div>`
-    : '';
+  const formulas =
+    Array.isArray(sol.formulasLatex) && sol.formulasLatex.length > 0
+      ? `<div class="formulas-box">
+           <div class="formulas-label">Công thức sử dụng</div>
+           ${sol.formulasLatex
+             .map((f) => `<div class="katex-block" data-latex="${escapeHtml(f)}">$${escapeHtml(f)}$</div>`)
+             .join('')}
+         </div>`
+      : '';
 
-  const diagram = sol.diagramSvg
-    ? `<div class="diagram-box">${sol.diagramSvg}</div>`
-    : '';
+  const diagram = sol.diagramSvg ? `<div class="diagram-box">${sol.diagramSvg}</div>` : '';
 
-  const formattedFinal = sol.finalAnswerLatex
-    ? (sol.finalAnswerLatex.includes('$') ? sol.finalAnswerLatex : `$${sol.finalAnswerLatex}$`)
-    : '';
-
-  const finalAns = formattedFinal
+  const finalAns = sol.finalAnswerLatex
     ? `<div class="final-answer-box">
          <div>
            <div class="final-label">Kết quả cuối cùng</div>
-           <div>${formattedFinal}</div>
+           <div class="katex-inline" data-latex="${escapeHtml(sol.finalAnswerLatex)}">$${escapeHtml(sol.finalAnswerLatex)}$</div>
          </div>
-         <span class="verification-tag">${escapeHtml(formatVerificationLabel(sol.verificationSource))}</span>
        </div>`
     : '';
 

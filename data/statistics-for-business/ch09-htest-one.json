@@ -54,7 +54,7 @@
       "formulasLatex": [
         "H_0: \\mu < 90\\text{ (normal)} \\quad\\text{vs.}\\quad H_1: \\mu \\ge 90\\text{ (hypertension)}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0$: Huyết áp bình thường ($\\mu < 90$); $H_1$: Cao huyết áp ($\\mu \\ge 90$).</p><p><strong>(b)</strong> <strong>Type I (false positive):</strong> chẩn đoán nhầm cao huyết áp (tốn tiền thuốc/tác dụng phụ). <strong>Type II (false negative):</strong> bỏ sót bệnh nhân cao huyết áp thật (nguy cơ đột quỵ/nhồi máu cơ tim — nghiêm trọng hơn nhiều).</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0$: Huyết áp bình thường ($\\mu &lt; 90$); $H_1$: Cao huyết áp ($\\mu \\ge 90$).</p><p><strong>(b)</strong> <strong>Type I (false positive):</strong> chẩn đoán nhầm cao huyết áp (tốn tiền thuốc/tác dụng phụ). <strong>Type II (false negative):</strong> bỏ sót bệnh nhân cao huyết áp thật (nguy cơ đột quỵ/nhồi máu cơ tim — nghiêm trọng hơn nhiều).</p>",
       "finalAnswerLatex": "H_0: \\mu < 90\\text{ vs } H_1: \\mu \\ge 90\\text{ (Type II is dangerous)}",
       "diagramSvg": null
     }
@@ -94,7 +94,7 @@
       "formulasLatex": [
         "H_0: \\mu \\ge 30 \\quad\\text{vs.}\\quad H_1: \\mu < 30"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 30$ vs $H_1: \\mu < 30$ (kiểm định đuôi trái). <strong>(b)</strong> Sai lầm loại I: kết luận nhầm rằng công ty quảng cáo sai sự thật dù chương trình thực sự giúp tăng $\\ge 30$ điểm (gây thiệt hại uy tín oan cho công ty).</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 30$ vs $H_1: \\mu &lt; 30$ (kiểm định đuôi trái). <strong>(b)</strong> Sai lầm loại I: kết luận nhầm rằng công ty quảng cáo sai sự thật dù chương trình thực sự giúp tăng $\\ge 30$ điểm (gây thiệt hại uy tín oan cho công ty).</p>",
       "finalAnswerLatex": "H_0: \\mu \\ge 30 \\text{ vs } H_1: \\mu < 30",
       "diagramSvg": null
     }
@@ -114,7 +114,7 @@
       "formulasLatex": [
         "H_0: \\pi \\le 0.02 \\quad\\text{vs.}\\quad H_1: \\pi > 0.02"
       ],
-      "stepsHtml": "<p>Kiểm định đuôi phải với tuyên bố của SmartWay ở $H_0$: $H_0: \\pi \\le 0.02$ vs $H_1: \\pi > 0.02$.</p>",
+      "stepsHtml": "<p>Kiểm định đuôi phải với tuyên bố của SmartWay ở $H_0$: $H_0: \\pi \\le 0.02$ vs $H_1: \\pi &gt; 0.02$.</p>",
       "finalAnswerLatex": "H_0: \\pi \\le 0.02 \\text{ vs } H_1: \\pi > 0.02",
       "diagramSvg": null
     }
@@ -127,7 +127,7 @@
     "sectionTopic": "Hypothesis Formulation and Type I and II Error",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>If the true mean is 50 and we reject the hypothesis that µ = 50, what is the probability of Type II error? Hint: This is a trick question.</p>",
+    "questionHtml": "<p>If the true mean is 50 and we reject the hypothesis that $\\mu = 50,$ what is the probability of Type II error? Hint: This is a trick question.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
@@ -147,7 +147,7 @@
     "sectionTopic": "Hypothesis Formulation and Type I and II Error",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>If we fail to reject the null hypothesis that π = .50 even though the true proportion is .60, what is the probability of Type I error? Hint: This is a trick question.</p>",
+    "questionHtml": "<p>If we fail to reject the null hypothesis that $\\pi = .50$ even though the true proportion is .60, what is the probability of Type I error? Hint: This is a trick question.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
@@ -225,14 +225,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>Malcheon Health Clinic claims that the average waiting time for a patient is 20 minutes or less. A random sample of 15 patients shows a mean wait time of 24.77 minutes with a standard deviation of 7.26 minutes. (a) Write the hypotheses for a right-tailed test, using the clinic’s claim as the null hypothesis. (b) Calculate the t test statistic to test the claim. (c) At the 5 percent level of significance (α = .05), does the sample contradict the clinic’s claim? (d) Use Excel to find the p-value and compare it to the level of significance. Did you come to the same conclusion as you did in part (c)?</p>",
+    "questionHtml": "<p>Malcheon Health Clinic claims that the average waiting time for a patient is 20 minutes or less. A random sample of 15 patients shows a mean wait time of 24.77 minutes with a standard deviation of 7.26 minutes. (a) Write the hypotheses for a right-tailed test, using the clinic’s claim as the null hypothesis. (b) Calculate the t test statistic to test the claim. (c) At the 5 percent level of significance ($\\alpha = .05$), does the sample contradict the clinic’s claim? (d) Use Excel to find the p-value and compare it to the level of significance. Did you come to the same conclusion as you did in part (c)?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{24.77 - 20}{7.26/\\sqrt{15}} = 2.545"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\le 20$ vs $H_1: \\mu > 20$ (đuôi phải). <strong>(b)</strong> $t_{\\text{calc}} = 2.545$ ($df = 14$). <strong>(c)</strong> $t_{0.05,14} = 1.761$; vì $2.545 > 1.761$ → <strong>Bác bỏ $H_0$</strong>. <strong>(d)</strong> $p\\text{-value} = 0.0117 < 0.05$ → cùng kết luận.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\le 20$ vs $H_1: \\mu &gt; 20$ (đuôi phải). <strong>(b)</strong> $t_{\\text{calc}} = 2.545$ ($df = 14$). <strong>(c)</strong> $t_{0.05,14} = 1.761$; vì $2.545 &gt; 1.761$ → <strong>Bác bỏ $H_0$</strong>. <strong>(d)</strong> $p\\text{-value} = 0.0117 &lt; 0.05$ → cùng kết luận.</p>",
       "finalAnswerLatex": "t=2.545,\\; p=0.0117 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -245,14 +245,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>The sodium content of a popular sports drink is listed as 220 mg in a 32-oz bottle. Analysis of 10 bottles indicates a sample mean of 228.2 mg with a sample standard deviation of 18.2 mg. (a) Write the hypotheses for a two-tailed test of the claimed sodium content. (b) Calculate the t test statistic to test the manufacturer’s claim. (c) At the 5 percent level of significance (α = .05), does the sample contradict the manufacturer’s claim? (d) Use Excel to find the p-value and compare it to the level of significance. Did you come to the same conclusion as you did in part (c)?</p>",
+    "questionHtml": "<p>The sodium content of a popular sports drink is listed as 220 mg in a 32-oz bottle. Analysis of 10 bottles indicates a sample mean of 228.2 mg with a sample standard deviation of 18.2 mg. (a) Write the hypotheses for a two-tailed test of the claimed sodium content. (b) Calculate the t test statistic to test the manufacturer’s claim. (c) At the 5 percent level of significance ($\\alpha = .05$), does the sample contradict the manufacturer’s claim? (d) Use Excel to find the p-value and compare it to the level of significance. Did you come to the same conclusion as you did in part (c)?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{228.2 - 220}{18.2/\\sqrt{10}} = 1.425"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu = 220$ vs $H_1: \\mu \\ne 220$ (hai đuôi). <strong>(b)</strong> $t_{\\text{calc}} = 1.425$ ($df = 9$). <strong>(c)</strong> $|t| = 1.425 < t_{0.025,9} = 2.262$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(d)</strong> $p\\text{-value} = 0.1880 > 0.05$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu = 220$ vs $H_1: \\mu \\ne 220$ (hai đuôi). <strong>(b)</strong> $t_{\\text{calc}} = 1.425$ ($df = 9$). <strong>(c)</strong> $|t| = 1.425 &lt; t_{0.025,9} = 2.262$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(d)</strong> $p\\text{-value} = 0.1880 &gt; 0.05$.</p>",
       "finalAnswerLatex": "t=1.425,\\; p=0.1880 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": null
     }
@@ -265,14 +265,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>A can of peeled whole tomatoes is supposed to contain an average of 19 ounces of tomatoes (excluding the juice). The actual weight is a normally distributed random variable whose standard deviation is known to be 0.25 ounce. (a) In quality control, would a one-tailed or two-tailed test be used? Why? (b) Explain the consequences of departure from the mean in either direction. (c) Which sampling distribution would you use if samples of four cans are weighed? Why? (d) Set up a two-tailed decision rule for α = .01.</p>",
+    "questionHtml": "<p>A can of peeled whole tomatoes is supposed to contain an average of 19 ounces of tomatoes (excluding the juice). The actual weight is a normally distributed random variable whose standard deviation is known to be 0.25 ounce. (a) In quality control, would a one-tailed or two-tailed test be used? Why? (b) Explain the consequences of departure from the mean in either direction. (c) Which sampling distribution would you use if samples of four cans are weighed? Why? (d) Set up a two-tailed decision rule for $\\alpha = .01$.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "H_0: \\mu = 19 \\text{ vs } H_1: \\mu \\ne 19"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> Hai đuôi (two-tailed). <strong>(b)</strong> Đóng thiếu vi phạm pháp luật/lừa khách; đóng thừa làm tốn chi phí nguyên liệu. <strong>(c)</strong> Phân phối chuẩn $Z$ vì đã biết $\\sigma = 0.25$ và tổng thể chuẩn. <strong>(d)</strong> Bác bỏ $H_0$ nếu $|z| > 2.576$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> Hai đuôi (two-tailed). <strong>(b)</strong> Đóng thiếu vi phạm pháp luật/lừa khách; đóng thừa làm tốn chi phí nguyên liệu. <strong>(c)</strong> Phân phối chuẩn $Z$ vì đã biết $\\sigma = 0.25$ và tổng thể chuẩn. <strong>(d)</strong> Bác bỏ $H_0$ nếu $|z| &gt; 2.576$.</p>",
       "finalAnswerLatex": "\\text{Two-tailed } Z\\text{-test: reject if } |z| > 2.576",
       "diagramSvg": null
     }
@@ -292,7 +292,7 @@
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{515 - 520}{4/\\sqrt{16}} = -5.00"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> Phân phối chuẩn $Z$ (biết $\\sigma=4$ và tổng thể chuẩn). <strong>(b)</strong> $H_0: \\mu = 520$ vs $H_1: \\mu \\ne 520$; bác bỏ nếu $|z| > 1.96$. <strong>(c)</strong> $z_{\\text{calc}} = -5.00$ ($p = 0.0000006$) → $|z| = 5.00 > 1.96$, <strong>Bác bỏ $H_0$</strong> (mâu thuẫn mạnh).</p>",
+      "stepsHtml": "<p><strong>(a)</strong> Phân phối chuẩn $Z$ (biết $\\sigma=4$ và tổng thể chuẩn). <strong>(b)</strong> $H_0: \\mu = 520$ vs $H_1: \\mu \\ne 520$; bác bỏ nếu $|z| &gt; 1.96$. <strong>(c)</strong> $z_{\\text{calc}} = -5.00$ ($p = 0.0000006$) → $|z| = 5.00 &gt; 1.96$, <strong>Bác bỏ $H_0$</strong> (mâu thuẫn mạnh).</p>",
       "finalAnswerLatex": "z=-5.00 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -305,14 +305,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>On eight Friday quizzes, Bob received scores of 80, 85, 95, 92, 89, 84, 90, 92. He tells Prof. Hardtack that he is really a 90+ performer, but this sample just happened to fall below his true performance level. (a) State an appropriate pair of hypotheses. (b) State the formula for the test statistic and show your decision rule using the 1 percent level of significance. (c) Carry out the test. Show your work.</p>\n<table><tr><td>(d) What assumptions are required? (e) Use Excel to find the p-value and interpret it.</td><td>BobQuiz</td></tr></table>",
+    "questionHtml": "<p>On eight Friday quizzes, Bob received scores of 80, 85, 95, 92, 89, 84, 90, 92. He tells Prof. Hardtack that he is really a 90+ performer, but this sample just happened to fall below his true performance level. (a) State an appropriate pair of hypotheses. (b) State the formula for the test statistic and show your decision rule using the 1 percent level of significance. (c) Carry out the test. Show your work. (d) What assumptions are required? (e) Use Excel to find the $p$-value and interpret it.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{\\bar{x} - 90}{s/\\sqrt{8}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 90$ vs $H_1: \\mu < 90$ (đuôi trái). <strong>(b)</strong> $df=7, t_{0.01,7} = -2.998$; bác bỏ nếu $t < -2.998$. <strong>(c)</strong> Từ 8 điểm: $\\bar{x} = 88.375$, $s = 4.984$ → $t_{\\text{calc}} = -0.922 > -2.998$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(d)</strong> Tổng thể gần đối xứng/chuẩn. <strong>(e)</strong> $p\\text{-value} = 0.1936 > 0.01$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 90$ vs $H_1: \\mu &lt; 90$ (đuôi trái). <strong>(b)</strong> $df=7, t_{0.01,7} = -2.998$; bác bỏ nếu $t &lt; -2.998$. <strong>(c)</strong> Từ 8 điểm: $\\bar{x} = 88.375$, $s = 4.984$ → $t_{\\text{calc}} = -0.922 &gt; -2.998$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(d)</strong> Tổng thể gần đối xứng/chuẩn. <strong>(e)</strong> $p\\text{-value} = 0.1936 &gt; 0.01$.</p>",
       "finalAnswerLatex": "t=-0.922,\\; p=0.1936 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=7) distribution diagram\"><path d=\"M 36.00 152.00 L 36.00 151.98 L 37.03 151.97 L 38.06 151.97 L 39.09 151.97 L 40.12 151.96 L 41.14 151.96 L 42.17 151.96 L 43.20 151.95 L 44.23 151.95 L 45.26 151.94 L 46.29 151.94 L 47.32 151.93 L 48.35 151.93 L 49.38 151.92 L 50.41 151.91 L 51.43 151.91 L 52.46 151.90 L 53.49 151.89 L 54.52 151.88 L 55.55 151.87 L 56.58 151.86 L 57.61 151.84 L 58.64 151.83 L 59.67 151.82 L 60.70 151.80 L 61.72 151.78 L 62.75 151.77 L 63.78 151.75 L 64.81 151.72 L 65.84 151.70 L 66.87 151.68 L 67.90 151.65 L 68.93 151.62 L 69.96 151.59 L 70.98 151.56 L 72.01 151.53 L 73.04 151.49 L 74.07 151.45 L 75.10 151.41 L 76.13 151.36 L 77.16 151.31 L 78.19 151.26 L 79.22 151.21 L 80.25 151.15 L 81.27 151.09 L 82.30 151.02 L 83.33 150.95 L 84.36 150.87 L 85.39 150.79 L 85.39 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.98 L 39.83 151.97 L 43.67 151.95 L 47.50 151.93 L 51.33 151.91 L 55.17 151.87 L 59.00 151.83 L 62.83 151.76 L 66.67 151.68 L 70.50 151.58 L 74.33 151.44 L 78.17 151.26 L 82.00 151.04 L 85.83 150.76 L 89.67 150.40 L 93.50 149.96 L 97.33 149.41 L 101.17 148.75 L 105.00 147.94 L 108.83 146.96 L 112.67 145.80 L 116.50 144.42 L 120.33 142.81 L 124.17 140.93 L 128.00 138.76 L 131.83 136.29 L 135.67 133.49 L 139.50 130.35 L 143.33 126.86 L 147.17 123.02 L 151.00 118.84 L 154.83 114.33 L 158.67 109.51 L 162.50 104.43 L 166.33 99.13 L 170.17 93.66 L 174.00 88.10 L 177.83 82.51 L 181.67 76.98 L 185.50 71.61 L 189.33 66.47 L 193.17 61.66 L 197.00 57.28 L 200.83 53.40 L 204.67 50.12 L 208.50 47.48 L 212.33 45.56 L 216.17 44.39 L 220.00 44.00 L 223.83 44.39 L 227.67 45.56 L 231.50 47.48 L 235.33 50.12 L 239.17 53.40 L 243.00 57.28 L 246.83 61.66 L 250.67 66.47 L 254.50 71.61 L 258.33 76.98 L 262.17 82.51 L 266.00 88.10 L 269.83 93.66 L 273.67 99.13 L 277.50 104.43 L 281.33 109.51 L 285.17 114.33 L 289.00 118.84 L 292.83 123.02 L 296.67 126.86 L 300.50 130.35 L 304.33 133.49 L 308.17 136.29 L 312.00 138.76 L 315.83 140.93 L 319.67 142.81 L 323.50 144.42 L 327.33 145.80 L 331.17 146.96 L 335.00 147.94 L 338.83 148.75 L 342.67 149.41 L 346.50 149.96 L 350.33 150.40 L 354.17 150.76 L 358.00 151.04 L 361.83 151.26 L 365.67 151.44 L 369.50 151.58 L 373.33 151.68 L 377.17 151.76 L 381.00 151.83 L 384.83 151.87 L 388.67 151.91 L 392.50 151.93 L 396.33 151.95 L 400.17 151.97 L 404.00 151.98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"85.39\" y1=\"150.79\" x2=\"85.39\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"85.39\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-2.998</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=7)</text><text x=\"60.70\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">-3.00</text></svg>"
     }
@@ -332,7 +332,7 @@
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{14.44 - 10}{4.45/\\sqrt{35}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\le 10$ vs $H_1: \\mu > 10$: $t_{\\text{calc}} = 5.903$ ($df = 34$, $t_{0.01,34} = 2.441$) → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.000001 \\approx 0$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\le 10$ vs $H_1: \\mu &gt; 10$: $t_{\\text{calc}} = 5.903$ ($df = 34$, $t_{0.01,34} = 2.441$) → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.000001 \\approx 0$.</p>",
       "finalAnswerLatex": "t=5.903,\\; p=0.000001 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -345,14 +345,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>A U.S. dime weighs 2.268 grams when minted. A random sample of 15 circulated dimes showed a mean weight of 2.256 grams with a standard deviation of .026 gram. (a) Using α = .05, is the mean weight of all circulated dimes lower than the mint weight? State your hypotheses and decision rule. (b) Why might circulated dimes weigh less than the mint specification?</p>",
+    "questionHtml": "<p>A U.S. dime weighs 2.268 grams when minted. A random sample of 15 circulated dimes showed a mean weight of 2.256 grams with a standard deviation of .026 gram. (a) Using $\\alpha = .05$, is the mean weight of all circulated dimes lower than the mint weight? State your hypotheses and decision rule. (b) Why might circulated dimes weigh less than the mint specification?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{2.256 - 2.268}{0.026/\\sqrt{15}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 2.268$ vs $H_1: \\mu < 2.268$ ($df=14, t_{0.05,14} = -1.761$): $t_{\\text{calc}} = -1.788$, $p\\text{-value} = 0.0478 < 0.05$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> Đồng xu lưu hành bị mòn dần do ma sát.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 2.268$ vs $H_1: \\mu &lt; 2.268$ ($df=14, t_{0.05,14} = -1.761$): $t_{\\text{calc}} = -1.788$, $p\\text{-value} = 0.0478 &lt; 0.05$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> Đồng xu lưu hành bị mòn dần do ma sát.</p>",
       "finalAnswerLatex": "t=-1.788,\\; p=0.0478 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -372,7 +372,7 @@
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{p - 0.50}{\\sqrt{0.50(0.50)/60}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.50$ vs $H_1: \\pi > 0.50$ ($z_{0.10} = 1.282$): $p = 38/60 = 0.6333$, $z_{\\text{calc}} = 2.066 > 1.282$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.0194 < 0.10$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.50$ vs $H_1: \\pi &gt; 0.50$ ($z_{0.10} = 1.282$): $p = 38/60 = 0.6333$, $z_{\\text{calc}} = 2.066 &gt; 1.282$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.0194 &lt; 0.10$.</p>",
       "finalAnswerLatex": "z=2.066,\\; p=0.0194 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -385,14 +385,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>A sample of 100 one-dollar bills from the Subway cash register revealed that 16 had something written on them besides the normal printing (e.g., “Bob Mary”). (a) At α = .05, is this sample evidence consistent with the hypothesis that 10 percent or fewer of all dollar bills have anything written on them besides the normal printing? Include a sketch of your decision rule and show all calculations. (b) Is your decision sensitive to the choice of α? (c) Find the p-value.</p>",
+    "questionHtml": "<p>A sample of 100 one-dollar bills from the Subway cash register revealed that 16 had something written on them besides the normal printing (e.g., “Bob Mary”). (a) At $\\alpha = .05$, is this sample evidence consistent with the hypothesis that 10 percent or fewer of all dollar bills have anything written on them besides the normal printing? Include a sketch of your decision rule and show all calculations. (b) Is your decision sensitive to the choice of α? (c) Find the p-value.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{0.16 - 0.10}{\\sqrt{0.10(0.90)/100}} = 2.00"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.10$ vs $H_1: \\pi > 0.10$ ($z_{0.05} = 1.645$): $z_{\\text{calc}} = 2.00 > 1.645$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> Có nhạy với $\\alpha$: bác bỏ ở $\\alpha=0.05$ nhưng không bác bỏ ở $\\alpha=0.01$. <strong>(c)</strong> $p\\text{-value} = 0.0228$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.10$ vs $H_1: \\pi &gt; 0.10$ ($z_{0.05} = 1.645$): $z_{\\text{calc}} = 2.00 &gt; 1.645$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> Có nhạy với $\\alpha$: bác bỏ ở $\\alpha=0.05$ nhưng không bác bỏ ở $\\alpha=0.01$. <strong>(c)</strong> $p\\text{-value} = 0.0228$.</p>",
       "finalAnswerLatex": "z=2.00,\\; p=0.0228 \\implies \\text{Reject } H_0\\text{ at }\\alpha=0.05",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z distribution diagram\"><path d=\"M 306.48 152.00 L 306.48 124.09 L 308.51 125.83 L 310.54 127.49 L 312.57 129.09 L 314.61 130.61 L 316.64 132.06 L 318.67 133.44 L 320.70 134.76 L 322.73 136.00 L 324.76 137.17 L 326.80 138.28 L 328.83 139.33 L 330.86 140.31 L 332.89 141.23 L 334.92 142.10 L 336.95 142.91 L 338.99 143.66 L 341.02 144.37 L 343.05 145.02 L 345.08 145.63 L 347.11 146.19 L 349.14 146.72 L 351.18 147.20 L 353.21 147.64 L 355.24 148.05 L 357.27 148.43 L 359.30 148.77 L 361.33 149.09 L 363.37 149.38 L 365.40 149.64 L 367.43 149.88 L 369.46 150.10 L 371.49 150.30 L 373.52 150.48 L 375.56 150.64 L 377.59 150.79 L 379.62 150.92 L 381.65 151.04 L 383.68 151.15 L 385.71 151.25 L 387.75 151.34 L 389.78 151.41 L 391.81 151.48 L 393.84 151.54 L 395.87 151.60 L 397.90 151.65 L 399.94 151.69 L 401.97 151.73 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"306.48\" y1=\"124.09\" x2=\"306.48\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"306.48\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.645</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z</text><text x=\"355.24\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1.645 (z=2.00)</text></svg>"
     }
@@ -412,7 +412,7 @@
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{0.31 - 0.25}{\\sqrt{0.25(0.75)/100}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.25$ vs $H_1: \\pi > 0.25$ ($z_{0.05} = 1.645$): $z_{\\text{calc}} = 1.386 < 1.645$, $p\\text{-value} = 0.0829$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(b)</strong> Không quá sát ở $\\alpha=0.05$ (sẽ bác bỏ ở $\\alpha=0.10$). <strong>(c)</strong> Mẫu ngẫu nhiên và $n\\pi_0=25 \\ge 10$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.25$ vs $H_1: \\pi &gt; 0.25$ ($z_{0.05} = 1.645$): $z_{\\text{calc}} = 1.386 &lt; 1.645$, $p\\text{-value} = 0.0829$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(b)</strong> Không quá sát ở $\\alpha=0.05$ (sẽ bác bỏ ở $\\alpha=0.10$). <strong>(c)</strong> Mẫu ngẫu nhiên và $n\\pi_0=25 \\ge 10$.</p>",
       "finalAnswerLatex": "z=1.386,\\; p=0.0829 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": null
     }
@@ -425,14 +425,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>A quality control standard requires that no more than 5 percent of bags of Halloween candy be underweight. A random sample of 200 bags showed that 16 were underweight. (a) At α = .025, is the standard being violated? Use a right-tailed test and show your work. (b) Find the p-value.</p>",
+    "questionHtml": "<p>A quality control standard requires that no more than 5 percent of bags of Halloween candy be underweight. A random sample of 200 bags showed that 16 were underweight. (a) At $\\alpha = .025$, is the standard being violated? Use a right-tailed test and show your work. (b) Find the p-value.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{0.08 - 0.05}{\\sqrt{0.05(0.95)/200}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.05$ vs $H_1: \\pi > 0.05$ ($z_{0.025} = 1.960$): $z_{\\text{calc}} = 1.947 < 1.960$ → <strong>Không bác bỏ $H_0$</strong> (quyết định rất sát biên!). <strong>(b)</strong> $p\\text{-value} = 0.0258$ (chỉ nhỉnh hơn $0.025$ một chút).</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.05$ vs $H_1: \\pi &gt; 0.05$ ($z_{0.025} = 1.960$): $z_{\\text{calc}} = 1.947 &lt; 1.960$ → <strong>Không bác bỏ $H_0$</strong> (quyết định rất sát biên!). <strong>(b)</strong> $p\\text{-value} = 0.0258$ (chỉ nhỉnh hơn $0.025$ một chút).</p>",
       "finalAnswerLatex": "z=1.947,\\; p=0.0258 > 0.025 \\implies \\text{Fail to reject (close)}",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z distribution diagram\"><path d=\"M 323.04 152.00 L 323.04 136.18 L 324.73 137.15 L 326.41 138.08 L 328.10 138.96 L 329.79 139.80 L 331.47 140.60 L 333.16 141.35 L 334.85 142.07 L 336.53 142.74 L 338.22 143.38 L 339.91 143.99 L 341.59 144.56 L 343.28 145.09 L 344.97 145.60 L 346.65 146.07 L 348.34 146.51 L 350.03 146.93 L 351.71 147.32 L 353.40 147.68 L 355.09 148.02 L 356.77 148.34 L 358.46 148.63 L 360.15 148.91 L 361.83 149.16 L 363.52 149.40 L 365.21 149.62 L 366.89 149.82 L 368.58 150.01 L 370.27 150.18 L 371.95 150.34 L 373.64 150.49 L 375.33 150.63 L 377.01 150.75 L 378.70 150.87 L 380.39 150.97 L 382.07 151.07 L 383.76 151.16 L 385.45 151.24 L 387.13 151.31 L 388.82 151.38 L 390.51 151.44 L 392.19 151.49 L 393.88 151.55 L 395.57 151.59 L 397.25 151.63 L 398.94 151.67 L 400.63 151.70 L 402.31 151.74 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"323.04\" y1=\"136.18\" x2=\"323.04\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"323.04\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.96</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z</text><text x=\"363.52\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1.96 (z=1.95)</text></svg>"
     }
@@ -445,14 +445,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>Ages for the 2009 Boston Red Sox pitchers are shown below. (a) Assuming this is a random sample of major league pitchers, at the 5 percent level of significance does this sample show that the true mean age of all American League pitchers is over 30 years? State your hypotheses and decision rule and show all work. (b) If there is a difference, is it important? (c) Find the</p>\n<table><tr><td>p-value and interpret it. (Data are from http://boston.redsox.mlb.com.)</td><td>RedSox</td></tr></table>\n<p>Ages of Boston Red Sox Pitchers, May 2009</p>\n<table><tr><td>Bard</td><td>24</td><td>Lester</td><td>25</td><td>Okajima</td><td>34</td><td>Ramirez</td><td>28</td></tr><tr><td>Beckett</td><td>29</td><td>Masterson</td><td>24</td><td>Papelbon 29</td><td>Saito</td><td>39</td><td></td></tr><tr><td>Delcarmen 27</td><td>Matsuzaka 29</td><td>Penny</td><td>31</td><td>Wakefield 43</td><td></td><td></td><td></td></tr></table>",
+    "questionHtml": "<p>Ages for the 2009 Boston Red Sox pitchers are shown below. (a) Assuming this is a random sample of major league pitchers, at the 5 percent level of significance does this sample show that the true mean age of all American League pitchers is over 30 years? State your hypotheses and decision rule and show all work. (b) If there is a difference, is it important? (c) Find the $p$-value and interpret it. (Data are from http://boston.redsox.mlb.com.)</p><table><tr><th>Pitcher</th><th>Age</th><th>Pitcher</th><th>Age</th><th>Pitcher</th><th>Age</th><th>Pitcher</th><th>Age</th></tr><tr><td>Bard</td><td>24</td><td>Lester</td><td>25</td><td>Okajima</td><td>34</td><td>Ramirez</td><td>28</td></tr><tr><td>Beckett</td><td>29</td><td>Masterson</td><td>24</td><td>Papelbon</td><td>29</td><td>Saito</td><td>39</td></tr><tr><td>Delcarmen</td><td>27</td><td>Matsuzaka</td><td>29</td><td>Penny</td><td>31</td><td>Wakefield</td><td>43</td></tr></table>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{\\bar{x} - 30}{s/\\sqrt{12}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> Từ 12 cầu thủ Red Sox: $\\bar{x} = 30.167$, $s = 5.875$. $H_0: \\mu \\le 30$ vs $H_1: \\mu > 30$ ($df=11, t_{0.05,11} = 1.796$): $t_{\\text{calc}} = 0.098 < 1.796$ → <strong>Không bác bỏ $H_0$</strong>.</p><p><strong>(b)</strong> Chênh lệch trung bình mẫu chỉ $0.17$ năm, không có ý nghĩa thống kê lẫn thực tiễn. <strong>(c)</strong> $p\\text{-value} = 0.4617$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> Từ 12 cầu thủ Red Sox: $\\bar{x} = 30.167$, $s = 5.875$. $H_0: \\mu \\le 30$ vs $H_1: \\mu &gt; 30$ ($df=11, t_{0.05,11} = 1.796$): $t_{\\text{calc}} = 0.098 &lt; 1.796$ → <strong>Không bác bỏ $H_0$</strong>.</p><p><strong>(b)</strong> Chênh lệch trung bình mẫu chỉ $0.17$ năm, không có ý nghĩa thống kê lẫn thực tiễn. <strong>(c)</strong> $p\\text{-value} = 0.4617$.</p>",
       "finalAnswerLatex": "t=0.098,\\; p=0.4617 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=11) distribution diagram\"><path d=\"M 314.41 152.00 L 314.41 130.47 L 316.28 131.81 L 318.15 133.09 L 320.01 134.32 L 321.88 135.48 L 323.74 136.59 L 325.61 137.64 L 327.48 138.64 L 329.34 139.58 L 331.21 140.47 L 333.08 141.31 L 334.94 142.11 L 336.81 142.85 L 338.68 143.55 L 340.54 144.21 L 342.41 144.82 L 344.27 145.39 L 346.14 145.93 L 348.01 146.43 L 349.87 146.89 L 351.74 147.32 L 353.61 147.73 L 355.47 148.10 L 357.34 148.44 L 359.21 148.76 L 361.07 149.05 L 362.94 149.32 L 364.81 149.57 L 366.67 149.80 L 368.54 150.01 L 370.40 150.20 L 372.27 150.37 L 374.14 150.53 L 376.00 150.68 L 377.87 150.81 L 379.74 150.93 L 381.60 151.04 L 383.47 151.14 L 385.34 151.23 L 387.20 151.31 L 389.07 151.39 L 390.94 151.45 L 392.80 151.51 L 394.67 151.57 L 396.53 151.62 L 398.40 151.66 L 400.27 151.70 L 402.13 151.73 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"314.41\" y1=\"130.47\" x2=\"314.41\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"314.41\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.796</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=11)</text><text x=\"359.21\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1.80 (t=0.10)</text></svg>"
     }
@@ -465,14 +465,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>The EPA is concerned about the quality of drinking water served on airline flights. A sample of 112 flights found unacceptable bacterial contamination on 14 flights. (a) At α = .05, does this sample show that more than 10 percent of all flights have contaminated water? (b) Find the p-value.</p>",
+    "questionHtml": "<p>The EPA is concerned about the quality of drinking water served on airline flights. A sample of 112 flights found unacceptable bacterial contamination on 14 flights. (a) At $\\alpha = .05$, does this sample show that more than 10 percent of all flights have contaminated water? (b) Find the p-value.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{14/112 - 0.10}{\\sqrt{0.10(0.90)/112}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.10$ vs $H_1: \\pi > 0.10$ ($z_{0.05} = 1.645$): $z_{\\text{calc}} = 0.8819 < 1.645$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.1889$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.10$ vs $H_1: \\pi &gt; 0.10$ ($z_{0.05} = 1.645$): $z_{\\text{calc}} = 0.8819 &lt; 1.645$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.1889$.</p>",
       "finalAnswerLatex": "z=0.8819,\\; p=0.1889 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": null
     }
@@ -485,14 +485,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>A web-based company has a goal of processing 95 percent of its orders on the same day they are received. If 485 out of the next 500 orders are processed on the same day, would this prove that they are exceeding their goal, using α = .025?</p>",
+    "questionHtml": "<p>A web-based company has a goal of processing 95 percent of its orders on the same day they are received. If 485 out of the next 500 orders are processed on the same day, would this prove that they are exceeding their goal, using $\\alpha = .025$?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{485/500 - 0.95}{\\sqrt{0.95(0.05)/500}}"
       ],
-      "stepsHtml": "<p>$H_0: \\pi \\le 0.95$ vs $H_1: \\pi > 0.95$ ($z_{0.025} = 1.960$): $p = 0.97$, $z_{\\text{calc}} = 2.052 > 1.960$, $p\\text{-value} = 0.0201 < 0.025$ → <strong>Bác bỏ $H_0$</strong> (chứng minh vượt mục tiêu 95%).</p>",
+      "stepsHtml": "<p>$H_0: \\pi \\le 0.95$ vs $H_1: \\pi &gt; 0.95$ ($z_{0.025} = 1.960$): $p = 0.97$, $z_{\\text{calc}} = 2.052 &gt; 1.960$, $p\\text{-value} = 0.0201 &lt; 0.025$ → <strong>Bác bỏ $H_0$</strong> (chứng minh vượt mục tiêu 95%).</p>",
       "finalAnswerLatex": "z=2.052,\\; p=0.0201 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -505,14 +505,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>In a major football conference, a sample showed that only 267 out of 584 freshmen players graduated within 6 years. (a) At α = .05, does this sample contradict the claim that at least half graduate within 6 years? State your hypotheses and decision rule. (b) Calculate the p-value and interpret it. (c) Do you think the difference is important, as opposed to significant?</p>",
+    "questionHtml": "<p>In a major football conference, a sample showed that only 267 out of 584 freshmen players graduated within 6 years. (a) At $\\alpha = .05$, does this sample contradict the claim that at least half graduate within 6 years? State your hypotheses and decision rule. (b) Calculate the p-value and interpret it. (c) Do you think the difference is important, as opposed to significant?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{267/584 - 0.50}{\\sqrt{0.50(0.50)/584}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\ge 0.50$ vs $H_1: \\pi < 0.50$ ($z_{0.05} = -1.645$): $p = 0.4572$, $z_{\\text{calc}} = -2.069 < -1.645$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.0193$. <strong>(c)</strong> Quan trọng cả về thực tiễn đối với sinh viên và trường đại học (tỷ lệ tốt nghiệp giảm ~4.3% dưới mức 50%).</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\ge 0.50$ vs $H_1: \\pi &lt; 0.50$ ($z_{0.05} = -1.645$): $p = 0.4572$, $z_{\\text{calc}} = -2.069 &lt; -1.645$ → <strong>Bác bỏ $H_0$</strong>. <strong>(b)</strong> $p\\text{-value} = 0.0193$. <strong>(c)</strong> Quan trọng cả về thực tiễn đối với sinh viên và trường đại học (tỷ lệ tốt nghiệp giảm ~4.3% dưới mức 50%).</p>",
       "finalAnswerLatex": "z=-2.069,\\; p=0.0193 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -532,7 +532,7 @@
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{275.66 - 250}{78.11/\\sqrt{25}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\le 250$ vs $H_1: \\mu > 250$ ($df=24, t_{0.05,24} = 1.711$): $t_{\\text{calc}} = 1.643 < 1.711$, $p\\text{-value} = 0.0568$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(b)</strong> <strong>Rất sát biên (close decision)</strong> vì $t = 1.643$ sát $1.711$ ($p = 0.0568$).</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\le 250$ vs $H_1: \\mu &gt; 250$ ($df=24, t_{0.05,24} = 1.711$): $t_{\\text{calc}} = 1.643 &lt; 1.711$, $p\\text{-value} = 0.0568$ → <strong>Không bác bỏ $H_0$</strong>. <strong>(b)</strong> <strong>Rất sát biên (close decision)</strong> vì $t = 1.643$ sát $1.711$ ($p = 0.0568$).</p>",
       "finalAnswerLatex": "t=1.643,\\; p=0.0568 \\implies \\text{Fail to reject (close)}",
       "diagramSvg": null
     }
@@ -545,14 +545,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>The average service time at a Noodles & Company restaurant was 3.5 minutes in the previous year. Noodles implemented some time-saving measures and would like to know if they have been effective. They sample 20 service times and find the sample average is 3.2 minutes with a sample standard deviation of .4 minute. Using α = .05, were the measures effective?</p>",
+    "questionHtml": "<p>The average service time at a Noodles & Company restaurant was 3.5 minutes in the previous year. Noodles implemented some time-saving measures and would like to know if they have been effective. They sample 20 service times and find the sample average is 3.2 minutes with a sample standard deviation of .4 minute. Using $\\alpha = .05$, were the measures effective?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{3.2 - 3.5}{0.4/\\sqrt{20}}"
       ],
-      "stepsHtml": "<p>$H_0: \\mu \\ge 3.5$ vs $H_1: \\mu < 3.5$ ($df=19, t_{0.05,19} = -1.729$): $t_{\\text{calc}} = -3.354$, $p\\text{-value} = 0.0017 < 0.05$ → <strong>Bác bỏ $H_0$</strong> (biện pháp rút ngắn thời gian có hiệu quả).</p>",
+      "stepsHtml": "<p>$H_0: \\mu \\ge 3.5$ vs $H_1: \\mu &lt; 3.5$ ($df=19, t_{0.05,19} = -1.729$): $t_{\\text{calc}} = -3.354$, $p\\text{-value} = 0.0017 &lt; 0.05$ → <strong>Bác bỏ $H_0$</strong> (biện pháp rút ngắn thời gian có hiệu quả).</p>",
       "finalAnswerLatex": "t=-3.354,\\; p=0.0017 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -565,14 +565,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>A digital camcorder repair service has set a goal not to exceed an average of 5 working days from the time the unit is brought in to the time repairs are completed. A random sample of 12 repair records showed the following repair times (in days): 9, 2, 5, 1, 5, 4, 7, 5, 11, 3, 7, 2. At α = .05,</p>\n<table><tr><td>is the goal being met?</td><td>Repair</td></tr></table>",
+    "questionHtml": "<p>A digital camcorder repair service has set a goal not to exceed an average of 5 working days from the time the unit is brought in to the time repairs are completed. A random sample of 12 repair records showed the following repair times (in days): 9, 2, 5, 1, 5, 4, 7, 5, 11, 3, 7, 2. At $\\alpha = 0.05$, is the goal being met?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{\\bar{x} - 5}{s/\\sqrt{12}}"
       ],
-      "stepsHtml": "<p>Từ 12 phiếu sửa: $\\bar{x} = 5.083$ ngày, $s = 2.999$ ngày. $H_0: \\mu \\le 5$ vs $H_1: \\mu > 5$ ($df=11, t_{0.05,11} = 1.796$): $t_{\\text{calc}} = 0.096 < 1.796$, $p\\text{-value} = 0.4625$ → <strong>Không bác bỏ $H_0$</strong> (chưa có bằng chứng vi phạm mục tiêu 5 ngày).</p>",
+      "stepsHtml": "<p>Từ 12 phiếu sửa: $\\bar{x} = 5.083$ ngày, $s = 2.999$ ngày. $H_0: \\mu \\le 5$ vs $H_1: \\mu &gt; 5$ ($df=11, t_{0.05,11} = 1.796$): $t_{\\text{calc}} = 0.096 &lt; 1.796$, $p\\text{-value} = 0.4625$ → <strong>Không bác bỏ $H_0$</strong> (chưa có bằng chứng vi phạm mục tiêu 5 ngày).</p>",
       "finalAnswerLatex": "t=0.096,\\; p=0.4625 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=11) distribution diagram\"><path d=\"M 314.41 152.00 L 314.41 130.47 L 316.28 131.81 L 318.15 133.09 L 320.01 134.32 L 321.88 135.48 L 323.74 136.59 L 325.61 137.64 L 327.48 138.64 L 329.34 139.58 L 331.21 140.47 L 333.08 141.31 L 334.94 142.11 L 336.81 142.85 L 338.68 143.55 L 340.54 144.21 L 342.41 144.82 L 344.27 145.39 L 346.14 145.93 L 348.01 146.43 L 349.87 146.89 L 351.74 147.32 L 353.61 147.73 L 355.47 148.10 L 357.34 148.44 L 359.21 148.76 L 361.07 149.05 L 362.94 149.32 L 364.81 149.57 L 366.67 149.80 L 368.54 150.01 L 370.40 150.20 L 372.27 150.37 L 374.14 150.53 L 376.00 150.68 L 377.87 150.81 L 379.74 150.93 L 381.60 151.04 L 383.47 151.14 L 385.34 151.23 L 387.20 151.31 L 389.07 151.39 L 390.94 151.45 L 392.80 151.51 L 394.67 151.57 L 396.53 151.62 L 398.40 151.66 L 400.27 151.70 L 402.13 151.73 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"314.41\" y1=\"130.47\" x2=\"314.41\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"314.41\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.796</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=11)</text><text x=\"359.21\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1.80 (t=0.09)</text></svg>"
     }
@@ -585,14 +585,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>A recent study by the Government Accountability Office found that consumers got correct answers about Medicare only 67 percent of the time when they called 1-800-MEDICARE. (a) At α = .05, would a subsequent audit of 50 randomly chosen calls with 40 correct answers suffice to show that the percentage had risen? What is the p-value? (b) Is the normality criterion for the sample proportion met?</p>",
+    "questionHtml": "<p>A recent study by the Government Accountability Office found that consumers got correct answers about Medicare only 67 percent of the time when they called 1-800-MEDICARE. (a) At $\\alpha = .05$, would a subsequent audit of 50 randomly chosen calls with 40 correct answers suffice to show that the percentage had risen? What is the p-value? (b) Is the normality criterion for the sample proportion met?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{0.80 - 0.67}{\\sqrt{0.67(0.33)/50}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.67$ vs $H_1: \\pi > 0.67$: $z_{\\text{calc}} = 1.955 > 1.645$, $p\\text{-value} = 0.0253 < 0.05$ → <strong>Bác bỏ $H_0$</strong> (tỷ lệ trả lời đúng đã tăng). <strong>(b)</strong> Đạt chuẩn vì $n\\pi_0 = 33.5 \\ge 10$ và $n(1-\\pi_0) = 16.5 \\ge 10$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\pi \\le 0.67$ vs $H_1: \\pi &gt; 0.67$: $z_{\\text{calc}} = 1.955 &gt; 1.645$, $p\\text{-value} = 0.0253 &lt; 0.05$ → <strong>Bác bỏ $H_0$</strong> (tỷ lệ trả lời đúng đã tăng). <strong>(b)</strong> Đạt chuẩn vì $n\\pi_0 = 33.5 \\ge 10$ và $n(1-\\pi_0) = 16.5 \\ge 10$.</p>",
       "finalAnswerLatex": "z=1.95,\\; p=0.0253 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -605,14 +605,14 @@
     "sectionTopic": "Tests of Means and Proportions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>Beer shelf life is a problem for brewers and distributors because when beer is stored at room temperature, its flavor deteriorates. When the average furfuryl ether content reaches 6 µg per liter, a typical consumer begins to taste an unpleasant chemical flavor. (a) At α = .05, would the following sample of 12 randomly chosen bottles stored for a month convince you that the mean furfuryl</p>\n<table><tr><td>ether content exceeds the taste threshhold? (b) What is the p-value?</td><td>BeerTaste</td></tr></table>\n<p>6.53, 5.68, 8.10, 7.50, 6.32, 8.75, 5.98, 7.50, 5.01, 5.95, 6.40, 7.02</p>",
+    "questionHtml": "<p>Beer shelf life is a problem for brewers and distributors because when beer is stored at room temperature, its flavor deteriorates. When the average furfuryl ether content reaches $6\\;\\mu\\text{g}$ per liter, a typical consumer begins to taste an unpleasant chemical flavor. (a) At $\\alpha = 0.05$, would the following sample of 12 randomly chosen bottles stored for a month convince you that the mean furfuryl ether content exceeds the taste threshold? (b) What is the $p$-value?</p><table><tr><td>6.53</td><td>5.68</td><td>8.10</td><td>7.50</td><td>6.32</td><td>8.75</td></tr><tr><td>5.98</td><td>7.50</td><td>5.01</td><td>5.95</td><td>6.40</td><td>7.02</td></tr></table>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{\\bar{x} - 6}{s/\\sqrt{12}}"
       ],
-      "stepsHtml": "<p>Từ 12 chai bia: $\\bar{x} = 6.728$, $s = 1.078$. <strong>(a)</strong> $H_0: \\mu \\le 6$ vs $H_1: \\mu > 6$ ($df=11, t_{0.05,11} = 1.796$): $t_{\\text{calc}} = 2.341 > 1.796$ → <strong>Bác bỏ $H_0$</strong> (vượt ngưỡng vị giác 6 $\\mu$g/L). <strong>(b)</strong> $p\\text{-value} = 0.0195$.</p>",
+      "stepsHtml": "<p>Từ 12 chai bia: $\\bar{x} = 6.728$, $s = 1.078$. <strong>(a)</strong> $H_0: \\mu \\le 6$ vs $H_1: \\mu &gt; 6$ ($df=11, t_{0.05,11} = 1.796$): $t_{\\text{calc}} = 2.341 &gt; 1.796$ → <strong>Bác bỏ $H_0$</strong> (vượt ngưỡng vị giác 6 $\\mu$g/L). <strong>(b)</strong> $p\\text{-value} = 0.0195$.</p>",
       "finalAnswerLatex": "t=2.341,\\; p=0.0195 \\implies \\text{Reject } H_0",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"t(df=11) distribution diagram\"><path d=\"M 314.41 152.00 L 314.41 130.47 L 316.28 131.81 L 318.15 133.09 L 320.01 134.32 L 321.88 135.48 L 323.74 136.59 L 325.61 137.64 L 327.48 138.64 L 329.34 139.58 L 331.21 140.47 L 333.08 141.31 L 334.94 142.11 L 336.81 142.85 L 338.68 143.55 L 340.54 144.21 L 342.41 144.82 L 344.27 145.39 L 346.14 145.93 L 348.01 146.43 L 349.87 146.89 L 351.74 147.32 L 353.61 147.73 L 355.47 148.10 L 357.34 148.44 L 359.21 148.76 L 361.07 149.05 L 362.94 149.32 L 364.81 149.57 L 366.67 149.80 L 368.54 150.01 L 370.40 150.20 L 372.27 150.37 L 374.14 150.53 L 376.00 150.68 L 377.87 150.81 L 379.74 150.93 L 381.60 151.04 L 383.47 151.14 L 385.34 151.23 L 387.20 151.31 L 389.07 151.39 L 390.94 151.45 L 392.80 151.51 L 394.67 151.57 L 396.53 151.62 L 398.40 151.66 L 400.27 151.70 L 402.13 151.73 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"314.41\" y1=\"130.47\" x2=\"314.41\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"314.41\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.796</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">t(df=11)</text><text x=\"359.21\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1.80 (t=2.34)</text></svg>"
     }
@@ -670,7 +670,7 @@
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{871 - 880}{15.6/\\sqrt{9}} = -1.731"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 880$ vs $H_1: \\mu < 880$. <strong>(b)</strong> $df=8, t_{0.05,8} = -1.860$. <strong>(c)</strong> $t_{\\text{calc}} = -1.731 > -1.860$ ($p = 0.0609$) → <strong>Không bác bỏ $H_0$</strong>.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $H_0: \\mu \\ge 880$ vs $H_1: \\mu &lt; 880$. <strong>(b)</strong> $df=8, t_{0.05,8} = -1.860$. <strong>(c)</strong> $t_{\\text{calc}} = -1.731 &gt; -1.860$ ($p = 0.0609$) → <strong>Không bác bỏ $H_0$</strong>.</p>",
       "finalAnswerLatex": "t=-1.731 > -1.86 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": null
     }
@@ -690,7 +690,7 @@
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{106 - 100}{7.2/\\sqrt{8}}"
       ],
-      "stepsHtml": "<p>$H_0: \\mu \\le 100$ vs $H_1: \\mu > 100$ ($df=7, t_{0.05,7} = 1.895$): $t_{\\text{calc}} = 2.357 > 1.895$ ($p = 0.0253$) → <strong>Bác bỏ $H_0$</strong> (động cơ ồn hơn 100 dB).</p>",
+      "stepsHtml": "<p>$H_0: \\mu \\le 100$ vs $H_1: \\mu &gt; 100$ ($df=7, t_{0.05,7} = 1.895$): $t_{\\text{calc}} = 2.357 &gt; 1.895$ ($p = 0.0253$) → <strong>Bác bỏ $H_0$</strong> (động cơ ồn hơn 100 dB).</p>",
       "finalAnswerLatex": "t=2.357,\\; p=0.0253 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -703,14 +703,14 @@
     "sectionTopic": "Proportions: Small Samples",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>An automaker states that its cars equipped with electronic fuel injection and computerized engine controls will start on the first try (hot or cold) 99 percent of the time. A survey of 100 new car owners revealed that 3 had not started on the first try during a recent cold snap. (a) At α = .025, does this demonstrate that the automaker’s claim is incorrect? (b) Calculate the p-value and interpret it. Hint: Use MINITAB, or use Excel to calculate the cumulative</p>\n<table><tr><td>binomial probability P(X ≥ 3</td><td>n = 100, π = .01) = 1 - P(X ≤ 2</td><td>n = 100, π = .01).</td></tr></table>",
+    "questionHtml": "<p>An automaker states that its cars equipped with electronic fuel injection and computerized engine controls will start on the first try (hot or cold) 99 percent of the time. A survey of 100 new car owners revealed that 3 had not started on the first try during a recent cold snap. (a) At $\\alpha = 0.025$, does this demonstrate that the automaker’s claim is incorrect? (b) Calculate the $p$-value and interpret it. Hint: Use MINITAB, or use Excel to calculate the cumulative binomial probability $P(X \\ge 3 \\mid n = 100,\\; \\pi = 0.01) = 1 - P(X \\le 2 \\mid n = 100,\\; \\pi = 0.01)$.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "p\\text{-value} = P(X \\ge 3 \\mid n=100, \\pi=0.01) = 1 - P(X \\le 2)"
       ],
-      "stepsHtml": "<p>Vì $n\\pi_0 = 100(0.01) = 1 < 10$, phải dùng <strong>kiểm định nhị thức chính xác</strong>: $H_0: \\pi \\le 0.01$ vs $H_1: \\pi > 0.01$. <strong>(b)</strong> $p\\text{-value} = 0.0794 > 0.025$ → <strong>(a) Không bác bỏ $H_0$</strong>.</p>",
+      "stepsHtml": "<p>Vì $n\\pi_0 = 100(0.01) = 1 &lt; 10$, phải dùng <strong>kiểm định nhị thức chính xác</strong>: $H_0: \\pi \\le 0.01$ vs $H_1: \\pi &gt; 0.01$. <strong>(b)</strong> $p\\text{-value} = 0.0794 &gt; 0.025$ → <strong>(a) Không bác bỏ $H_0$</strong>.</p>",
       "finalAnswerLatex": "p\\text{-value} = 0.0794 > 0.025 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Binom distribution diagram\"><path d=\"M 323.04 152.00 L 323.04 136.18 L 324.73 137.15 L 326.41 138.08 L 328.10 138.96 L 329.79 139.80 L 331.47 140.60 L 333.16 141.35 L 334.85 142.07 L 336.53 142.74 L 338.22 143.38 L 339.91 143.99 L 341.59 144.56 L 343.28 145.09 L 344.97 145.60 L 346.65 146.07 L 348.34 146.51 L 350.03 146.93 L 351.71 147.32 L 353.40 147.68 L 355.09 148.02 L 356.77 148.34 L 358.46 148.63 L 360.15 148.91 L 361.83 149.16 L 363.52 149.40 L 365.21 149.62 L 366.89 149.82 L 368.58 150.01 L 370.27 150.18 L 371.95 150.34 L 373.64 150.49 L 375.33 150.63 L 377.01 150.75 L 378.70 150.87 L 380.39 150.97 L 382.07 151.07 L 383.76 151.16 L 385.45 151.24 L 387.13 151.31 L 388.82 151.38 L 390.51 151.44 L 392.19 151.49 L 393.88 151.55 L 395.57 151.59 L 397.25 151.63 L 398.94 151.67 L 400.63 151.70 L 402.31 151.74 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">1</text><line x1=\"323.04\" y1=\"136.18\" x2=\"323.04\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"323.04\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.96</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Binom</text><text x=\"363.52\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">X ≥ 3 (p=0.079)</text></svg>"
     }
@@ -723,14 +723,14 @@
     "sectionTopic": "Proportions: Small Samples",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>A quality standard says that no more than 2 percent of the eggs sold in a store may be cracked (not broken, just cracked). In 3 cartons (12 eggs each carton), 2 eggs are cracked. (a) At the .10 level of significance, does this prove that the standard is exceeded? (b) Calculate a p-value for</p>\n<table><tr><td>the observed sample result. Hint: Use Excel to calculate the binomial probability P(X ≥ 2</td><td>n = 36,</td></tr><tr><td>π = .02) = 1 - P(X ≤ 1</td><td>n = 36, π = .02).</td></tr></table>",
+    "questionHtml": "<p>A quality standard says that no more than 2 percent of the eggs sold in a store may be cracked (not broken, just cracked). In 3 cartons (12 eggs each carton), 2 eggs are cracked. (a) At the $0.10$ level of significance, does this prove that the standard is exceeded? (b) Calculate a $p$-value for the observed sample result. Hint: Use Excel to calculate the binomial probability $P(X \\ge 2 \\mid n = 36,\\; \\pi = 0.02) = 1 - P(X \\le 1 \\mid n = 36,\\; \\pi = 0.02)$.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "p\\text{-value} = P(X \\ge 2 \\mid n=36, \\pi=0.02)"
       ],
-      "stepsHtml": "<p>$n=36, \\pi_0=0.02$ ($n\\pi_0 = 0.72 < 10$): dùng nhị thức chính xác. $p\\text{-value} = 1 - P(X \\le 1) = 0.1618 > 0.10$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
+      "stepsHtml": "<p>$n=36, \\pi_0=0.02$ ($n\\pi_0 = 0.72 &lt; 10$): dùng nhị thức chính xác. $p\\text{-value} = 1 - P(X \\le 1) = 0.1618 &gt; 0.10$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
       "finalAnswerLatex": "p\\text{-value} = 0.1618 > 0.10 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": null
     }
@@ -743,14 +743,14 @@
     "sectionTopic": "Proportions: Small Samples",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>An experimental medication is administered to 16 people who suffer from migraines. After an hour, 10 say they feel better. Is the medication effective (i.e., is the percent who feel better greater than 50 percent)? Use α = .10, explain fully, and show all steps.</p>",
+    "questionHtml": "<p>An experimental medication is administered to 16 people who suffer from migraines. After an hour, 10 say they feel better. Is the medication effective (i.e., is the percent who feel better greater than 50 percent)? Use $\\alpha = .10$, explain fully, and show all steps.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "p\\text{-value} = P(X \\ge 10 \\mid n=16, \\pi=0.50)"
       ],
-      "stepsHtml": "<p>$H_0: \\pi \\le 0.50$ vs $H_1: \\pi > 0.50$ ($n\\pi_0 = 8 < 10$). Dùng nhị thức chính xác: $p\\text{-value} = 0.2272 > 0.10$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
+      "stepsHtml": "<p>$H_0: \\pi \\le 0.50$ vs $H_1: \\pi &gt; 0.50$ ($n\\pi_0 = 8 &lt; 10$). Dùng nhị thức chính xác: $p\\text{-value} = 0.2272 &gt; 0.10$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
       "finalAnswerLatex": "p\\text{-value} = 0.2272 > 0.10 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": null
     }
@@ -763,14 +763,14 @@
     "sectionTopic": "Proportions: Small Samples",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>The historical on-time percentage for Amtrak’s Sunset Limited is 10 percent. In July, the train was on time 0 times in 31 runs. At the .10 level of significance, has the on-time percentage fallen? Explain clearly. Hint: Use Excel to calculate the cumulative binomial probability</p>\n<table><tr><td>P(X ≤ 0</td><td>n = 31, π = .10).</td></tr></table>",
+    "questionHtml": "<p>The historical on-time percentage for Amtrak’s Sunset Limited is 10 percent. In July, the train was on time 0 times in 31 runs. At the $0.10$ level of significance, has the on-time percentage fallen? Explain clearly. Hint: Use Excel to calculate the cumulative binomial probability $P(X \\le 0 \\mid n = 31,\\; \\pi = 0.10)$.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "p\\text{-value} = P(X = 0 \\mid n=31, \\pi=0.10) = (0.90)^{31}"
       ],
-      "stepsHtml": "<p>$H_0: \\pi \\ge 0.10$ vs $H_1: \\pi < 0.10$ ($n\\pi_0 = 3.1 < 10$): $p\\text{-value} = 0.90^{31} = 0.0382 < 0.10$ → <strong>Bác bỏ $H_0$</strong> (tỷ lệ đúng giờ đã sụt giảm).</p>",
+      "stepsHtml": "<p>$H_0: \\pi \\ge 0.10$ vs $H_1: \\pi &lt; 0.10$ ($n\\pi_0 = 3.1 &lt; 10$): $p\\text{-value} = 0.90^{31} = 0.0382 &lt; 0.10$ → <strong>Bác bỏ $H_0$</strong> (tỷ lệ đúng giờ đã sụt giảm).</p>",
       "finalAnswerLatex": "p\\text{-value} = 0.0382 < 0.10 \\implies \\text{Reject } H_0",
       "diagramSvg": null
     }
@@ -790,7 +790,7 @@
       "formulasLatex": [
         "\\text{95\\% upper bound for } x=0: \\; 1 - 0.05^{1/238}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> Khoảng tin cậy nhị thức 95% (một phía trên): $(0,\\; 0.0125)$ (khoảng $0\\%$ đến $1.25\\%$). <strong>(b)</strong> Bắt buộc dùng nhị thức vì $np = 0 < 10$. <strong>(c)</strong> Vì cận trên $0.0125 < 0.05$, <strong>đạt mục tiêu</strong> dưới 5%.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> Khoảng tin cậy nhị thức 95% (một phía trên): $(0,\\; 0.0125)$ (khoảng $0\\%$ đến $1.25\\%$). <strong>(b)</strong> Bắt buộc dùng nhị thức vì $np = 0 &lt; 10$. <strong>(c)</strong> Vì cận trên $0.0125 &lt; 0.05$, <strong>đạt mục tiêu</strong> dưới 5%.</p>",
       "finalAnswerLatex": "\\text{(a) } (0, 0.0125);\\;\\text{(b) } np<10;\\;\\text{(c) Goal achieved}",
       "diagramSvg": null
     }
@@ -803,7 +803,7 @@
     "sectionTopic": "Power",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>A certain brand of flat white interior latex paint claims one-coat coverage of 400 square feet per gallon. The standard deviation is known to be 20. A sample of 16 gallons is tested. (a) At α = .05 in a left-tailed test, find the β risk and power assuming that the true mean is really 380 square feet per gallon. (b) Construct a left-tailed power curve, using increments of 5 square feet (400, 395, 390, 385, 380).</p>",
+    "questionHtml": "<p>A certain brand of flat white interior latex paint claims one-coat coverage of 400 square feet per gallon. The standard deviation is known to be 20. A sample of 16 gallons is tested. (a) At $\\alpha = .05$ in a left-tailed test, find the $\\beta$ risk and power assuming that the true mean is really 380 square feet per gallon. (b) Construct a left-tailed power curve, using increments of 5 square feet (400, 395, 390, 385, 380).</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
@@ -824,7 +824,7 @@
     "sectionTopic": "Power",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>A process is normally distributed with standard deviation 12. Samples of size 4 are taken. Suppose that you wish to test the hypothesis that µ = 500 at α = .05 in a left-tailed test. (a) What is the β risk if the true mean is 495? If the true mean is 490? If the true mean is 485? If the true mean is 480? (b) Calculate the power for each of the preceding values of µ and sketch a power curve. (c) Repeat the previous exercises using n = 16. Hint: Use MegaStat or a similar software tool to check your work.</p>",
+    "questionHtml": "<p>A process is normally distributed with standard deviation 12. Samples of size 4 are taken. Suppose that you wish to test the hypothesis that $\\mu = 500$ at $\\alpha = .05$ in a left-tailed test. (a) What is the $\\beta$ risk if the true mean is 495? If the true mean is 490? If the true mean is 485? If the true mean is 480? (b) Calculate the power for each of the preceding values of $\\mu$ and sketch a power curve. (c) Repeat the previous exercises using n = 16. Hint: Use MegaStat or a similar software tool to check your work.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
@@ -844,7 +844,7 @@
     "sectionTopic": "Tests of Variances",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>Is this sample of 25 exam scores inconsistent with the hypothesis that the true variance is 64 (i.e., σ = 8)? Use the 5 percent level of significance in a two-tailed test. Show all steps, including the</p>\n<table><tr><td>hypotheses and critical values from Appendix E.</td><td>Exams</td><td></td><td></td><td></td></tr><tr><td>80</td><td>79</td><td>69</td><td>71</td><td>74</td></tr><tr><td>73</td><td>77</td><td>75</td><td>65</td><td>52</td></tr><tr><td>81</td><td>84</td><td>84</td><td>79</td><td>70</td></tr><tr><td>78</td><td>62</td><td>77</td><td>68</td><td>77</td></tr><tr><td>88</td><td>70</td><td>75</td><td>85</td><td>84</td></tr></table>",
+    "questionHtml": "<p>Is this sample of 25 exam scores inconsistent with the hypothesis that the true variance is 64 (i.e., $\\sigma = 8$)? Use the 5 percent level of significance in a two-tailed test. Show all steps, including the hypotheses and critical values from Appendix E.</p><table><tr><td>80</td><td>79</td><td>69</td><td>71</td><td>74</td></tr><tr><td>73</td><td>77</td><td>75</td><td>65</td><td>52</td></tr><tr><td>81</td><td>84</td><td>84</td><td>79</td><td>70</td></tr><tr><td>78</td><td>62</td><td>77</td><td>68</td><td>77</td></tr><tr><td>88</td><td>70</td><td>75</td><td>85</td><td>84</td></tr></table>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
@@ -864,7 +864,7 @@
     "sectionTopic": "Tests of Variances",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>Hammermill Premium Inkjet 24 lb. paper has a specified brightness of 106. (a) At α = .005, does this sample of 24 randomly chosen test sheets from a day’s production run show that the mean brightness exceeds the specification? (b) Does the sample show that σ^2 < 0.0025? State</p>\n<table><tr><td>the hypotheses and critical value for the left-tailed test from Appendix E.</td><td>Brightness</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>106.98</td><td>107.02</td><td>106.99</td><td>106.98</td><td>107.06</td><td>107.05</td><td>107.03</td><td>107.04</td></tr><tr><td>107.01</td><td>107.00</td><td>107.02</td><td>107.04</td><td>107.00</td><td>106.98</td><td>106.91</td><td>106.93</td></tr><tr><td>107.01</td><td>106.98</td><td>106.97</td><td>106.99</td><td>106.94</td><td>106.98</td><td>107.03</td><td>106.98</td></tr></table>",
+    "questionHtml": "<p>Hammermill Premium Inkjet 24 lb. paper has a specified brightness of 106. (a) At $\\alpha = 0.005$, does this sample of 24 randomly chosen test sheets from a day’s production run show that the mean brightness exceeds the specification? (b) Does the sample show that $\\sigma^2 &lt; 0.0025$? State the hypotheses and critical value for the left-tailed test from Appendix E.</p><table><tr><td>106.98</td><td>107.02</td><td>106.99</td><td>106.98</td><td>107.06</td><td>107.05</td><td>107.03</td><td>107.04</td></tr><tr><td>107.01</td><td>107.00</td><td>107.02</td><td>107.04</td><td>107.00</td><td>106.98</td><td>106.91</td><td>106.93</td></tr><tr><td>107.01</td><td>106.98</td><td>106.97</td><td>106.99</td><td>106.94</td><td>106.98</td><td>107.03</td><td>106.98</td></tr></table>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
@@ -872,7 +872,7 @@
         "t_{\\text{calc}} = \\frac{\\bar{x} - 106}{s/\\sqrt{24}}",
         "\\chi^2_{\\text{calc}} = \\frac{23 s^2}{0.0025}"
       ],
-      "stepsHtml": "<p>Từ 24 tờ giấy: $\\bar{x} = 106.9967$, $s = 0.03726$ ($s^2 = 0.001388$).</p><p><strong>(a)</strong> $H_0: \\mu \\le 106$ vs $H_1: \\mu > 106$: $t_{\\text{calc}} = 131.04 \\gg t_{0.005,23} = 2.807$ → <strong>Bác bỏ $H_0$</strong>.</p><p><strong>(b)</strong> $H_0: \\sigma^2 \\ge 0.0025$ vs $H_1: \\sigma^2 < 0.0025$ ($df=23, \\alpha=0.005$): $\\chi^2_L = 9.26$, $\\chi^2_{\\text{calc}} = 12.77 > 9.26$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
+      "stepsHtml": "<p>Từ 24 tờ giấy: $\\bar{x} = 106.9967$, $s = 0.03726$ ($s^2 = 0.001388$).</p><p><strong>(a)</strong> $H_0: \\mu \\le 106$ vs $H_1: \\mu &gt; 106$: $t_{\\text{calc}} = 131.04 \\gg t_{0.005,23} = 2.807$ → <strong>Bác bỏ $H_0$</strong>.</p><p><strong>(b)</strong> $H_0: \\sigma^2 \\ge 0.0025$ vs $H_1: \\sigma^2 &lt; 0.0025$ ($df=23, \\alpha=0.005$): $\\chi^2_L = 9.26$, $\\chi^2_{\\text{calc}} = 12.77 &gt; 9.26$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
       "finalAnswerLatex": "\\text{(a) } t=131.04\\text{ (Reject)};\\quad \\text{(b) } \\chi^2=12.77 > 9.26\\text{ (Fail to reject)}",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"χ²(df=23) distribution diagram\"><path d=\"M 36.00 152.00 L 36.00 152.00 L 40.44 150.31 L 44.87 145.88 L 49.31 139.49 L 53.75 131.81 L 58.19 123.35 L 62.62 114.54 L 67.06 105.70 L 71.50 97.08 L 75.94 88.89 L 80.37 81.25 L 84.81 74.26 L 89.25 67.99 L 93.68 62.47 L 98.12 57.72 L 102.56 53.72 L 107.00 50.46 L 111.43 47.92 L 115.87 46.04 L 120.31 44.80 L 124.75 44.14 L 129.18 44.02 L 133.62 44.39 L 138.06 45.20 L 142.49 46.40 L 146.93 47.96 L 151.37 49.81 L 155.81 51.94 L 160.24 54.28 L 164.68 56.82 L 169.12 59.51 L 173.56 62.32 L 177.99 65.23 L 182.43 68.20 L 186.87 71.23 L 191.31 74.28 L 195.74 77.33 L 200.18 80.38 L 204.62 83.40 L 209.05 86.39 L 213.49 89.33 L 217.93 92.21 L 222.37 95.03 L 226.80 97.78 L 231.24 100.44 L 235.68 103.03 L 240.12 105.54 L 244.55 107.96 L 248.99 110.29 L 248.99 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 152.00 L 39.83 150.73 L 43.67 147.31 L 47.50 142.29 L 51.33 136.12 L 55.17 129.17 L 59.00 121.75 L 62.83 114.12 L 66.67 106.48 L 70.50 98.99 L 74.33 91.79 L 78.17 84.97 L 82.00 78.61 L 85.83 72.75 L 89.67 67.44 L 93.50 62.69 L 97.33 58.51 L 101.17 54.90 L 105.00 51.84 L 108.83 49.33 L 112.67 47.33 L 116.50 45.83 L 120.33 44.79 L 124.17 44.19 L 128.00 44.00 L 131.83 44.18 L 135.67 44.71 L 139.50 45.55 L 143.33 46.67 L 147.17 48.05 L 151.00 49.65 L 154.83 51.45 L 158.67 53.42 L 162.50 55.55 L 166.33 57.80 L 170.17 60.16 L 174.00 62.61 L 177.83 65.12 L 181.67 67.69 L 185.50 70.29 L 189.33 72.92 L 193.17 75.56 L 197.00 78.20 L 200.83 80.83 L 204.67 83.44 L 208.50 86.02 L 212.33 88.57 L 216.17 91.07 L 220.00 93.54 L 223.83 95.95 L 227.67 98.30 L 231.50 100.60 L 235.33 102.84 L 239.17 105.01 L 243.00 107.12 L 246.83 109.16 L 250.67 111.14 L 254.50 113.06 L 258.33 114.90 L 262.17 116.68 L 266.00 118.39 L 269.83 120.04 L 273.67 121.62 L 277.50 123.14 L 281.33 124.60 L 285.17 126.00 L 289.00 127.34 L 292.83 128.62 L 296.67 129.84 L 300.50 131.01 L 304.33 132.12 L 308.17 133.18 L 312.00 134.20 L 315.83 135.16 L 319.67 136.08 L 323.50 136.96 L 327.33 137.79 L 331.17 138.58 L 335.00 139.33 L 338.83 140.04 L 342.67 140.72 L 346.50 141.36 L 350.33 141.96 L 354.17 142.54 L 358.00 143.09 L 361.83 143.60 L 365.67 144.09 L 369.50 144.55 L 373.33 144.99 L 377.17 145.40 L 381.00 145.79 L 384.83 146.16 L 388.67 146.51 L 392.50 146.84 L 396.33 147.15 L 400.17 147.44 L 404.00 147.72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"128.00\" y1=\"44.00\" x2=\"128.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"128.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">23</text><line x1=\"248.99\" y1=\"110.29\" x2=\"248.99\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"248.99\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">9.26</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">χ²(df=23)</text><text x=\"142.49\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">9.26</text></svg>"
     }
@@ -882,7 +882,7 @@
     "chapter": 9,
     "source": "slide",
     "sourceLabel": "Slide L6 – Exercise (p-value Calculation)",
-    "sectionTopic": "One-Sample z-Tests & p-values (Slide L6)",
+    "sectionTopic": "One-Sample z-Tests & p-values",
     "isHard": false,
     "requiresExternalData": false,
     "questionHtml": "<p>Given a population with known $\\sigma = 20$, calculate the two-tailed $p$-value for testing $H_0: \\mu = 50$ based on $n = 64$ when: (a) $\\bar{x} = 52.5$; (b) $\\bar{x} = 55$; (c) $\\bar{x} = 57.5$.</p>",
@@ -902,7 +902,7 @@
     "chapter": 9,
     "source": "slide",
     "sourceLabel": "Slide L6 – z-Tests (VN Height & Smartphone Battery)",
-    "sectionTopic": "One-Sample z-Tests & p-values (Slide L6)",
+    "sectionTopic": "One-Sample z-Tests & p-values",
     "isHard": false,
     "requiresExternalData": false,
     "questionHtml": "<p>(a) It is claimed that mean height of Vietnamese adults is 170 cm ($\\sigma = 6$ cm). A sample of $n = 100$ yields $\\bar{x} = 168.5$ cm. Test at $\\alpha = 0.05$ and $\\alpha = 0.01$.</p><p>(b) A company claims average smartphone battery life is at least 10 hours ($\\sigma = 2$ h). A sample of $n = 64$ yields $\\bar{x} = 9.4$ h. Test at $\\alpha = 0.05$ and $\\alpha = 0.01$.</p>",
@@ -922,7 +922,7 @@
     "chapter": 9,
     "source": "slide",
     "sourceLabel": "Slide L6 – t-Tests (MWG Bills & Small-Sample Height)",
-    "sectionTopic": "One-Sample t-Tests & Proportion Tests (Slide L6)",
+    "sectionTopic": "One-Sample t-Tests & Proportion Tests",
     "isHard": false,
     "requiresExternalData": false,
     "questionHtml": "<p>(a) MWG’s CEO thinks monthly cell phone bills exceed <span class=\"currency\">$</span>50. A sample of $n = 25$ gives $\\bar{x} =$ <span class=\"currency\">$</span>53.5, $s =$ <span class=\"currency\">$</span>10. Test at $\\alpha = 0.10$.</p><p>(b) To test $H_0: \\mu = 170$ cm for Vietnamese adults, 5 heights are sampled: 171, 167, 175, 173, 168 cm. Test at $\\alpha = 0.05$.</p>",
@@ -932,7 +932,7 @@
       "formulasLatex": [
         "t_{\\text{calc}} = \\frac{\\bar{x} - \\mu_0}{s/\\sqrt{n}}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> Đuôi phải ($df=24, t_{0.10,24}=1.318$): $t = 1.750 > 1.318$ ($p=0.0464$) → <strong>Bác bỏ $H_0$</strong> (ủng hộ CEO).</p><p><strong>(b)</strong> $\\bar{x}=170.8, s=3.347$, $df=4$: $t = 0.535$, $p = 0.6213 > 0.05$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> Đuôi phải ($df=24, t_{0.10,24}=1.318$): $t = 1.750 &gt; 1.318$ ($p=0.0464$) → <strong>Bác bỏ $H_0$</strong> (ủng hộ CEO).</p><p><strong>(b)</strong> $\\bar{x}=170.8, s=3.347$, $df=4$: $t = 0.535$, $p = 0.6213 &gt; 0.05$ → <strong>Không bác bỏ $H_0$</strong>.</p>",
       "finalAnswerLatex": "\\text{(a) } t=1.75\\text{ (Reject)};\\;\\text{(b) } t=0.535, p=0.6213\\text{ (Fail to reject)}",
       "diagramSvg": null
     }
@@ -942,7 +942,7 @@
     "chapter": 9,
     "source": "slide",
     "sourceLabel": "Slide L6 – Proportion Test (ML Food Delivery)",
-    "sectionTopic": "One-Sample t-Tests & Proportion Tests (Slide L6)",
+    "sectionTopic": "One-Sample t-Tests & Proportion Tests",
     "isHard": false,
     "requiresExternalData": false,
     "questionHtml": "<p>A data scientist asserts that a food delivery app’s ML model predicts customer preferences correctly at least 72.5% of the time. A product manager questions this claim. In 2,000 simulated orders, the model makes 1,425 correct predictions. Conduct a hypothesis test at $\\alpha = 0.05$.</p>",
@@ -952,7 +952,7 @@
       "formulasLatex": [
         "z_{\\text{calc}} = \\frac{p - 0.725}{\\sqrt{0.725(0.275)/2000}}"
       ],
-      "stepsHtml": "<p>$H_0: \\pi \\ge 0.725$ vs $H_1: \\pi < 0.725$ (đuôi trái, $z_{0.05} = -1.645$). Với $p = 1425/2000 = 0.7125$: $z = -1.252 > -1.645$, $p\\text{-value} = 0.1053 > 0.05$ → <strong>Không bác bỏ $H_0$</strong> (chưa đủ bằng chứng bác bỏ khẳng định của data scientist).</p>",
+      "stepsHtml": "<p>$H_0: \\pi \\ge 0.725$ vs $H_1: \\pi &lt; 0.725$ (đuôi trái, $z_{0.05} = -1.645$). Với $p = 1425/2000 = 0.7125$: $z = -1.252 &gt; -1.645$, $p\\text{-value} = 0.1053 &gt; 0.05$ → <strong>Không bác bỏ $H_0$</strong> (chưa đủ bằng chứng bác bỏ khẳng định của data scientist).</p>",
       "finalAnswerLatex": "z=-1.252,\\; p=0.1053 \\implies \\text{Fail to reject } H_0",
       "diagramSvg": null
     }
@@ -962,7 +962,7 @@
     "chapter": 9,
     "source": "slide",
     "sourceLabel": "Slide L6 – χ² Test for σ² (Assembly Line)",
-    "sectionTopic": "Variance Tests & Power (Slide L6)",
+    "sectionTopic": "Variance Tests & Power",
     "isHard": true,
     "requiresExternalData": false,
     "questionHtml": "<p>Historical data show $\\sigma = 7$ seconds for attachment times in an automotive assembly line. Twenty observations are recorded:</p><table><tr><td>120</td><td>143</td><td>136</td><td>126</td><td>122</td><td>140</td><td>133</td><td>133</td><td>131</td><td>131</td></tr><tr><td>129</td><td>128</td><td>131</td><td>123</td><td>119</td><td>135</td><td>137</td><td>134</td><td>115</td><td>122</td></tr></table><p>At $\\alpha = 0.05$, does the variance in attachment times differ from the historical value?</p>",
@@ -982,10 +982,10 @@
     "chapter": 9,
     "source": "slide",
     "sourceLabel": "Slide L6 – Power for Mean (PVC Pipe)",
-    "sectionTopic": "Variance Tests & Power (Slide L6)",
+    "sectionTopic": "Variance Tests & Power",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>Underground PVC pipe specifications call for mean strength $\\mu_0 = 12,000$ psi ($\\sigma = 500$ psi, $n = 25$). Only weaker pipe is a problem ($H_0: \\mu \\ge 12,000$ vs $H_1: \\mu < 12,000$). At $\\alpha = 0.05$, if the true mean strength is $\\mu = 11,900$ psi, find $\\beta$ and the power of the test.</p>",
+    "questionHtml": "<p>Underground PVC pipe specifications call for mean strength $\\mu_0 = 12,000$ psi ($\\sigma = 500$ psi, $n = 25$). Only weaker pipe is a problem ($H_0: \\mu \\ge 12,000$ vs $H_1: \\mu &lt; 12,000$). At $\\alpha = 0.05$, if the true mean strength is $\\mu = 11,900$ psi, find $\\beta$ and the power of the test.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "slide_and_python",
@@ -1003,10 +1003,10 @@
     "chapter": 9,
     "source": "slide",
     "sourceLabel": "Slide L6 – Power for Proportion (Hospital Births)",
-    "sectionTopic": "Variance Tests & Power (Slide L6)",
+    "sectionTopic": "Variance Tests & Power",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>A sample of $n = 50$ births at a hospital is taken to test $H_0: \\pi \\le 0.50$ vs $H_1: \\pi > 0.50$ at $\\alpha = 0.10$. What is the $\\beta$ risk and power of the test if the true proportion is $\\pi = 0.60$?</p>",
+    "questionHtml": "<p>A sample of $n = 50$ births at a hospital is taken to test $H_0: \\pi \\le 0.50$ vs $H_1: \\pi &gt; 0.50$ at $\\alpha = 0.10$. What is the $\\beta$ risk and power of the test if the true proportion is $\\pi = 0.60$?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "slide_and_python",

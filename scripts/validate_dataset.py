@@ -28,6 +28,12 @@ GARBLED_DOANE_PATTERNS: list[tuple[re.Pattern[str], str]] = [
         re.compile(r"\bP\([^)\n]{1,25}\)\s+5\s+\.?\d"),
         "MathematicalPi garbled 'P(...) = ...' leaked as '5'",
     ),
+    (
+        re.compile(
+            r"\b(?:NoodlesOrderSize|Smoking2|DaveSteps|TimeOuts|BobQuiz|RedSox|BeerTaste|DisplayAds)\b"
+        ),
+        "Doane Excel datafile sidebar badge leaked into text",
+    ),
 ]
 
 WHITE_HEX_RE = re.compile(r"#fff(?:fff)?(?![0-9a-fA-F])", re.IGNORECASE)
@@ -147,24 +153,25 @@ def _check_html_math_and_currency(field_name: str, html: str) -> list[str]:
             )
             break
 
-        if HTML_TAG_RE.search(inner):
+        if HTML_TAG_RE.search(inner) or "CUR_USD" in inner or re.search(r"<[A-Za-z]", inner):
             errors.append(
-                f"{field_name}: raw currency '$' or broken math crossing HTML tags near '${inner}$' "
-                f"(wrap currency '$' in {CURRENCY_SPAN})"
+                f"{field_name}: HTML tag, currency span, or unescaped '<letter' inside '$' math span near '${inner}$'"
             )
             break
 
-        if not _has_balanced_parens(inner):
+        inner_dom = inner.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+
+        if not _has_balanced_parens(inner_dom):
             errors.append(
                 f"{field_name}: unbalanced parentheses inside '$' span near '${inner}$' "
                 f"(wrap raw currency '$' in {CURRENCY_SPAN})"
             )
             break
 
-        if RAW_CURRENCY_START_RE.match(inner) and (
-            (inner and inner[-1].isspace())
-            or PROSE_WORD_IN_CURRENCY_RE.search(inner)
-            or (not PURE_NUMERIC_MATH_RE.fullmatch(inner) and not MATH_OPERATOR_RE.search(inner))
+        if RAW_CURRENCY_START_RE.match(inner_dom) and (
+            (inner_dom and inner_dom[-1].isspace())
+            or PROSE_WORD_IN_CURRENCY_RE.search(inner_dom)
+            or (not PURE_NUMERIC_MATH_RE.fullmatch(inner_dom) and not MATH_OPERATOR_RE.search(inner_dom))
         ):
             errors.append(
                 f"{field_name}: raw currency '$' turning prose into broken math near '${inner}$' "

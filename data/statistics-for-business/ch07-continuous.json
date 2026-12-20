@@ -25,7 +25,7 @@
     "sectionTopic": "Continuous Probability Distributions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>Which of the following could be probability density functions for a continuous random variable? Explain. a. f(x) = .50 for 0 ≤ x ≤ 2 b. f(x) = 2 - x for 0 ≤ x ≤ 2 c. f(x) = .5x for 0 ≤ x ≤ 2</p>",
+    "questionHtml": "<p>Which of the following could be probability density functions for a continuous random variable? Explain.</p><p>(a) $f(x) = 0.50$ for $0 \\le x \\le 2$ &emsp; (b) $f(x) = 2 - x$ for $0 \\le x \\le 2$ &emsp; (c) $f(x) = 0.5x$ for $0 \\le x \\le 2$</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
@@ -228,7 +228,7 @@
       "formulasLatex": [
         "Z \\sim N(0, 1)"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(Z>0)=0.5000$. <strong>(b)</strong> $P(Z \\ge 1)=0.1587$. <strong>(c)</strong> $P(Z \\ge 2)=0.0228$. <strong>(d)</strong> $P(-2 \\le Z \\le 2)=0.9545$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(Z&gt;0)=0.5000$. <strong>(b)</strong> $P(Z \\ge 1)=0.1587$. <strong>(c)</strong> $P(Z \\ge 2)=0.0228$. <strong>(d)</strong> $P(-2 \\le Z \\le 2)=0.9545$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.5000;\\;\\text{(b) } 0.1587;\\;\\text{(c) } 0.0228;\\;\\text{(d) } 0.9545",
       "diagramSvg": null
     }
@@ -248,7 +248,7 @@
       "formulasLatex": [
         "Z = \\frac{X - 115}{20}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(Z > 0.75) = 0.2266$. <strong>(b)</strong> $P(Z < -0.75) = 0.2266$. <strong>(c)</strong> $P(Z < -1.20) = 0.1151$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(Z &gt; 0.75) = 0.2266$. <strong>(b)</strong> $P(Z &lt; -0.75) = 0.2266$. <strong>(c)</strong> $P(Z &lt; -1.20) = 0.1151$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.2266;\\;\\text{(b) } 0.2266;\\;\\text{(c) } 0.1151",
       "diagramSvg": null
     }
@@ -268,7 +268,7 @@
       "formulasLatex": [
         "Z = \\frac{X - 579}{14}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(X<579) = 0.5000$. <strong>(b)</strong> $z = 11/14 = 0.7857 \\implies P(X>590) = 0.2160$. <strong>(c)</strong> $z = 21/14 = 1.50 \\implies P(X<600) = 0.9332$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(X&lt;579) = 0.5000$. <strong>(b)</strong> $z = 11/14 = 0.7857 \\implies P(X&gt;590) = 0.2160$. <strong>(c)</strong> $z = 21/14 = 1.50 \\implies P(X&lt;600) = 0.9332$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.5000;\\;\\text{(b) } 0.2160;\\;\\text{(c) } 0.9332",
       "diagramSvg": null
     }
@@ -288,7 +288,7 @@
       "formulasLatex": [
         "Z = \\frac{X - 30}{2}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(28<X<32)=P(-1<Z<1)=0.6827$. <strong>(b)</strong> $P(X<28)=P(Z<-1)=0.1587$. <strong>(c)</strong> Ngưỡng thấp hơn 25%: $0.75 \\times 30 = 22.5$ psi ($z = -3.75$) → $P(X < 22.5) = 0.00009$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(28&lt;X&lt;32)=P(-1&lt;Z&lt;1)=0.6827$. <strong>(b)</strong> $P(X&lt;28)=P(Z&lt;-1)=0.1587$. <strong>(c)</strong> Ngưỡng thấp hơn 25%: $0.75 \\times 30 = 22.5$ psi ($z = -3.75$) → $P(X &lt; 22.5) = 0.00009$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.6827;\\;\\text{(b) } 0.1587;\\;\\text{(c) } 0.00009",
       "diagramSvg": null
     }
@@ -309,7 +309,7 @@
         "X \\sim N(140, 25^2)",
         "x_p = 140 + 25 z_p"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> 2 phút = 120s: $P(X > 120) = P(Z > -0.80) = 0.7881$ (78.81% chưa nổ).</p><p><strong>(b)</strong> 3 phút = 180s: $P(X > 180) = P(Z > 1.60) = 0.0548$ (5.48%).</p><p><strong>(c)</strong> 95%: $140 + 1.6449(25) = 181.12$s. <strong>(d)</strong> 99%: $140 + 2.3263(25) = 198.16$s.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> 2 phút = 120s: $P(X &gt; 120) = P(Z &gt; -0.80) = 0.7881$ (78.81% chưa nổ).</p><p><strong>(b)</strong> 3 phút = 180s: $P(X &gt; 180) = P(Z &gt; 1.60) = 0.0548$ (5.48%).</p><p><strong>(c)</strong> 95%: $140 + 1.6449(25) = 181.12$s. <strong>(d)</strong> 99%: $140 + 2.3263(25) = 198.16$s.</p>",
       "finalAnswerLatex": "\\text{(a) } 78.81\\%;\\;\\text{(b) } 5.48\\%;\\;\\text{(c) } 181.12\\text{s};\\;\\text{(d) } 198.16\\text{s}",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z distribution diagram\"><path d=\"M 36.00 152.00 L 36.00 151.76 L 41.64 151.66 L 47.27 151.51 L 52.90 151.31 L 58.54 151.03 L 64.18 150.66 L 69.81 150.18 L 75.44 149.54 L 81.08 148.71 L 86.72 147.66 L 92.35 146.34 L 97.98 144.69 L 103.62 142.68 L 109.25 140.26 L 114.89 137.37 L 120.52 133.97 L 126.16 130.04 L 131.80 125.57 L 137.43 120.54 L 143.06 114.99 L 148.70 108.95 L 154.34 102.50 L 159.97 95.73 L 165.60 88.77 L 171.24 81.75 L 176.88 74.86 L 182.51 68.25 L 188.14 62.11 L 193.78 56.63 L 199.41 51.97 L 205.05 48.28 L 210.69 45.68 L 216.32 44.26 L 221.95 44.07 L 227.59 45.12 L 233.22 47.36 L 238.86 50.73 L 244.49 55.11 L 250.13 60.36 L 255.76 66.31 L 261.40 72.79 L 267.03 79.62 L 272.67 86.62 L 278.30 93.61 L 283.94 100.45 L 289.58 107.01 L 295.21 113.19 L 300.84 118.89 L 306.48 124.09 L 306.48 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">140s</text><line x1=\"306.48\" y1=\"124.09\" x2=\"306.48\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"306.48\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.645</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z</text><text x=\"171.24\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">181.1s (95%)</text></svg>"
     }
@@ -342,7 +342,7 @@
     "sectionTopic": "Continuous Probability Distributions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>Shower temperature at the Oxnard Health Club showers is regulated automatically. The heater kicks in when the temperature falls to 99°F and shuts off when the temperature reaches 107°F. Water temperature then falls slowly until the heater kicks in again. At a given moment, the water temperature is a uniformly distributed random variable U(99,107). (a) Find the mean temperature. (b) Find the standard deviation of the temperature. (c) Find the 75th percentile for water temperature.</p>",
+    "questionHtml": "<p>Shower temperature at the Oxnard Health Club showers is regulated automatically. The heater kicks in when the temperature falls to 99°F and shuts off when the temperature reaches 107°F. Water temperature then falls slowly until the heater kicks in again. At a given moment, the water temperature is a uniformly distributed random variable $U(99, 107)$. (a) Find the mean temperature. (b) Find the standard deviation of the temperature. (c) Find the 75th percentile for water temperature.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
@@ -390,7 +390,7 @@
         "P(X > 30) = P\\left(Z > \\frac{30-22}{3}\\right)",
         "P(\\text{all 3 on time}) = [P(X \\le 30)]^3"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $z = 8/3 = 2.6667 \\implies P(X > 30) = 0.00383$.</p><p><strong>(b)</strong> Giả sử 3 khách độc lập: $P = (1 - 0.00383)^3 = 0.9886$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $z = 8/3 = 2.6667 \\implies P(X &gt; 30) = 0.00383$.</p><p><strong>(b)</strong> Giả sử 3 khách độc lập: $P = (1 - 0.00383)^3 = 0.9886$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.00383;\\quad \\text{(b) } 0.9886",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z distribution diagram\"><path d=\"M 350.27 152.00 L 350.27 148.92 L 351.39 149.10 L 352.51 149.28 L 353.63 149.44 L 354.75 149.60 L 355.87 149.74 L 356.99 149.88 L 358.11 150.02 L 359.23 150.14 L 360.34 150.26 L 361.46 150.37 L 362.58 150.48 L 363.70 150.57 L 364.82 150.67 L 365.94 150.76 L 367.06 150.84 L 368.18 150.92 L 369.30 150.99 L 370.42 151.06 L 371.54 151.12 L 372.66 151.18 L 373.78 151.24 L 374.90 151.29 L 376.02 151.34 L 377.14 151.39 L 378.25 151.43 L 379.37 151.47 L 380.49 151.51 L 381.61 151.55 L 382.73 151.58 L 383.85 151.61 L 384.97 151.64 L 386.09 151.67 L 387.21 151.69 L 388.33 151.72 L 389.45 151.74 L 390.57 151.76 L 391.69 151.78 L 392.81 151.79 L 393.93 151.81 L 395.05 151.82 L 396.16 151.84 L 397.28 151.85 L 398.40 151.86 L 399.52 151.87 L 400.64 151.88 L 401.76 151.89 L 402.88 151.90 L 404.00 151.91 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.91 L 39.83 151.88 L 43.67 151.84 L 47.50 151.79 L 51.33 151.72 L 55.17 151.64 L 59.00 151.53 L 62.83 151.39 L 66.67 151.22 L 70.50 151.00 L 74.33 150.73 L 78.17 150.41 L 82.00 150.00 L 85.83 149.52 L 89.67 148.93 L 93.50 148.22 L 97.33 147.39 L 101.17 146.40 L 105.00 145.24 L 108.83 143.90 L 112.67 142.34 L 116.50 140.56 L 120.33 138.53 L 124.17 136.24 L 128.00 133.67 L 131.83 130.82 L 135.67 127.67 L 139.50 124.23 L 143.33 120.49 L 147.17 116.47 L 151.00 112.18 L 154.83 107.65 L 158.67 102.90 L 162.50 97.99 L 166.33 92.94 L 170.17 87.82 L 174.00 82.68 L 177.83 77.60 L 181.67 72.63 L 185.50 67.84 L 189.33 63.32 L 193.17 59.13 L 197.00 55.33 L 200.83 52.00 L 204.67 49.19 L 208.50 46.95 L 212.33 45.32 L 216.17 44.33 L 220.00 44.00 L 223.83 44.33 L 227.67 45.32 L 231.50 46.95 L 235.33 49.19 L 239.17 52.00 L 243.00 55.33 L 246.83 59.13 L 250.67 63.32 L 254.50 67.84 L 258.33 72.63 L 262.17 77.60 L 266.00 82.68 L 269.83 87.82 L 273.67 92.94 L 277.50 97.99 L 281.33 102.90 L 285.17 107.65 L 289.00 112.18 L 292.83 116.47 L 296.67 120.49 L 300.50 124.23 L 304.33 127.67 L 308.17 130.82 L 312.00 133.67 L 315.83 136.24 L 319.67 138.53 L 323.50 140.56 L 327.33 142.34 L 331.17 143.90 L 335.00 145.24 L 338.83 146.40 L 342.67 147.39 L 346.50 148.22 L 350.33 148.93 L 354.17 149.52 L 358.00 150.00 L 361.83 150.41 L 365.67 150.73 L 369.50 151.00 L 373.33 151.22 L 377.17 151.39 L 381.00 151.53 L 384.83 151.64 L 388.67 151.72 L 392.50 151.79 L 396.33 151.84 L 400.17 151.88 L 404.00 151.91\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">22m</text><line x1=\"350.27\" y1=\"148.92\" x2=\"350.27\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"350.27\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">2.667</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z</text><text x=\"377.14\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">30m (z=2.67)</text></svg>"
     }
@@ -423,14 +423,14 @@
     "sectionTopic": "Continuous Probability Distributions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>If the weight (in grams) of cereal in a box of Lucky Charms is N(470,5), what is the probability that the box will contain less than the advertised weight of 453 g?</p>",
+    "questionHtml": "<p>If the weight (in grams) of cereal in a box of Lucky Charms is $N(470, 5)$, what is the probability that the box will contain less than the advertised weight of 453 g?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "Z = \\frac{453 - 470}{5} = -3.40"
       ],
-      "stepsHtml": "<p>$P(X < 453) = P(Z < -3.40) = 0.00034$ (rất hiếm, ~0.034%).</p>",
+      "stepsHtml": "<p>$P(X &lt; 453) = P(Z &lt; -3.40) = 0.00034$ (rất hiếm, ~0.034%).</p>",
       "finalAnswerLatex": "P(X < 453) = 0.00034",
       "diagramSvg": null
     }
@@ -450,7 +450,7 @@
       "formulasLatex": [
         "Z = \\frac{5200 - 4905}{355} = 0.8310"
       ],
-      "stepsHtml": "<p>$P(X > 5200) = P(Z > 0.8310) = 0.2030$ (20.30%).</p>",
+      "stepsHtml": "<p>$P(X &gt; 5200) = P(Z &gt; 0.8310) = 0.2030$ (20.30%).</p>",
       "finalAnswerLatex": "P(X > 5200) = 0.2030",
       "diagramSvg": null
     }
@@ -503,12 +503,12 @@
     "sectionTopic": "Continuous Probability Distributions",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>Are the following statements true or false? Explain your reasoning. a. “If we see a standardized z-value beyond ±3, the variable cannot be normally distributed.” b. “If X and Y are two normally distributed random variables measured in different units (e.g., X is in pounds and Y is in kilograms), then it is not meaningful to compare the standardized z-values.” c. “Two machines fill 2-liter soft drink bottles by using a similar process. Machine A has µ = 1,990 ml and σ = 5 ml while Machine B has µ = 1,995 ml and σ = 3 ml. The variables cannot both be normally distributed since they have different standard deviations.”</p>",
+    "questionHtml": "<p>Are the following statements true or false? Explain your reasoning. a. “If we see a standardized z-value beyond $\\pm 3$, the variable cannot be normally distributed.” b. “If X and Y are two normally distributed random variables measured in different units (e.g., X is in pounds and Y is in kilograms), then it is not meaningful to compare the standardized z-values.” c. “Two machines fill 2-liter soft drink bottles by using a similar process. Machine A has $\\mu = 1,990$ ml and $\\sigma = 5$ ml while Machine B has $\\mu = 1,995$ ml and $\\sigma = 3$ ml. The variables cannot both be normally distributed since they have different standard deviations.”</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [],
-      "stepsHtml": "<p><strong>(a) False:</strong> Phân phối chuẩn kéo dài tới $\\pm\\infty$; $|Z|>3$ vẫn xảy ra (~0.27%).</p><p><strong>(b) False:</strong> $z$-score là đại lượng không thứ nguyên (unit-free) nên hoàn toàn so sánh được.</p><p><strong>(c) False:</strong> Hai phân phối chuẩn có thể có $\\mu$ và $\\sigma$ hoàn toàn khác nhau.</p>",
+      "stepsHtml": "<p><strong>(a) False:</strong> Phân phối chuẩn kéo dài tới $\\pm\\infty$; $|Z|&gt;3$ vẫn xảy ra (~0.27%).</p><p><strong>(b) False:</strong> $z$-score là đại lượng không thứ nguyên (unit-free) nên hoàn toàn so sánh được.</p><p><strong>(c) False:</strong> Hai phân phối chuẩn có thể có $\\mu$ và $\\sigma$ hoàn toàn khác nhau.</p>",
       "finalAnswerLatex": "\\text{(a) False;\\; (b) False;\\; (c) False}",
       "diagramSvg": null
     }
@@ -521,7 +521,7 @@
     "sectionTopic": "Continuous Probability Distributions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>John can take either of two routes (A or B) to LAX airport. At midday on a typical Wednesday the travel time on either route is normally distributed with parameters µ_A = 54 minutes, σ_A = 6 minutes, µ_B = 60 minutes, and σ_B = 3 minutes. (a) Which route should he choose if he must be at the airport in 54 minutes to pick up his spouse? (b) Sixty minutes? (c) Sixty-six minutes? Explain carefully.</p>",
+    "questionHtml": "<p>John can take either of two routes (A or B) to LAX airport. At midday on a typical Wednesday the travel time on either route is normally distributed with parameters $\\mu_A = 54$ minutes, $\\sigma_A = 6$ minutes, $\\mu_B = 60$ minutes, and $\\sigma_B = 3$ minutes. (a) Which route should he choose if he must be at the airport in 54 minutes to pick up his spouse? (b) Sixty minutes? (c) Sixty-six minutes? Explain carefully.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
@@ -630,7 +630,7 @@
       "formulasLatex": [
         "\\mu = 40,\\quad \\sigma = \\sqrt{2000(0.02)(0.98)} = 6.2610"
       ],
-      "stepsHtml": "<p>$n\\pi=40 \\ge 10$ → xấp xỉ chuẩn với hiệu chỉnh liên tục (continuity correction): <strong>(a)</strong> $P(X \\ge 50) \\approx P(Y > 49.5) = 0.0646$; <strong>(b)</strong> $P(X < 35) \\approx P(Y < 34.5) = 0.1898$.</p>",
+      "stepsHtml": "<p>$n\\pi=40 \\ge 10$ → xấp xỉ chuẩn với hiệu chỉnh liên tục (continuity correction): <strong>(a)</strong> $P(X \\ge 50) \\approx P(Y &gt; 49.5) = 0.0646$; <strong>(b)</strong> $P(X &lt; 35) \\approx P(Y &lt; 34.5) = 0.1898$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.0646;\\quad \\text{(b) } 0.1898",
       "diagramSvg": null
     }
@@ -650,7 +650,7 @@
       "formulasLatex": [
         "\\mu = 25,\\; \\sigma = \\sqrt{100(0.25)(0.75)} = 4.3301"
       ],
-      "stepsHtml": "<p>$n\\pi=25 \\ge 10, n(1-\\pi)=75 \\ge 10$. Dùng hiệu chỉnh liên tục: $P(X < 20) = P(X \\le 19) \\approx P(Y < 19.5) = 0.1020$.</p>",
+      "stepsHtml": "<p>$n\\pi=25 \\ge 10, n(1-\\pi)=75 \\ge 10$. Dùng hiệu chỉnh liên tục: $P(X &lt; 20) = P(X \\le 19) \\approx P(Y &lt; 19.5) = 0.1020$.</p>",
       "finalAnswerLatex": "P(X < 20) \\approx 0.1020",
       "diagramSvg": null
     }
@@ -710,7 +710,7 @@
       "formulasLatex": [
         "\\mu = 160,\\; \\sigma = \\sqrt{200(0.8)(0.2)} = 5.6569"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(X < 150) \\approx P(Y < 149.5) = 0.0317$. <strong>(b)</strong> $P(X \\ge 150) \\approx 1 - 0.0317 = 0.9683$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(X &lt; 150) \\approx P(Y &lt; 149.5) = 0.0317$. <strong>(b)</strong> $P(X \\ge 150) \\approx 1 - 0.0317 = 0.9683$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.0317;\\quad \\text{(b) } 0.9683",
       "diagramSvg": null
     }
@@ -730,7 +730,7 @@
       "formulasLatex": [
         "\\mu = 30,\\; \\sigma = \\sqrt{1500(0.02)(0.98)} = 5.4222"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(X \\ge 25) \\approx P(Y > 24.5) = 0.8448$. <strong>(b)</strong> $P(X > 40) \\approx P(Y > 40.5) = 0.0264$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(X \\ge 25) \\approx P(Y &gt; 24.5) = 0.8448$. <strong>(b)</strong> $P(X &gt; 40) \\approx P(Y &gt; 40.5) = 0.0264$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.8448;\\quad \\text{(b) } 0.0264",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z distribution diagram\"><path d=\"M 321.78 152.00 L 321.78 135.42 L 323.49 136.44 L 325.20 137.42 L 326.92 138.35 L 328.63 139.23 L 330.34 140.07 L 332.06 140.86 L 333.77 141.61 L 335.48 142.33 L 337.19 143.00 L 338.91 143.63 L 340.62 144.23 L 342.33 144.80 L 344.05 145.33 L 345.76 145.82 L 347.47 146.29 L 349.19 146.73 L 350.90 147.13 L 352.61 147.52 L 354.32 147.87 L 356.04 148.20 L 357.75 148.51 L 359.46 148.80 L 361.18 149.07 L 362.89 149.31 L 364.60 149.54 L 366.32 149.75 L 368.03 149.95 L 369.74 150.13 L 371.45 150.30 L 373.17 150.45 L 374.88 150.59 L 376.59 150.72 L 378.31 150.84 L 380.02 150.95 L 381.73 151.05 L 383.44 151.14 L 385.16 151.22 L 386.87 151.30 L 388.58 151.37 L 390.30 151.43 L 392.01 151.49 L 393.72 151.54 L 395.44 151.59 L 397.15 151.63 L 398.86 151.67 L 400.57 151.70 L 402.29 151.74 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">30</text><line x1=\"321.78\" y1=\"135.42\" x2=\"321.78\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"321.78\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.936</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z</text><text x=\"362.89\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">40.5</text></svg>"
     }
@@ -750,7 +750,7 @@
       "formulasLatex": [
         "\\lambda = 0.2 \\times 365 = 73,\\; \\sigma = \\sqrt{73} = 8.5440"
       ],
-      "stepsHtml": "<p>Vì $\\lambda = 73 \\ge 10$, dùng xấp xỉ chuẩn $N(73, 73)$ với hiệu chỉnh liên tục: $P(X < 60) \\approx P(Y < 59.5) = 0.0570$ (chính xác Poisson: $0.0534$).</p>",
+      "stepsHtml": "<p>Vì $\\lambda = 73 \\ge 10$, dùng xấp xỉ chuẩn $N(73, 73)$ với hiệu chỉnh liên tục: $P(X &lt; 60) \\approx P(Y &lt; 59.5) = 0.0570$ (chính xác Poisson: $0.0534$).</p>",
       "finalAnswerLatex": "P(X < 60) \\approx 0.0570",
       "diagramSvg": null
     }
@@ -843,7 +843,7 @@
     "sectionTopic": "Triangular Distribution",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>The price (dollars per 1,000 board feet) of Douglas fir from western Washington and Oregon varies according to a triangular distribution T(300, 350, 490). (a) Find the mean. (b) Find the standard deviation. (c) What is the probability that the price will exceed 400?</p>",
+    "questionHtml": "<p>The price (dollars per 1,000 board feet) of Douglas fir from western Washington and Oregon varies according to a triangular distribution $T(300, 350, 490)$. (a) Find the mean. (b) Find the standard deviation. (c) What is the probability that the price will exceed 400?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
@@ -851,7 +851,7 @@
         "\\mu = \\frac{a+b+c}{3}",
         "P(X > x) = \\frac{(b-x)^2}{(b-a)(b-c)}\\; (x \\ge c)"
       ],
-      "stepsHtml": "<p>Với $T(300, 350, 490)$: <strong>(a)</strong> $\\mu = 380.00$. <strong>(b)</strong> $\\sigma = 40.21$. <strong>(c)</strong> $P(X>400) = \\frac{(490-400)^2}{(490-300)(490-350)} = 0.3045$.</p>",
+      "stepsHtml": "<p>Với $T(300, 350, 490)$: <strong>(a)</strong> $\\mu = 380.00$. <strong>(b)</strong> $\\sigma = 40.21$. <strong>(c)</strong> $P(X&gt;400) = \\frac{(490-400)^2}{(490-300)(490-350)} = 0.3045$.</p>",
       "finalAnswerLatex": "\\mu=380,\\; \\sigma=40.21,\\; P(X>400)=0.3045",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Triang distribution diagram\"><path d=\"M 246.29 152.00 L 246.29 56.69 L 249.57 59.80 L 252.86 63.16 L 256.14 66.73 L 259.43 70.48 L 262.71 74.36 L 266.00 78.35 L 269.29 82.41 L 272.57 86.49 L 275.86 90.58 L 279.14 94.64 L 282.43 98.64 L 285.71 102.55 L 289.00 106.36 L 292.29 110.04 L 295.57 113.57 L 298.86 116.94 L 302.14 120.14 L 305.43 123.16 L 308.71 125.99 L 312.00 128.64 L 315.29 131.10 L 318.57 133.38 L 321.86 135.47 L 325.14 137.38 L 328.43 139.13 L 331.71 140.71 L 335.00 142.13 L 338.29 143.41 L 341.57 144.55 L 344.86 145.56 L 348.14 146.46 L 351.43 147.25 L 354.71 147.95 L 358.00 148.56 L 361.29 149.08 L 364.57 149.54 L 367.86 149.93 L 371.14 150.27 L 374.43 150.56 L 377.71 150.80 L 381.00 151.01 L 384.29 151.18 L 387.57 151.33 L 390.86 151.45 L 394.14 151.55 L 397.43 151.64 L 400.71 151.71 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">350</text><line x1=\"246.29\" y1=\"56.69\" x2=\"246.29\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"246.29\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">0.5</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Triang</text><text x=\"325.14\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">400</text></svg>"
     }
@@ -864,14 +864,14 @@
     "sectionTopic": "Triangular Distribution",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>The distribution of scores on a statistics exam is T(50, 60, 95). (a) Find the mean. (b) Find the standard deviation. (c) Find the probability that a score will be less than 75. (d) Sketch the distribution and shade the area for the event in part (c).</p>",
+    "questionHtml": "<p>The distribution of scores on a statistics exam is $T(50, 60, 95)$. (a) Find the mean. (b) Find the standard deviation. (c) Find the probability that a score will be less than 75. (d) Sketch the distribution and shade the area for the event in part (c).</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
       "formulasLatex": [
         "P(X < x) = 1 - \\frac{(b-x)^2}{(b-a)(b-c)}\\; (x \\ge c)"
       ],
-      "stepsHtml": "<p>Với $T(50, 60, 95)$: <strong>(a)</strong> $\\mu = 68.33$. <strong>(b)</strong> $\\sigma = 9.65$. <strong>(c)</strong> $P(X<75) = 1 - \\frac{(95-75)^2}{(95-50)(95-60)} = 0.7460$.</p>",
+      "stepsHtml": "<p>Với $T(50, 60, 95)$: <strong>(a)</strong> $\\mu = 68.33$. <strong>(b)</strong> $\\sigma = 9.65$. <strong>(c)</strong> $P(X&lt;75) = 1 - \\frac{(95-75)^2}{(95-50)(95-60)} = 0.7460$.</p>",
       "finalAnswerLatex": "\\mu=68.33,\\; \\sigma=9.65,\\; P(X<75)=0.7460",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Triang distribution diagram\"><path d=\"M 36.00 152.00 L 36.00 151.76 L 40.65 151.68 L 45.31 151.57 L 49.96 151.42 L 54.62 151.23 L 59.27 150.99 L 63.93 150.68 L 68.58 150.29 L 73.24 149.81 L 77.89 149.20 L 82.55 148.46 L 87.20 147.56 L 91.86 146.46 L 96.51 145.16 L 101.17 143.61 L 105.82 141.79 L 110.48 139.67 L 115.13 137.23 L 119.79 134.45 L 124.44 131.30 L 129.10 127.78 L 133.75 123.88 L 138.40 119.62 L 143.06 114.99 L 147.71 110.04 L 152.37 104.79 L 157.02 99.30 L 161.68 93.63 L 166.33 87.86 L 170.99 82.07 L 175.64 76.35 L 180.30 70.80 L 184.95 65.52 L 189.61 60.62 L 194.26 56.20 L 198.92 52.35 L 203.57 49.15 L 208.23 46.67 L 212.88 44.99 L 217.54 44.12 L 222.19 44.09 L 226.85 44.91 L 231.50 46.55 L 236.15 48.98 L 240.81 52.14 L 245.46 55.95 L 250.12 60.35 L 254.77 65.22 L 259.43 70.48 L 259.43 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">60</text><line x1=\"259.43\" y1=\"70.48\" x2=\"259.43\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"259.43\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">0.75</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Triang</text><text x=\"147.71\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">75</text></svg>"
     }
@@ -884,14 +884,14 @@
     "sectionTopic": "Triangular Distribution",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>The distribution of beach condominium prices in Santa Theresa (<span class=\"currency\">$</span> thousands) is T(500, 700, 2,100). (a) Find the mean. (b) Find the standard deviation. (c) Find the probability that a condo price will be greater than <span class=\"currency\">$</span>750K. (d) Sketch the distribution and shade the area for the event in part (c).</p>",
+    "questionHtml": "<p>The distribution of beach condominium prices in Santa Theresa (<span class=\"currency\">$</span> thousands) is $T(500, 700, 2,100)$. (a) Find the mean. (b) Find the standard deviation. (c) Find the probability that a condo price will be greater than <span class=\"currency\">$</span>750K. (d) Sketch the distribution and shade the area for the event in part (c).</p>",
     "figure": null,
     "solution": {
       "verificationSource": "appendix_g_and_python",
       "formulasLatex": [
         "P(X > 750) = \\frac{(2100 - 750)^2}{(2100 - 500)(2100 - 700)}"
       ],
-      "stepsHtml": "<p>Với $T(500, 700, 2100)$: <strong>(a)</strong> $\\mu = 1100$k. <strong>(b)</strong> $\\sigma = 355.90$k. <strong>(c)</strong> $P(X>750) = 0.8136$.</p>",
+      "stepsHtml": "<p>Với $T(500, 700, 2100)$: <strong>(a)</strong> $\\mu = 1100$k. <strong>(b)</strong> $\\sigma = 355.90$k. <strong>(c)</strong> $P(X&gt;750) = 0.8136$.</p>",
       "finalAnswerLatex": "\\mu=1100\\text{k},\\; \\sigma=355.90\\text{k},\\; P(X>750)=0.8136",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Triang distribution diagram\"><path d=\"M 177.94 152.00 L 177.94 73.58 L 182.65 68.09 L 187.36 62.93 L 192.07 58.21 L 196.78 54.04 L 201.49 50.49 L 206.20 47.66 L 210.91 45.60 L 215.62 44.37 L 220.33 44.00 L 225.04 44.49 L 229.75 45.84 L 234.46 48.01 L 239.17 50.94 L 243.88 54.58 L 248.59 58.84 L 253.30 63.63 L 258.00 68.83 L 262.71 74.36 L 267.42 80.10 L 272.13 85.95 L 276.84 91.81 L 281.55 97.58 L 286.26 103.20 L 290.97 108.58 L 295.68 113.68 L 300.39 118.45 L 305.10 122.86 L 309.81 126.90 L 314.52 130.55 L 319.23 133.81 L 323.94 136.70 L 328.65 139.24 L 333.36 141.44 L 338.07 143.33 L 342.78 144.94 L 347.49 146.29 L 352.20 147.43 L 356.90 148.36 L 361.61 149.13 L 366.32 149.76 L 371.03 150.26 L 375.74 150.66 L 380.45 150.98 L 385.16 151.22 L 389.87 151.42 L 394.58 151.56 L 399.29 151.68 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">700k</text><line x1=\"177.94\" y1=\"73.58\" x2=\"177.94\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"177.94\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">-0.8</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Triang</text><text x=\"290.97\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">750k</text></svg>"
     }
@@ -904,7 +904,7 @@
     "sectionTopic": "Projects and Discussion",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>(a) Write an Excel formula to generate a random normal deviate from N(0, 1) and copy the formula into 10 cells. (b) Find the mean and standard deviation of your sample of 10 random data values. Are you satisfied that the random data have the desired mean and standard deviation? (c) Press F9 to generate 10 more data values and repeat question (b).</p>",
+    "questionHtml": "<p>(a) Write an Excel formula to generate a random normal deviate from $N(0, 1)$ and copy the formula into 10 cells. (b) Find the mean and standard deviation of your sample of 10 random data values. Are you satisfied that the random data have the desired mean and standard deviation? (c) Press F9 to generate 10 more data values and repeat question (b).</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
@@ -924,7 +924,7 @@
     "sectionTopic": "Projects and Discussion",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>(a) Write an Excel formula to generate a random normal deviate from N(4000, 200) and copy the formula into 100 cells. (b) Find the mean and standard deviation of your sample of 100 random data values. Are you satisfied that the random data have the desired mean and standard deviation? (c) Make a histogram of your sample. Does it appear normal?</p>",
+    "questionHtml": "<p>(a) Write an Excel formula to generate a random normal deviate from $N(4000, 200)$ and copy the formula into 100 cells. (b) Find the mean and standard deviation of your sample of 100 random data values. Are you satisfied that the random data have the desired mean and standard deviation? (c) Make a histogram of your sample. Does it appear normal?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "python_scipy",
@@ -961,17 +961,17 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Normal (Bánh Mì Calories)",
-    "sectionTopic": "Normal Distribution & z-Scores (Slide L4)",
+    "sectionTopic": "Normal Distribution & z-Scores",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>Assume that the calorie content of a “bánh mì” at the university canteen is normally distributed with $\\mu = 280$ calories and $\\sigma = 15$ calories. Find the probability that a bánh mì contains: (a) $\\le 300$ calories; (b) $> 250$ calories; (c) between $270$ and $300$ calories.</p>",
+    "questionHtml": "<p>Assume that the calorie content of a “bánh mì” at the university canteen is normally distributed with $\\mu = 280$ calories and $\\sigma = 15$ calories. Find the probability that a bánh mì contains: (a) $\\le 300$ calories; (b) $&gt; 250$ calories; (c) between $270$ and $300$ calories.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "slide_and_python",
       "formulasLatex": [
         "Z = \\frac{X - 280}{15}"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(Z \\le 1.333) = 0.9088$. <strong>(b)</strong> $P(Z > -2.00) = 0.9772$. <strong>(c)</strong> $P(-0.667 \\le Z \\le 1.333) = 0.6563$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(Z \\le 1.333) = 0.9088$. <strong>(b)</strong> $P(Z &gt; -2.00) = 0.9772$. <strong>(c)</strong> $P(-0.667 \\le Z \\le 1.333) = 0.6563$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.9088;\\;\\text{(b) } 0.9772;\\;\\text{(c) } 0.6563",
       "diagramSvg": null
     }
@@ -981,7 +981,7 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Inverse Normal (McDonald's Burger)",
-    "sectionTopic": "Normal Distribution & z-Scores (Slide L4)",
+    "sectionTopic": "Normal Distribution & z-Scores",
     "isHard": false,
     "requiresExternalData": false,
     "questionHtml": "<p>The weight of a McDonald’s burger follows $N(115, 10^2)$ grams. Calculate the weight corresponding to: (a) the highest 5%; (b) the lowest 50%; (c) the middle 95%.</p>",
@@ -1001,7 +1001,7 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Normal (Final Exam Scores)",
-    "sectionTopic": "Normal Distribution & z-Scores (Slide L4)",
+    "sectionTopic": "Normal Distribution & z-Scores",
     "isHard": false,
     "requiresExternalData": false,
     "questionHtml": "<p>John scored 86 on the Statistics for Business final exam ($X \\sim N(75, 8^2)$). (a) What percentile is John in? (b) Find $P(X \\ge 65)$. (c) Find $P(50 \\le X \\le 75)$. (d) Any student below the 10th percentile must retake the exam; what is the cutoff score?</p>",
@@ -1021,7 +1021,7 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Normal (VNVC Vaccine Stockout)",
-    "sectionTopic": "Normal Distribution & z-Scores (Slide L4)",
+    "sectionTopic": "Normal Distribution & z-Scores",
     "isHard": true,
     "requiresExternalData": false,
     "questionHtml": "<p>Vietnam Vaccine Joint-Stock Company (VNVC) places a replenishment order when stock drops to 20 thousand doses. Demand during replenishment lead-time is $N(15, 6^2)$ thousand doses. (a) What is the probability of a stockout? (b) If the CEO requires stockout probability $\\le 0.05$, what should the reorder point be?</p>",
@@ -1032,7 +1032,7 @@
         "P(\\text{Stockout}) = P(D > 20)",
         "R = \\mu + z_{0.95}\\sigma"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $P(D > 20) = P(Z > 5/6) = 0.2023$ (20.23%).</p><p><strong>(b)</strong> $R = 15 + 1.6449(6) = 24.87$ nghìn liều.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $P(D &gt; 20) = P(Z &gt; 5/6) = 0.2023$ (20.23%).</p><p><strong>(b)</strong> $R = 15 + 1.6449(6) = 24.87$ nghìn liều.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.2023;\\quad \\text{(b) } 24.87\\text{k doses}",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z distribution diagram\"><path d=\"M 306.48 152.00 L 306.48 124.09 L 308.51 125.83 L 310.54 127.49 L 312.57 129.09 L 314.61 130.61 L 316.64 132.06 L 318.67 133.44 L 320.70 134.76 L 322.73 136.00 L 324.76 137.17 L 326.80 138.28 L 328.83 139.33 L 330.86 140.31 L 332.89 141.23 L 334.92 142.10 L 336.95 142.91 L 338.99 143.66 L 341.02 144.37 L 343.05 145.02 L 345.08 145.63 L 347.11 146.19 L 349.14 146.72 L 351.18 147.20 L 353.21 147.64 L 355.24 148.05 L 357.27 148.43 L 359.30 148.77 L 361.33 149.09 L 363.37 149.38 L 365.40 149.64 L 367.43 149.88 L 369.46 150.10 L 371.49 150.30 L 373.52 150.48 L 375.56 150.64 L 377.59 150.79 L 379.62 150.92 L 381.65 151.04 L 383.68 151.15 L 385.71 151.25 L 387.75 151.34 L 389.78 151.41 L 391.81 151.48 L 393.84 151.54 L 395.87 151.60 L 397.90 151.65 L 399.94 151.69 L 401.97 151.73 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">15k</text><line x1=\"306.48\" y1=\"124.09\" x2=\"306.48\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"306.48\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">1.645</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z</text><text x=\"355.24\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">24.87k (5%)</text></svg>"
     }
@@ -1042,10 +1042,10 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Normal Approx (Highlands & Viettel)",
-    "sectionTopic": "Normal Approximations (Slide L4)",
+    "sectionTopic": "Normal Approximations",
     "isHard": false,
     "requiresExternalData": false,
-    "questionHtml": "<p>(a) At Highlands Coffee, 60% of customers order a drink with a cake. Using the normal approximation with continuity correction, estimate the probability that exactly 12 of the next 15 customers order both. (b) Billing inquiries arrive at Viettel at a Poisson mean rate of 45 per hour. Approximate $P(X > 50)$.</p>",
+    "questionHtml": "<p>(a) At Highlands Coffee, 60% of customers order a drink with a cake. Using the normal approximation with continuity correction, estimate the probability that exactly 12 of the next 15 customers order both. (b) Billing inquiries arrive at Viettel at a Poisson mean rate of 45 per hour. Approximate $P(X &gt; 50)$.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "slide_and_python",
@@ -1053,7 +1053,7 @@
         "X \\approx N(9, 3.6)",
         "Y \\approx N(45, 45)"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $\\mu=9, \\sigma=\\sqrt{3.6}=1.8974$: $P(11.5 < X < 12.5) = 0.0613$ (chính xác Binomial: $0.0634$).</p><p><strong>(b)</strong> $\\mu=45, \\sigma=\\sqrt{45}=6.7082$: $P(Y > 50.5) = 0.2061$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $\\mu=9, \\sigma=\\sqrt{3.6}=1.8974$: $P(11.5 &lt; X &lt; 12.5) = 0.0613$ (chính xác Binomial: $0.0634$).</p><p><strong>(b)</strong> $\\mu=45, \\sigma=\\sqrt{45}=6.7082$: $P(Y &gt; 50.5) = 0.2061$.</p>",
       "finalAnswerLatex": "\\text{(a) } 0.0613\\;(\\text{exact }0.0634);\\;\\text{(b) } 0.2061",
       "diagramSvg": null
     }
@@ -1063,10 +1063,10 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Exponential (PLX, Manulife & GPS)",
-    "sectionTopic": "Exponential & Triangular Distributions (Slide L4)",
+    "sectionTopic": "Exponential & Triangular Distributions",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>(a) Cars arrive at PLX gas pump exponentially with mean 3 minutes between arrivals. Find $P(X \\le 2)$ min. (b) Calls arrive at Manulife at mean rate 2.25/min. Find $P(X > 30\\text{ sec})$ and the 90th percentile wait time. (c) Boat GPS units have exponential mean life 7.5 years. What warranty ensures at most 30% fail during warranty?</p>",
+    "questionHtml": "<p>(a) Cars arrive at PLX gas pump exponentially with mean 3 minutes between arrivals. Find $P(X \\le 2)$ min. (b) Calls arrive at Manulife at mean rate 2.25/min. Find $P(X &gt; 30\\text{ sec})$ and the 90th percentile wait time. (c) Boat GPS units have exponential mean life 7.5 years. What warranty ensures at most 30% fail during warranty?</p>",
     "figure": null,
     "solution": {
       "verificationSource": "slide_and_python",
@@ -1084,7 +1084,7 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Triangular (Oral Surgeon)",
-    "sectionTopic": "Exponential & Triangular Distributions (Slide L4)",
+    "sectionTopic": "Exponential & Triangular Distributions",
     "isHard": false,
     "requiresExternalData": false,
     "questionHtml": "<p>An oral surgeon views anesthesia onset time as triangular $T(15, 20, 30)$ minutes. What is the probability that the anesthetic takes less than 25 minutes?</p>",
@@ -1094,7 +1094,7 @@
       "formulasLatex": [
         "P(X < 25) = 1 - \\frac{(30 - 25)^2}{(30 - 15)(30 - 20)}"
       ],
-      "stepsHtml": "<p>$P(X < 25) = 1 - \\frac{25}{15 \\times 10} = 1 - \\frac{1}{6} = \\frac{5}{6} = 0.8333$.</p>",
+      "stepsHtml": "<p>$P(X &lt; 25) = 1 - \\frac{25}{15 \\times 10} = 1 - \\frac{1}{6} = \\frac{5}{6} = 0.8333$.</p>",
       "finalAnswerLatex": "P(X < 25) = \\frac{5}{6} \\approx 0.8333",
       "diagramSvg": null
     }
@@ -1104,17 +1104,17 @@
     "chapter": 7,
     "source": "slide",
     "sourceLabel": "Slide L4 – Transformations (2X−Y & LA Rain)",
-    "sectionTopic": "Transformations of Random Variables (Slide L4)",
+    "sectionTopic": "Transformations of Random Variables",
     "isHard": true,
     "requiresExternalData": false,
-    "questionHtml": "<p>(a) Given independent $X \\sim N(8, 15^2)$ and $Y \\sim N(5, 10^2)$, find the distributions of $3X$, $X+Y$, and $2X-Y$.</p><p>(b) Annual precipitation in Los Angeles is independent $N(12.50, 3.25^2)$ inches/year. Compute (i) $P(\\text{3-year total} > 36)$ and (ii) $P(X_1 - X_2 > 3)$.</p>",
+    "questionHtml": "<p>(a) Given independent $X \\sim N(8, 15^2)$ and $Y \\sim N(5, 10^2)$, find the distributions of $3X$, $X+Y$, and $2X-Y$.</p><p>(b) Annual precipitation in Los Angeles is independent $N(12.50, 3.25^2)$ inches/year. Compute (i) $P(\\text{3-year total} &gt; 36)$ and (ii) $P(X_1 - X_2 &gt; 3)$.</p>",
     "figure": null,
     "solution": {
       "verificationSource": "slide_and_python",
       "formulasLatex": [
         "aX + bY \\sim N(a\\mu_X + b\\mu_Y,\\; a^2\\sigma_X^2 + b^2\\sigma_Y^2)"
       ],
-      "stepsHtml": "<p><strong>(a)</strong> $3X \\sim N(24, 45^2)$; $X+Y \\sim N(13, 15^2+10^2) = N(13, 325)$; $2X-Y \\sim N(11, 4(225)+100) = N(11, 1000)$.</p><p><strong>(b)</strong> (i) Tổng 3 năm $S \\sim N(37.5, 3\\times 3.25^2)$ ($\\sigma_S = 5.6292$) → $P(S > 36) = 0.6051$. (ii) Hiệu 2 năm $D = X_1 - X_2 \\sim N(0, 2\\times 3.25^2)$ ($\\sigma_D = 4.5962$) → $P(D > 3) = 0.2570$.</p>",
+      "stepsHtml": "<p><strong>(a)</strong> $3X \\sim N(24, 45^2)$; $X+Y \\sim N(13, 15^2+10^2) = N(13, 325)$; $2X-Y \\sim N(11, 4(225)+100) = N(11, 1000)$.</p><p><strong>(b)</strong> (i) Tổng 3 năm $S \\sim N(37.5, 3\\times 3.25^2)$ ($\\sigma_S = 5.6292$) → $P(S &gt; 36) = 0.6051$. (ii) Hiệu 2 năm $D = X_1 - X_2 \\sim N(0, 2\\times 3.25^2)$ ($\\sigma_D = 4.5962$) → $P(D &gt; 3) = 0.2570$.</p>",
       "finalAnswerLatex": "\\text{(a) } N(24,2025), N(13,325), N(11,1000);\\;\\text{(b) } 0.6051,\\; 0.2570",
       "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Z distribution diagram\"><path d=\"M 254.31 152.00 L 254.31 64.72 L 257.43 68.18 L 260.55 71.79 L 263.67 75.51 L 266.79 79.32 L 269.91 83.18 L 273.02 87.06 L 276.14 90.94 L 279.26 94.79 L 282.38 98.58 L 285.50 102.30 L 288.62 105.92 L 291.74 109.43 L 294.85 112.81 L 297.97 116.05 L 301.09 119.13 L 304.21 122.06 L 307.33 124.82 L 310.45 127.41 L 313.56 129.84 L 316.68 132.09 L 319.80 134.18 L 322.92 136.11 L 326.04 137.88 L 329.16 139.49 L 332.28 140.96 L 335.39 142.29 L 338.51 143.49 L 341.63 144.57 L 344.75 145.53 L 347.87 146.39 L 350.99 147.15 L 354.10 147.83 L 357.22 148.42 L 360.34 148.94 L 363.46 149.39 L 366.58 149.79 L 369.70 150.13 L 372.82 150.42 L 375.93 150.67 L 379.05 150.89 L 382.17 151.07 L 385.29 151.23 L 388.41 151.36 L 391.53 151.47 L 394.64 151.57 L 397.76 151.64 L 400.88 151.71 L 404.00 151.76 L 404.00 152.00 Z\" fill=\"var(--accent-fill, rgba(96, 165, 250, 0.28))\" stroke=\"none\"/><path d=\"M 36.00 151.76 L 39.83 151.70 L 43.67 151.61 L 47.50 151.50 L 51.33 151.37 L 55.17 151.21 L 59.00 151.01 L 62.83 150.76 L 66.67 150.46 L 70.50 150.11 L 74.33 149.68 L 78.17 149.16 L 82.00 148.56 L 85.83 147.84 L 89.67 147.00 L 93.50 146.03 L 97.33 144.90 L 101.17 143.61 L 105.00 142.13 L 108.83 140.45 L 112.67 138.56 L 116.50 136.45 L 120.33 134.10 L 124.17 131.50 L 128.00 128.64 L 131.83 125.53 L 135.67 122.17 L 139.50 118.56 L 143.33 114.71 L 147.17 110.63 L 151.00 106.36 L 154.83 101.91 L 158.67 97.32 L 162.50 92.62 L 166.33 87.86 L 170.17 83.09 L 174.00 78.35 L 177.83 73.71 L 181.67 69.21 L 185.50 64.92 L 189.33 60.90 L 193.17 57.19 L 197.00 53.86 L 200.83 50.94 L 204.67 48.50 L 208.50 46.55 L 212.33 45.14 L 216.17 44.29 L 220.00 44.00 L 223.83 44.29 L 227.67 45.14 L 231.50 46.55 L 235.33 48.50 L 239.17 50.94 L 243.00 53.86 L 246.83 57.19 L 250.67 60.90 L 254.50 64.92 L 258.33 69.21 L 262.17 73.71 L 266.00 78.35 L 269.83 83.09 L 273.67 87.86 L 277.50 92.62 L 281.33 97.32 L 285.17 101.91 L 289.00 106.36 L 292.83 110.63 L 296.67 114.71 L 300.50 118.56 L 304.33 122.17 L 308.17 125.53 L 312.00 128.64 L 315.83 131.50 L 319.67 134.10 L 323.50 136.45 L 327.33 138.56 L 331.17 140.45 L 335.00 142.13 L 338.83 143.61 L 342.67 144.90 L 346.50 146.03 L 350.33 147.00 L 354.17 147.84 L 358.00 148.56 L 361.83 149.16 L 365.67 149.68 L 369.50 150.11 L 373.33 150.46 L 377.17 150.76 L 381.00 151.01 L 384.83 151.21 L 388.67 151.37 L 392.50 151.50 L 396.33 151.61 L 400.17 151.70 L 404.00 151.76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"152.0\" x2=\"412.0\" y2=\"152.0\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><line x1=\"220.00\" y1=\"44.00\" x2=\"220.00\" y2=\"152.00\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.35\" stroke-dasharray=\"3 3\"/><text x=\"220.00\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" opacity=\"0.8\">0</text><line x1=\"254.31\" y1=\"64.72\" x2=\"254.31\" y2=\"156.00\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"254.31\" y=\"170.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"600\">0.653</text><text x=\"410.0\" y=\"170.0\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">Z</text><text x=\"329.16\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">+3 in</text></svg>"
     }

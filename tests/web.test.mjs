@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { filterEligibleQuestions, drawRandomQuestions } from '../js/utils/randomizer.js';
 import { renderQuestionCardHtml } from '../js/renderers/questionCard.js';
+import { renderControlsHtml } from '../js/renderers/filters.js';
 import { buildDataUrl } from '../js/dataLoader.js';
 import { loadTheme, saveTheme } from '../js/state.js';
 
@@ -20,7 +21,7 @@ const samplePool = Array.from({ length: 8 }, (_, i) => ({
     verificationSource: 'appendix_g_and_python',
     formulasLatex: ['P(A) = 0.5'],
     stepsHtml: '<p>Áp dụng công thức...</p>',
-    finalAnswerLatex: 'P(A) = 0.5',
+    finalAnswerLatex: '\\$ 1,370',
     diagramSvg: i < 3 ? '<svg viewBox="0 0 100 50"><path stroke="currentColor"/></svg>' : null,
   },
 }));
@@ -36,7 +37,7 @@ test('drawRandomQuestions clamps to eligible pool and excludes external-data ite
   assert.deepEqual(drawRandomQuestions([], 10), []);
 });
 
-test('random mode hides chapter and topic spoilers until answer is revealed', () => {
+test('random mode hides chapter and topic spoilers until answer is revealed, without verification or source clutter', () => {
   const collapsedHtml = renderQuestionCardHtml(samplePool[0], {
     mode: 'random',
     index: 1,
@@ -45,7 +46,7 @@ test('random mode hides chapter and topic spoilers until answer is revealed', ()
   });
   assert.equal(collapsedHtml.includes('Chapter 5'), false);
   assert.equal(collapsedHtml.includes('Bayes Theorem'), false);
-  assert.equal(collapsedHtml.includes('Doane 5.60'), false);
+  assert.equal(collapsedHtml.includes('Bài 5.60'), false);
 
   const revealedHtml = renderQuestionCardHtml(samplePool[0], {
     mode: 'random',
@@ -54,8 +55,19 @@ test('random mode hides chapter and topic spoilers until answer is revealed', ()
     isRevealed: true,
   });
   assert.equal(revealedHtml.includes('Chapter 5'), true);
-  assert.equal(revealedHtml.includes('Doane 5.60'), true);
+  assert.equal(revealedHtml.includes('Bài 5.60'), true);
+  assert.equal(revealedHtml.includes('data-latex="\\$ 1,370"'), true);
+  assert.equal(revealedHtml.includes('Python/SciPy'), false);
+  assert.equal(revealedHtml.includes('Appendix G'), false);
   assert.equal(revealedHtml.includes('<svg'), true);
+});
+
+test('controls omit source selector and attribution cites Doane & Seward textbook', () => {
+  const controlsHtml = renderControlsHtml({ mode: 'chapter', selectedChapter: 5, hardOnly: false, randomCount: 15 }, [], 56);
+  assert.equal(controlsHtml.includes('data-control="source"'), false);
+  const indexHtml = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.equal(indexHtml.includes('David P. Doane'), true);
+  assert.equal(indexHtml.includes('Final Exam Prep'), false);
 });
 
 test('theme defaults to dark and persists changes', () => {

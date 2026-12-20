@@ -16,15 +16,31 @@ function applyTheme(theme) {
 }
 
 function typesetMath(container) {
-  if (!container || typeof globalThis.renderMathInElement !== 'function') return;
-  globalThis.renderMathInElement(container, {
-    delimiters: [
-      { left: '$$', right: '$$', display: true },
-      { left: '$', right: '$', display: false },
-    ],
-    ignoredClasses: ['currency'],
-    throwOnError: false,
-  });
+  if (!container) return;
+
+  if (typeof globalThis.katex?.render === 'function') {
+    const directNodes = container.querySelectorAll('[data-latex]');
+    for (const el of directNodes) {
+      const latex = el.getAttribute('data-latex') || '';
+      globalThis.katex.render(latex, el, {
+        displayMode: el.classList.contains('katex-block'),
+        throwOnError: false,
+        output: 'html',
+      });
+    }
+  }
+
+  if (typeof globalThis.renderMathInElement === 'function') {
+    globalThis.renderMathInElement(container, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false },
+      ],
+      ignoredClasses: ['currency', 'katex-block', 'katex-inline'],
+      throwOnError: false,
+      output: 'html',
+    });
+  }
 }
 
 function getAllLoadedQuestions() {
@@ -33,7 +49,7 @@ function getAllLoadedQuestions() {
 
 function rollRandomPool(state) {
   const eligible = filterEligibleQuestions(getAllLoadedQuestions(), {
-    source: state.sourceFilter,
+    source: 'all',
     hardOnly: state.hardOnly,
     excludeExternal: true,
   });
@@ -57,7 +73,7 @@ function renderApp() {
       return;
     }
     visibleQuestions = filterEligibleQuestions(chObj.questions, {
-      source: state.sourceFilter,
+      source: 'all',
       hardOnly: state.hardOnly,
       excludeExternal: false,
     });
@@ -77,7 +93,7 @@ function renderApp() {
     const chunks = [];
     for (let i = 0; i < visibleQuestions.length; i += 1) {
       const q = visibleQuestions[i];
-      const topic = q.sectionTopic || 'Exercises';
+      const topic = (q.sectionTopic || 'Exercises').replace(/\s*\(Slide L\d+\)\s*$/i, '');
       if (topic !== lastTopic) {
         lastTopic = topic;
         chunks.push(`<h2 class="topic-heading">${topic}</h2>`);
@@ -160,13 +176,6 @@ function bindEvents() {
       store.setState({
         randomCount: nextState.randomCount,
         randomQuestions: rollRandomPool(nextState),
-        revealedIds: new Set(),
-      });
-    } else if (control === 'source') {
-      const nextState = { ...cur, sourceFilter: target.value };
-      store.setState({
-        sourceFilter: nextState.sourceFilter,
-        randomQuestions: cur.mode === 'random' ? rollRandomPool(nextState) : cur.randomQuestions,
         revealedIds: new Set(),
       });
     } else if (control === 'hard-only') {

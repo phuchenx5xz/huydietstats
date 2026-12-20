@@ -12,7 +12,7 @@ export function renderControlsHtml(state, chaptersWithStatus = [], visibleCount 
     .map((ch) => {
       const countLabel = ch.available ? `${ch.questions.length} câu` : 'Đang cập nhật';
       const selected = Number(state.selectedChapter) === Number(ch.chapter) ? 'selected' : '';
-      return `<option value="${ch.chapter}" ${selected}>Chapter ${ch.chapter} (${escapeHtml(ch.lecture)}): ${escapeHtml(ch.title)} — ${countLabel}</option>`;
+      return `<option value="${ch.chapter}" ${selected}>Chapter ${ch.chapter}: ${escapeHtml(ch.title)} (${countLabel})</option>`;
     })
     .join('');
 
@@ -48,15 +48,6 @@ export function renderControlsHtml(state, chaptersWithStatus = [], visibleCount 
               </button>
             </div>`
       }
-
-      <div class="control-group">
-        <label for="source-select">Nguồn:</label>
-        <select id="source-select" data-control="source">
-          <option value="all" ${state.sourceFilter === 'all' ? 'selected' : ''}>Tất cả (Sách + Slide)</option>
-          <option value="doane" ${state.sourceFilter === 'doane' ? 'selected' : ''}>Sách Doane</option>
-          <option value="slide" ${state.sourceFilter === 'slide' ? 'selected' : ''}>Slide Giảng viên</option>
-        </select>
-      </div>
 
       <div class="control-group">
         <label>
