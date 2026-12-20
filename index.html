@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistics for Business — Practice &amp; Random Mix</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-row">
+          <h1 id="subject-title">Statistics for Business</h1>
+          <select id="subject-select" class="subject-select" aria-label="Chọn môn học" hidden></select>
+        </div>
+        <p id="subject-subtitle" class="subtitle">Final Exam Prep • Chapters 5–9 (Doane) &amp; Lectures 3–6</p>
+      </div>
+      <button id="theme-toggle" class="btn btn-outline theme-btn" type="button" aria-label="Chuyển chế độ Sáng / Tối">
+        Light Mode
+      </button>
+    </header>
+
+    <section id="controls-root" class="controls-panel" aria-label="Bộ điều khiển chế độ học"></section>
+
+    <main id="questions-root" class="questions-list" aria-live="polite">
+      <div class="status-box">Đang tải dữ liệu bài tập...</div>
+    </main>
+
+    <footer class="footer">
+      <span>Statistics for Business • Doane Ch.5–9 &amp; Lecturer Slides L3–L6</span>
+    </footer>
+  </div>
+</body>
+</html>

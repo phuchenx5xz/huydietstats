@@ -1,0 +1,36 @@
+{
+  "subjectId": "statistics-for-business",
+  "title": "Statistics for Business",
+  "chapters": [
+    {
+      "chapter": 5,
+      "lecture": "Lecture 3",
+      "title": "Probability",
+      "file": "./data/statistics-for-business/ch05-probability.json"
+    },
+    {
+      "chapter": 6,
+      "lecture": "Lecture 4 (Part 1)",
+      "title": "Discrete Probability Distributions",
+      "file": "./data/statistics-for-business/ch06-discrete.json"
+    },
+    {
+      "chapter": 7,
+      "lecture": "Lecture 4 (Part 2)",
+      "title": "Continuous Probability Distributions",
+      "file": "./data/statistics-for-business/ch07-continuous.json"
+    },
+    {
+      "chapter": 8,
+      "lecture": "Lecture 5",
+      "title": "Sampling Distributions and Estimation",
+      "file": "./data/statistics-for-business/ch08-sampling-est.json"
+    },
+    {
+      "chapter": 9,
+      "lecture": "Lecture 6",
+      "title": "One-Sample Hypothesis Tests",
+      "file": "./data/statistics-for-business/ch09-htest-one.json"
+    }
+  ]
+}
